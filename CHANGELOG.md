@@ -110,7 +110,7 @@
   - 第 16 章“存储与文件系统管理”改名为“存储管理”
   - “17.1 Windows 文件系统”：完全重写“NTFS 文件系统”
   - 第 16 章新增章节：USB 存储设备、虚拟内存盘
-  - 拆分“16.1 UFS 文件系统”到第 18 章“UFS 文件系统”（新增18.2 添加 UFS 磁盘）
+  - 拆分“16.1 UFS 文件系统”到第 18 章“UFS 文件系统”（新增 18.2 添加 UFS 磁盘）
   - 拆分“18.11 加密磁盘分区”
   - 新增第 17 章“其他文件系统”，由第 16 章“存储与文件系统管理”拆分而来
 - 2026.5.29
@@ -1391,7 +1391,7 @@
   - “第 5.7 节 安装 QQ”：删除“Linux QQ 2.x （GTK 2.0）”，已弃用
   - “第 5.7 节 安装 QQ”：更新相关教程到新版 QQ
 - 2023.3.24
-  - 不要选`local_unbound`，会影响 DNS，见 [https://bugs.freebsd.org/bugzilla/show\_bug.cgi?id=262290](https://bugs.freebsd.org/bugzilla/show\_bug.cgi?id=262290)。
+  - 不要选 `local_unbound`，会影响 DNS，见 [https://bugs.freebsd.org/bugzilla/show\_bug.cgi?id=262290](https://bugs.freebsd.org/bugzilla/show\_bug.cgi?id=262290)。
 - 2023.3.22
   - “第 23.1 节 恢复模式与密码重置”：重写 ZFS 挂载
 - 2023.3.10
