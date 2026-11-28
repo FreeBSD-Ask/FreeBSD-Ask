@@ -10,7 +10,7 @@ VMware Workstation Pro 是 Type-2 虚拟机监视器（Hypervisor），运行在
 
 以下视频教程演示了在 Windows 11 上安装 VMware Workstation Pro 17 的过程：
 
-FreeBSD 中文社区. 001-Windows 11 安装 VMware 17[EB/OL]. [2026-04-04]. <https://www.bilibili.com/video/BV1Qji2YLEgS>.
+FreeBSD 中文社区. 001-Windows 11 安装 VMware 17 [EB/OL]. [2026-04-04]. <https://www.bilibili.com/video/BV1Qji2YLEgS>.
 
 ## 镜像下载
 
@@ -74,7 +74,7 @@ FreeBSD 中文社区. 001-Windows 11 安装 VMware 17[EB/OL]. [2026-04-04]. <htt
 
 > **警告**
 >
-> FreeBSD Bug 250580 – VMware UEFI guests crash in virtual hardware after r366691[EB/OL]. (2020-10-24)[2026-04-04]. <https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=250580>，FreeBSD 11-RELEASE/12-RELEASE 在 VMware 的 UEFI 环境下可能无法启动。经测试，FreeBSD 13.0-RELEASE 可正常启动。
+> FreeBSD Bug 250580 – VMware UEFI guests crash in virtual hardware after r366691 [EB/OL]. (2020-10-24)[2026-04-04]. <https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=250580>，FreeBSD 11-RELEASE/12-RELEASE 在 VMware 的 UEFI 环境下可能无法启动。经测试，FreeBSD 13.0-RELEASE 可正常启动。
 
 ![VMware 安装 FreeBSD](../.gitbook/assets/vmware-13.png)
 
@@ -144,7 +144,7 @@ VMware 的半虚拟化驱动程序的开源实现 open-vm-tools 通过 HGFS（Ho
 
 > **技巧**
 >
-> 如果屏幕显示不正常（过大），请尝试以下操作：编辑虚拟机设置→硬件→显示器→监视器→指定监视器设置→任意监视器的最大分辨率，设置为宿主机的分辨率或略低于宿主机分辨率。具体步骤可参考故障排除部分。
+> 如果屏幕显示不正常（过大），请尝试以下操作：编辑虚拟机设置 → 硬件 → 显示器 → 监视器 → 指定监视器设置 → 任意监视器的最大分辨率，设置为宿主机的分辨率或略低于宿主机分辨率。具体步骤可参考故障排除部分。
 
 ### 鼠标集成：宿主机与虚拟机鼠标自由切换
 
@@ -282,9 +282,9 @@ Downloads
 
 ### 参考文献
 
-- MaRcOGO. 解决 vmware 上 Ubuntu 共享文件夹[EB/OL]. (2022-07)[2026-03-26]. <https://www.cnblogs.com/MaRcOGO/p/16463460.html>. 介绍 VMware 共享文件夹配置方法。
-- FreeBSD Forums. fuse: failed to open fuse device[EB/OL]. [2026-03-26]. <https://forums.freebsd.org/threads/fuse-failed-to-open-fuse-device.44544/>. 解决了 fuse 设备无法打开的问题（如 `fuse: failed to open fuse device: No such file or directory`），为共享文件夹配置提供了关键参考。
-- FreeBSD Forums. VMware shared folders[EB/OL]. [2026-03-26]. <https://forums.freebsd.org/threads/vmware-shared-folders.10318/>. 详细介绍了 FreeBSD 下 VMware 共享文件夹的具体挂载方法。
+- MaRcOGO. 解决 vmware 上 Ubuntu 共享文件夹 [EB/OL]. (2022-07)[2026-03-26]. <https://www.cnblogs.com/MaRcOGO/p/16463460.html>. 介绍 VMware 共享文件夹配置方法。
+- FreeBSD Forums. fuse: failed to open fuse device [EB/OL]. [2026-03-26]. <https://forums.freebsd.org/threads/fuse-failed-to-open-fuse-device.44544/>. 解决了 fuse 设备无法打开的问题（如 `fuse: failed to open fuse device: No such file or directory`），为共享文件夹配置提供了关键参考。
+- FreeBSD Forums. VMware shared folders [EB/OL]. [2026-03-26]. <https://forums.freebsd.org/threads/vmware-shared-folders.10318/>. 详细介绍了 FreeBSD 下 VMware 共享文件夹的具体挂载方法。
 
 ## 故障排除与未竟事宜
 
@@ -300,7 +300,7 @@ Downloads
 
 ![VMware 安装 FreeBSD](../.gitbook/assets/vmware-16.png)
 
-硬件→显示→监视器→指定监视器设置→任意监视器的最大分辨率 (M)，由默认最大的 `2560 x 1600`（2.5K / WQXGA）改为其他较小值，也可以自定义数值。
+硬件 → 显示 → 监视器 → 指定监视器设置 → 任意监视器的最大分辨率 (M)，由默认最大的 `2560 x 1600`（2.5K / WQXGA）改为其他较小值，也可以自定义数值。
 
 - 没有声音
 

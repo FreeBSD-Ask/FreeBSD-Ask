@@ -45,8 +45,8 @@ FreeBSD 官方 rsync 服务不向公众开放，且项目不接受官方二级�
 
 参考文献：
 
-- delphij. FreeBSD.org 这次的入侵事件[EB/OL]. (2012-12-17)[2026-03-25]. <https://blog.delphij.net/posts/2012/12/freebsdorg-2/>. 中文说明。
-- FreeBSD Project. FreeBSD.org intrusion announced November 17th 2012[EB/OL]. (2012-11-17)[2026-03-25]. <https://www.freebsd.org/news/2012-compromise.html>. FreeBSD 项目官方说明。
+- delphij. FreeBSD.org 这次的入侵事件 [EB/OL]. (2012-12-17)[2026-03-25]. <https://blog.delphij.net/posts/2012/12/freebsdorg-2/>. 中文说明。
+- FreeBSD Project. FreeBSD.org intrusion announced November 17th 2012 [EB/OL]. (2012-11-17)[2026-03-25]. <https://www.freebsd.org/news/2012-compromise.html>. FreeBSD 项目官方说明。
 
 #### 传输机制因素
 
@@ -119,8 +119,8 @@ TUNA: <https://github.com/tuna/issues/issues/16>
 
 如果有条件搭建非官方镜像，可以使用 USTCLUG 所提供的同步脚本：
 
-1. USTCLUG. FreeBSD-pkg Script[EB/OL]. [2026-03-25]. <https://github.com/ustclug/ustcmirror-images/blob/master/freebsd-pkg/sync.sh>.
-2. USTCLUG. FreeBSD-ports Script[EB/OL]. [2026-03-25]. <https://github.com/ustclug/ustcmirror-images/blob/master/freebsd-ports/sync-ports.sh>.
+1. USTCLUG. FreeBSD-pkg Script [EB/OL]. [2026-03-25]. <https://github.com/ustclug/ustcmirror-images/blob/master/freebsd-pkg/sync.sh>.
+2. USTCLUG. FreeBSD-ports Script [EB/OL]. [2026-03-25]. <https://github.com/ustclug/ustcmirror-images/blob/master/freebsd-ports/sync-ports.sh>.
 
 来搭建非官方镜像站。赠人玫瑰，手有余香。
 

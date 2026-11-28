@@ -345,7 +345,7 @@ $ clashctl config regen
 
 ### 参考文献
 
-- wenyinos. 一个更完整、更优雅的 FreeBSD Clash / Mihomo 运行平台[EB/OL]. [2026-04-26]. <https://github.com/wenyinos/clash-freebsd>. 提供了 FreeBSD 下 Clash 代理的完整部署方案，支持订阅链接管理。
+- wenyinos. 一个更完整、更优雅的 FreeBSD Clash / Mihomo 运行平台 [EB/OL]. [2026-04-26]. <https://github.com/wenyinos/clash-freebsd>. 提供了 FreeBSD 下 Clash 代理的完整部署方案，支持订阅链接管理。
 
 ### 未竟事宜
 

@@ -43,7 +43,7 @@ UNIX 在后期发展中渐趋封闭，最初作为开放的研究项目（受当
 >
 >如何理解“这样取得了统治地位的传统首先与通常都使它所‘传下’的东西难于接近，竟至于倒把这些东西 **掩盖起来了**。流传下来的不少范畴和概念本来曾以真切的方式从源始的‘源头’汲取出来，传统却赋予承传下来的东西以 **不言而喻** 的性质，并 **堵塞了** 通达‘源头’的道路。传统甚至使我们 **忘掉了** 这样的渊源。”
 
-Linux 是 Linux 内核与 GNU 软件的组合体，在发展过程中不断融入 GNU 理念，最终形成 GNU/Linux 操作系统。尽管 GNU 的贡献巨大，其作用却常被低估。这一现象的部分原因在于 Linux 内核的开发由林纳斯·托瓦兹（Linus Torvalds）主导，而托瓦兹对自由软件基金会及理查德·马修·斯托曼的理念并不完全认同。Linux 内核项目与自由软件运动乃至严格的开源理念之间存在一定的分歧（例如，Linux 内核包含了一些不符合自由软件或严格开源定义的二进制固件模块〔参见 **Linux-libre**〕）。此外，Linux 内核采用的是 GPLv2 许可证，而非 GNU 所推荐的 GPLv3。
+Linux 是 Linux 内核与 GNU 软件的组合体，在发展过程中不断融入 GNU 理念，最终形成 GNU/Linux 操作系统。尽管 GNU 的贡献巨大，其作用却常被低估。这一现象的部分原因在于 Linux 内核的开发由林纳斯·托瓦兹（Linus Torvalds）主导，而托瓦兹对自由软件基金会及理查德·马修·斯托曼的理念并不完全认同。Linux 内核项目与自由软件运动乃至严格的开源理念之间存在一定的分歧（例如，Linux 内核包含了一些不符合自由软件或严格开源定义的二进制固件模块 〔 参见 **Linux-libre** 〕）。此外，Linux 内核采用的是 GPLv2 许可证，而非 GNU 所推荐的 GPLv3。
 
 在 Linux 诞生之前，软件自由领域的代表性运动是“自由软件运动”（代表人物为理查德·马修·斯托曼）。Linux 的流行促成了另一种理念的兴起，即“开源运动”，代表人物包括开放源代码促进会（Open Source Initiative，OSI）的共同创始人、《UNIX 编程艺术》与《大教堂与集市》的作者埃里克·斯蒂芬·雷蒙德（Eric S. Raymond），以及 OSI 的另一位共同创始人、Debian 项目前领导人布鲁斯·佩伦斯（Bruce Perens）。OSI 所定义的开源标准源于 Debian 自由软件指导方针（Debian Free Software Guidelines，DFSG）。
 
@@ -51,11 +51,11 @@ Linux 是 Linux 内核与 GNU 软件的组合体，在发展过程中不断融�
 
 ### 参考文献
 
-- Linux Kernel Documentation. 1. Introduction — The Linux Kernel documentation[EB/OL]. [2026-03-26]. <https://www.kernel.org/doc/html/latest/process/1.Intro.html>.
-- Linux Kernel Documentation. Linux kernel licensing rules — The Linux Kernel documentation[EB/OL]. [2026-03-26]. <https://www.kernel.org/doc/html/latest/process/license-rules.html>.
-- Stallman R. The GNU Manifesto[EB/OL]. [2026-03-26]. <https://www.gnu.org/gnu/manifesto.html>. GNU 宣言。
-- Linux-libre Project. Linux-libre[EB/OL]. [2026-03-26]. <https://www.fsfla.org/ikiwiki/selibre/linux-libre/>. 一款由拉丁美洲自由软件基金会（FSFLA）维护的去除所有二进制固件的 Linux 内核变体
-- 海德格尔. 存在与时间[M]. 陈嘉映, 王庆节, 译. 修订第 2 版. 北京: 商务印书馆, 2015: 28. ISBN：978-7-100-11067-9.
+- Linux Kernel Documentation. 1. Introduction — The Linux Kernel documentation [EB/OL]. [2026-03-26]. <https://www.kernel.org/doc/html/latest/process/1.Intro.html>.
+- Linux Kernel Documentation. Linux kernel licensing rules — The Linux Kernel documentation [EB/OL]. [2026-03-26]. <https://www.kernel.org/doc/html/latest/process/license-rules.html>.
+- Stallman R. The GNU Manifesto [EB/OL]. [2026-03-26]. <https://www.gnu.org/gnu/manifesto.html>. GNU 宣言。
+- Linux-libre Project. Linux-libre [EB/OL]. [2026-03-26]. <https://www.fsfla.org/ikiwiki/selibre/linux-libre/>. 一款由拉丁美洲自由软件基金会（FSFLA）维护的去除所有二进制固件的 Linux 内核变体
+- 海德格尔. 存在与时间 [M]. 陈嘉映, 王庆节, 译. 修订第 2 版. 北京: 商务印书馆, 2015: 28. ISBN：978-7-100-11067-9.
 
 ## 自由软件运动与开源运动的张力
 
@@ -69,11 +69,11 @@ Linux 是 Linux 内核与 GNU 软件的组合体，在发展过程中不断融�
 >
 > GNU 项目并不倡导“开源”。我们从不用这个词，除非是为了表达与它的分歧。我们代表的是自由软件（Free Software）——自由如同自由的言论。我们致力于在计算中为用户争取自由。
 >
-> 请参见：free-software-even-more-important[EB/OL]. [2026-03-26]. <https://gnu.org/philosophy/free-software-even-more-important.html>.
+> 请参见：free-software-even-more-important [EB/OL]. [2026-03-26]. <https://gnu.org/philosophy/free-software-even-more-important.html>.
 >
 > “开源”这个词是一些反对自由软件运动的人发明的——他们与我们意见相左。他们想谈论同样的软件，却又掩盖自由的理念。
 >
-> 关于自由软件与开源的区别，请参见：open-source-misses-the-point[EB/OL]. [2026-03-26]. <https://gnu.org/philosophy/open-source-misses-the-point.html>.
+> 关于自由软件与开源的区别，请参见：open-source-misses-the-point [EB/OL]. [2026-03-26]. <https://gnu.org/philosophy/open-source-misses-the-point.html>.
 >
 > 另请阅读叶夫根尼·莫罗佐夫（Evgeny Morozov）的文章：<https://thebaffler.com/salvos/the-meme-hustler>，他在文中也探讨了这一点。
 >
@@ -95,9 +95,9 @@ Linux 是 Linux 内核与 GNU 软件的组合体，在发展过程中不断融�
 
 ### 参考文献
 
-- Debian Project. Debian GNU/Hurd[EB/OL]. [2026-04-17]. <https://www.debian.org/ports/hurd/>. Debian GNU/Hurd 官方页面，2025 年 8 月 10 日发布了 Debian GNU/Hurd 2025（基于 Debian sid 在 Trixie 发布时的快照，大部分源代码与 Trixie 相同；这是官方的 Debian GNU/Hurd 移植版发布，但非官方的 Debian 发行版）。
+- Debian Project. Debian GNU/Hurd [EB/OL]. [2026-04-17]. <https://www.debian.org/ports/hurd/>. Debian GNU/Hurd 官方页面，2025 年 8 月 10 日发布了 Debian GNU/Hurd 2025（基于 Debian sid 在 Trixie 发布时的快照，大部分源代码与 Trixie 相同；这是官方的 Debian GNU/Hurd 移植版发布，但非官方的 Debian 发行版）。
 - GNU Project. What is the Hurd?[EB/OL]. [2026-04-17]. <https://www.gnu.org/software/hurd/hurd/what_is_the_gnu_hurd.html>. GNU Hurd 项目介绍，阐述其微内核架构设计理念。
-- Open Source Initiative. The Open Source Definition[EB/OL]. (2024-02-16)[2026-03-26]. <https://opensource.org/osd>.
+- Open Source Initiative. The Open Source Definition [EB/OL]. (2024-02-16)[2026-03-26]. <https://opensource.org/osd>.
 
 ## 附录：自由软件与开源软件的常见误解辨析
 
@@ -107,8 +107,8 @@ Linux 是 Linux 内核与 GNU 软件的组合体，在发展过程中不断融�
 
 这两个词语含义和用法均不相同。
 
-- “盈利”：名词，扣除成本后获得的利润，也作赢利。引自中国社会科学院语言研究所词典编辑室，编. 现代汉语词典[M]. 第 7 版. 北京：商务印书馆，2016：1572. ISBN: 978-7-100-12450-8.
-- “营利”：动词，谋求利润。引自中国社会科学院语言研究所词典编辑室，编. 现代汉语词典[M]. 第 7 版. 北京：商务印书馆，2016：1572. ISBN: 978-7-100-12450-8.
+- “盈利”：名词，扣除成本后获得的利润，也作赢利。引自中国社会科学院语言研究所词典编辑室，编. 现代汉语词典 [M]. 第 7 版. 北京：商务印书馆，2016：1572. ISBN: 978-7-100-12450-8.
+- “营利”：动词，谋求利润。引自中国社会科学院语言研究所词典编辑室，编. 现代汉语词典 [M]. 第 7 版. 北京：商务印书馆，2016：1572. ISBN: 978-7-100-12450-8.
 
 ### 自由软件定义：四项基本自由
 
@@ -149,9 +149,9 @@ OSI 基于开源定义（OSD）所认证的开源许可证，已成为全球公�
 
 ### 关于各种软件的定义
 
-根据自由软件基金会. 自由与非自由软件的分类[EB/OL]. (2025-12-28)[2026-03-26]. <https://www.gnu.org/philosophy/categories.zh-cn.html>. 定义如下：
+根据自由软件基金会. 自由与非自由软件的分类 [EB/OL]. (2025-12-28)[2026-03-26]. <https://www.gnu.org/philosophy/categories.zh-cn.html>. 定义如下：
 
-- 自由软件：符合上述四项基本自由定义的软件即称为自由软件。推论：商业软件可以是自由软件，商业不等于非自由。引证 1：自由软件基金会. 什么是自由软件？[EB/OL]. [2026-03-26]. <https://www.gnu.org/philosophy/free-sw.zh-cn.html>. 引证 2：Free Software Foundation. Words to Avoid (or Use with Care) Because They Are Loaded or Confusing[EB/OL]. [2026-03-26]. <https://www.gnu.org/philosophy/words-to-avoid.html>.“Commercial”部分。
+- 自由软件：符合上述四项基本自由定义的软件即称为自由软件。推论：商业软件可以是自由软件，商业不等于非自由。引证 1：自由软件基金会. 什么是自由软件？[EB/OL]. [2026-03-26]. <https://www.gnu.org/philosophy/free-sw.zh-cn.html>. 引证 2：Free Software Foundation. Words to Avoid (or Use with Care) Because They Are Loaded or Confusing [EB/OL]. [2026-03-26]. <https://www.gnu.org/philosophy/words-to-avoid.html>.“Commercial”部分。
 - 开源软件：使用上述开源协议授权的软件。所有自由软件都是开源软件，但并非所有开源软件都是自由软件。二者的定义与理念均存在差异。自由软件是开源软件的充分不必要条件。
 
 ![自由软件与开源软件的包含关系](../.gitbook/assets/mermaid-freesoft.png)
@@ -194,10 +194,10 @@ OSI 基于开源定义（OSD）所认证的开源许可证，已成为全球公�
 
 ### 参考文献
 
-- 自由软件基金会. 自由与非自由软件的分类[EB/OL]. [2026-03-26]. <https://www.gnu.org/philosophy/categories.zh-cn.html>.
-- Open Source Initiative. Licenses - Open Source Initiative[EB/OL]. [2026-03-26]. <https://opensource.org/licenses>.
-- Open Source Initiative. International Authority & Recognition - Open Source Initiative[EB/OL]. (2025-06-03)[2026-03-26]. <https://opensource.org/about/authority>.
-- Debian Project. Debian Social Contract[EB/OL]. (2022-10-01)[2026-03-26]. <https://www.debian.org/social_contract#guidelines>. DFSG。
+- 自由软件基金会. 自由与非自由软件的分类 [EB/OL]. [2026-03-26]. <https://www.gnu.org/philosophy/categories.zh-cn.html>.
+- Open Source Initiative. Licenses - Open Source Initiative [EB/OL]. [2026-03-26]. <https://opensource.org/licenses>.
+- Open Source Initiative. International Authority & Recognition - Open Source Initiative [EB/OL]. (2025-06-03)[2026-03-26]. <https://opensource.org/about/authority>.
+- Debian Project. Debian Social Contract [EB/OL]. (2022-10-01)[2026-03-26]. <https://www.debian.org/social_contract#guidelines>. DFSG。
 - 自由软件基金会. 什么是自由软件？[EB/OL]. [2026-03-26]. <https://www.gnu.org/philosophy/free-sw.zh-cn.html>. 引用自由软件基金会相关内容来定义自由软件的自由。
 
 ## 课后习题

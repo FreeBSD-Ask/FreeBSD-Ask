@@ -197,8 +197,8 @@ Proceed with deinstalling packages? [y/N]: # 输入 y 按回车键即可完成�
 
 #### 参考文献
 
-- FreeBSD Project. pkg delete -- deletes packages from the database and the system[EB/OL]. [2026-03-25]. <https://man.freebsd.org/cgi/man.cgi?query=pkg-delete&sektion=8>. 提供了 pkg 命令删除软件包的详细规范与参数说明。
-- FreeBSD Project. pkg(7) -- a utility for manipulating packages[EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7>. FreeBSD 包管理工具手册页。
+- FreeBSD Project. pkg delete -- deletes packages from the database and the system [EB/OL]. [2026-03-25]. <https://man.freebsd.org/cgi/man.cgi?query=pkg-delete&sektion=8>. 提供了 pkg 命令删除软件包的详细规范与参数说明。
+- FreeBSD Project. pkg(7) -- a utility for manipulating packages [EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=7>. FreeBSD 包管理工具手册页。
 
 ## 列出 pkg 包安装的文件
 
@@ -401,7 +401,7 @@ jbig2dec-0.20_1: /usr/local/lib/libjbig2dec.so misses libmd.so.6
 
 #### 附录：`bsdadminscripts2` 扩展用法及参考文献
 
-- lonkamikaze. BSD Administration Scripts II[EB/OL]. [2026-03-25]. <https://github.com/lonkamikaze/bsda2>. 提供 FreeBSD 系统管理辅助工具集，含包完整性检查等功能。
+- lonkamikaze. BSD Administration Scripts II [EB/OL]. [2026-03-25]. <https://github.com/lonkamikaze/bsda2>. 提供 FreeBSD 系统管理辅助工具集，含包完整性检查等功能。
 
 若使用了 PkgBase，`bsdadminscripts2` 可 **检查系统的完整性**，找出哪些系统文件遭到了篡改。
 
@@ -417,7 +417,7 @@ FreeBSD-runtime-15.snap20241004232339: checksum mismatch for /etc/master.passwd
 - `bsdadminscripts2` 也可查找当前系统的过时软件：
 
 ```sh
-# pkg_version -ql\<
+# pkg_version -ql \<
 akonadi-23.08.5_1
 build2-0.17.0
 chromium-128.0.6613.137

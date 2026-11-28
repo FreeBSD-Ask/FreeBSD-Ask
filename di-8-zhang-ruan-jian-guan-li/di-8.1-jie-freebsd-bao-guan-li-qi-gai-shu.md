@@ -24,8 +24,8 @@ FreeBSD 软件管理体系的整体架构如下：
 | Ports 源 | 在 Port 中的 Makefile 文件里会定义若干软件包源代码的地址，该软件源用于拉取这些源代码（因为从官方上游拉取速度有时不理想） | 等同于 Gentoo 的 [Distfiles 源](https://mirrors.ustc.edu.cn/help/gentoo.html)。如果不需要以源代码方式编译软件，可以不配置 |
 | freebsd-update | 用于更新基本系统（内核 + 用户空间） | 支持 ALPHA、BETA、RC、RELEASE 版本；STABLE/CURRENT 分支不提供二进制更新 |
 | PkgBase | 将 FreeBSD 基本系统（内核 + 用户空间）打包成 pkg 包，使用 pkg(8) 管理基本系统，是 FreeBSD 提供的新的基本系统安装与更新方式 | FreeBSD 15.0 中作为技术预览引入：虚拟机与云镜像默认使用 PkgBase，物理机默认仍为传统方式。14.x 可手动启用供评估测试。安装时可在 bsdinstall(8) 中选择使用 PkgBase（FreeBSD-base 源），原有 freebsd-update(8) 与 distribution 集方式在 15.x 生命周期内仍受支持（计划在 FreeBSD 16 中移除，届时 PkgBase 将成为标准方式）。基本系统升级/维护使用 `pkg upgrade`。生产环境建议继续评估其稳定性。需配置 FreeBSD-base 源（见下文）。参考 [PkgBase Wiki](https://wiki.freebsd.org/PkgBase)。PkgBase 实际上由存储库 `freebsd-src` 构建而来，与 Ports 完全无关。FreeBSD 基本系统始终是独立于 Ports 而自存的 |
-| kernel modules（kmods） | 内核模块源（包含无线网卡驱动、以太网卡驱动、DRM 显卡驱动等），用于解决小版本之间可能存在的 ABI 不兼容问题 | 参见：Possible solution to the drm-kmod kernel mismatch after upgrade from Bapt[EB/OL]. [2026-03-26]. <https://forums.freebsd.org/threads/possible-solution-to-the-drm-kmod-kernel-mismatch-after-upgrade-from-bapt.96058/#post-682984>、CFT: repository for kernel modules[EB/OL]. [2026-03-26]. <https://lists.freebsd.org/archives/freebsd-ports/2024-December/006997.html>。可以使用命令 `fwget` 自动安装所需固件 |
-| FreeBSD（pub） | 提供 ISO 安装镜像、文档、开发资料和 `snapshots`，在系统安装、系统救援和开发参考时有很大帮助 | 此处的 Pub，指的是官方的 <https://ftp.freebsd.org/pub/FreeBSD/>。其性质类似于普通的镜像分发仓库，与 debian-cd、ubuntu-releases 等属于同一类型。目前已知全量同步 FreeBSD（Pub）源的镜像站：<https://mirrors.nju.edu.cn/freebsd>。其提供了完整的目录结构（如 `snapshots`、`development`），且更新较为及时，参见：FreeBSD.org ftp server[EB/OL]. [2026-03-26]. <https://ftp.freebsd.org/pub/FreeBSD/> 目录结构 |
+| kernel modules（kmods） | 内核模块源（包含无线网卡驱动、以太网卡驱动、DRM 显卡驱动等），用于解决小版本之间可能存在的 ABI 不兼容问题 | 参见：Possible solution to the drm-kmod kernel mismatch after upgrade from Bapt [EB/OL]. [2026-03-26]. <https://forums.freebsd.org/threads/possible-solution-to-the-drm-kmod-kernel-mismatch-after-upgrade-from-bapt.96058/#post-682984>、CFT: repository for kernel modules [EB/OL]. [2026-03-26]. <https://lists.freebsd.org/archives/freebsd-ports/2024-December/006997.html>。可以使用命令 `fwget` 自动安装所需固件 |
+| FreeBSD（pub） | 提供 ISO 安装镜像、文档、开发资料和 `snapshots`，在系统安装、系统救援和开发参考时有很大帮助 | 此处的 Pub，指的是官方的 <https://ftp.freebsd.org/pub/FreeBSD/>。其性质类似于普通的镜像分发仓库，与 debian-cd、ubuntu-releases 等属于同一类型。目前已知全量同步 FreeBSD（Pub）源的镜像站：<https://mirrors.nju.edu.cn/freebsd>。其提供了完整的目录结构（如 `snapshots`、`development`），且更新较为及时，参见：FreeBSD.org ftp server [EB/OL]. [2026-03-26]. <https://ftp.freebsd.org/pub/FreeBSD/> 目录结构 |
 
 ## 理解 pkg 的 quarterly 季度分支与滚动更新的 latest 分支
 
@@ -119,13 +119,13 @@ quarterly 分支类似于 Debian 的 Stable 版本，固定软件包版本并仅
 
 ### 参考文献
 
-- FreeBSD Project. Ports/QuarterlyBranch[EB/OL]. [2026-03-25]. <https://wiki.freebsd.org/Ports/QuarterlyBranch>. 说明 Ports 季度分支的创建规则与维护策略。
-- FreeBSD Project. pkg -- package manager[EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8>. FreeBSD 包管理器手册页。
-- Debian. DebianStability[EB/OL]. [2026-03-26]. <https://wiki.debian.org/DebianStability>. 即稳定的意思
-- Debian. Chapter 3. Choosing a Debian distribution[EB/OL]. [2026-03-26]. <https://www.debian.org/doc/manuals/debian-faq/choosing.en.html#s3.1.1>. 根据此处实际上是固定的意思
-- Debian. 选择一个 Debian 发布版本[EB/OL]. [2026-03-26]. <https://www.debian.org/doc/manuals/debian-faq/choosing.zh-cn.html>. 第 3 章中文版。
+- FreeBSD Project. Ports/QuarterlyBranch [EB/OL]. [2026-03-25]. <https://wiki.freebsd.org/Ports/QuarterlyBranch>. 说明 Ports 季度分支的创建规则与维护策略。
+- FreeBSD Project. pkg -- package manager [EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8>. FreeBSD 包管理器手册页。
+- Debian. DebianStability [EB/OL]. [2026-03-26]. <https://wiki.debian.org/DebianStability>. 即稳定的意思
+- Debian. Chapter 3. Choosing a Debian distribution [EB/OL]. [2026-03-26]. <https://www.debian.org/doc/manuals/debian-faq/choosing.en.html#s3.1.1>. 根据此处实际上是固定的意思
+- Debian. 选择一个 Debian 发布版本 [EB/OL]. [2026-03-26]. <https://www.debian.org/doc/manuals/debian-faq/choosing.zh-cn.html>. 第 3 章中文版。
 - Debian. 2.2. Are there package upgrades in “stable”?[EB/OL]. [2026-03-26]. <https://www.debian.org/doc/manuals/debian-faq/getting-debian.en.html#updatestable>. 此处指出软件不会有功能性更新。
-- FreeBSD Project. pkg.freebsd.org[EB/OL]. [2026-03-26]. <https://pkg.freebsd.org/>. 也并非所有架构都提供了 pkg 源，与平台支持等级有关。
+- FreeBSD Project. pkg.freebsd.org [EB/OL]. [2026-03-26]. <https://pkg.freebsd.org/>. 也并非所有架构都提供了 pkg 源，与平台支持等级有关。
 
 ## Ports 与 Port 概述
 
@@ -154,7 +154,7 @@ NetBSD 和 OpenBSD 也使用 Ports，但实现方式并不通用。
 
 #### 参考文献
 
-- FreeBSD-Ports-Announce. Happy 20th birthday FreeBSD ports tree![EB/OL]. (2014-08)[2026-03-25]. <https://lists.freebsd.org/pipermail/freebsd-ports-announce/2014-August/000088.html>. 纪念 FreeBSD Ports 诞生 20 周年，回顾其历史演进与发展历程。
+- FreeBSD-Ports-Announce. Happy 20th birthday FreeBSD ports tree! [EB/OL]. (2014-08)[2026-03-25]. <https://lists.freebsd.org/pipermail/freebsd-ports-announce/2014-August/000088.html>. 纪念 FreeBSD Ports 诞生 20 周年，回顾其历史演进与发展历程。
 
 ### Ports 与 Port 释义
 

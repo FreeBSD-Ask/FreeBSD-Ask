@@ -110,7 +110,7 @@
   - 第 16 章“存储与文件系统管理”改名为“存储管理”
   - “17.1 Windows 文件系统”：完全重写“NTFS 文件系统”
   - 第 16 章新增章节：USB 存储设备、虚拟内存盘
-  - 拆分“16.1 UFS 文件系统”到第 18 章“UFS 文件系统”（新增18.2 添加 UFS 磁盘）
+  - 拆分“16.1 UFS 文件系统”到第 18 章“UFS 文件系统”（新增 18.2 添加 UFS 磁盘）
   - 拆分“18.11 加密磁盘分区”
   - 新增第 17 章“其他文件系统”，由第 16 章“存储与文件系统管理”拆分而来
 - 2026.5.29
@@ -579,7 +579,7 @@
   - 针对 fwget 工具无法为 RTL8125 2.5GbE 以太网卡安装驱动的问题提交：[Bug 289862 - fwget(8) does not support Realtek Ethernet (RTL8125 2.5GbE, realtek-re-kmod) despite packages being available](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=289862)。
 - 2025.9.23
   - 在安装过程中直接引入 video 组。
-  - 切勿使用 freebsd-update 升级至 15.0-ALPHA3 版本。该操作会在安装 libsys 之前先安装新版 libc，从而导致系统损坏。我们将修复 freebsd-update 以确保按正确顺序安装库文件，但在相关补丁（及相应的勘误通知）发布之前，此升级方式暂不可用。—— Colin Percival FreeBSD 发布工程负责人& EC2 平台维护者。参见：003244[EB/OL]. [2026-03-26]. <https://lists.freebsd.org/archives/freebsd-stable/2025-September/003244.html>.
+  - 切勿使用 freebsd-update 升级至 15.0-ALPHA3 版本。该操作会在安装 libsys 之前先安装新版 libc，从而导致系统损坏。我们将修复 freebsd-update 以确保按正确顺序安装库文件，但在相关补丁（及相应的勘误通知）发布之前，此升级方式暂不可用。—— Colin Percival FreeBSD 发布工程负责人& EC2 平台维护者。参见：003244 [EB/OL]. [2026-03-26]. <https://lists.freebsd.org/archives/freebsd-stable/2025-September/003244.html>.
 - 2025.9.22
   - 如果普通用户没有被加入到 video 组（wheel 还不够），那么在 KDE 的设置中，“关于此系统”中的“显卡驱动”将永远显示为“llvmpipe”。且 Wayland 下普通用户将无权调用 GPU。
   - “6.3 KDE6（X11）”新增“附录：展开任务栏图标”
@@ -634,7 +634,7 @@
 ## 2025 年第二季度
 
 - 2025.6.24
-  - FreeBSD 14.3 的 Wi-Fi country select 有问题。选哪个都是这个报错：`Error while applying chosen settings  (unknown regdomain Expected  eval: Use: not found)` 参见：Bug 287538 - Installer error on setting regdomain[EB/OL]. [2026-03-26]. <https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=287538>。替代方法是手动写，参照无线网络章节。
+  - FreeBSD 14.3 的 Wi-Fi country select 有问题。选哪个都是这个报错：`Error while applying chosen settings  (unknown regdomain Expected  eval: Use: not found)` 参见：Bug 287538 - Installer error on setting regdomain [EB/OL]. [2026-03-26]. <https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=287538>。替代方法是手动写，参照无线网络章节。
 - 2025.6.23
   - 3.6 文本编辑器新增：microsoft-edit
 - 2025.6.21
@@ -1391,7 +1391,7 @@
   - “第 5.7 节 安装 QQ”：删除“Linux QQ 2.x （GTK 2.0）”，已弃用
   - “第 5.7 节 安装 QQ”：更新相关教程到新版 QQ
 - 2023.3.24
-  - 不要选`local_unbound`，会影响 DNS，见 [https://bugs.freebsd.org/bugzilla/show\_bug.cgi?id=262290](https://bugs.freebsd.org/bugzilla/show\_bug.cgi?id=262290)。
+  - 不要选 `local_unbound`，会影响 DNS，见 [https://bugs.freebsd.org/bugzilla/show\_bug.cgi?id=262290](https://bugs.freebsd.org/bugzilla/show\_bug.cgi?id=262290)。
 - 2023.3.22
   - “第 23.1 节 恢复模式与密码重置”：重写 ZFS 挂载
 - 2023.3.10
@@ -1448,7 +1448,7 @@
 - 2022.10.15
   - 新增“第五节 使用 bhyve 安装 Windows 11”
 - 2022.10.12
-  - 新增“第〇节 如何订阅 FreeBSD 邮件列表”
+  - 新增“第 〇 节 如何订阅 FreeBSD 邮件列表”
 - 2022.10.6
   - 实质性填充“第二节 安装 CDE”
 
@@ -1511,7 +1511,7 @@
   - 增补“第三节 安装 Gnome”
   - 实质性填充“第十三节 无线蓝牙鼠标的设置”
 - 2022.3.3
-  - 增补 FreeBSD“第〇章 图解安装”
+  - 增补 FreeBSD“第 〇 章 图解安装”
 - 2022.3.2
   - 增补“第三节 FreeBSD 13.0 安装——基于 VMware Workstation Pro 16”
 - 2022.2.9
@@ -1554,14 +1554,14 @@
   - 实质性填充 OpenBSD“第三节 切换软件源”
   - 实质性填充 OpenBSD“第五节 桌面与其他软件”
 - 2021.12.14
-  - 实质性填充 DragonFly BSD“第〇节 概述”
+  - 实质性填充 DragonFly BSD“第 〇 节 概述”
 - 2021.12.13
   - 实质性填充“第一节 恢复模式与密码重置”
   - 实质性填充“第四节 ee 用法及网络配置”
 - 2021.12.12
   - 重写“第三节 磁盘扩容”
   - 实质性填充“第四节 Firefox 与 Chromium 安装”
-  - 实质性新增 FreeBSD“第〇章 图解安装”
+  - 实质性新增 FreeBSD“第 〇 章 图解安装”
   - 实质性填充“第八节 PostgreSQL”
   - 实质性填充“第五节 MySQL 8.X”
   - 实质性填充“第四节 MySQL 5.X”

@@ -152,7 +152,7 @@
 | OpenBSD | / | 1995 年由 Theo de Raadt 从 NetBSD 分叉创立的注重安全的 BSD 操作系统 |
 | NetBSD | / | 于 1993 年创立的注重可移植性的 BSD 操作系统 |
 | DragonFly BSD | / | 于 2003 年由 Matthew Dillon 从 FreeBSD 4.8 分叉出来的 BSD 操作系统 |
-| LLVM | / | LLVM 不是缩写（曾代表 Low Level Virtual Machine，后官方不再将其视为缩写），指一组模块化和可重用的编译程序和工具链技术项目（参见 LLVM Project. LLVM FAQ[EB/OL]. [2026-04-16]. <https://llvm.org/>。该页面为 LLVM 官方概览页） |
+| LLVM | / | LLVM 不是缩写（曾代表 Low Level Virtual Machine，后官方不再将其视为缩写），指一组模块化和可重用的编译程序和工具链技术项目（参见 LLVM Project. LLVM FAQ [EB/OL]. [2026-04-16]. <https://llvm.org/>。该页面为 LLVM 官方概览页） |
 | 编译程序 | / | Compiler，又称编译器，将高级编程语言源代码翻译为机器码或中间代码的程序 |
 | 解释程序 | / | Interpreter，又称解释器，逐条读取并执行高级编程语言源代码的程序 |
 | Clang | / | LLVM 项目的 C/C++ 语言前端和工具基础设施 |

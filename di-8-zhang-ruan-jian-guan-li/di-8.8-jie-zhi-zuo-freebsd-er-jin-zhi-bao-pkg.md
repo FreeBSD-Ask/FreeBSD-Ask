@@ -252,11 +252,11 @@ jobs:
 
 ## 参考文献
 
-- FreeBSD Project. pkg-create -- a utility for creating software package distributions[EB/OL]. [2026-10-18]. <https://man.freebsd.org/cgi/man.cgi?query=pkg-create&sektion=8>. 本文中 `pkg create` 的参数、`+MANIFEST` 字段与 plist 格式均以此为准。
-- FreeBSD Project. pkg-query -- query information from the local package database[EB/OL]. [2026-10-18]. <https://man.freebsd.org/cgi/man.cgi?query=pkg-query&sektion=8>. `pkg query` 的格式说明符列表。
-- FreeBSD Project. pkg -- package manager[EB/OL]. [2026-10-18]. <https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8>. 本地包数据库位于 SQLite 数据库文件 /var/db/pkg/local.sqlite。
+- FreeBSD Project. pkg-create -- a utility for creating software package distributions [EB/OL]. [2026-10-18]. <https://man.freebsd.org/cgi/man.cgi?query=pkg-create&sektion=8>. 本文中 `pkg create` 的参数、`+MANIFEST` 字段与 plist 格式均以此为准。
+- FreeBSD Project. pkg-query -- query information from the local package database [EB/OL]. [2026-10-18]. <https://man.freebsd.org/cgi/man.cgi?query=pkg-query&sektion=8>. `pkg query` 的格式说明符列表。
+- FreeBSD Project. pkg -- package manager [EB/OL]. [2026-10-18]. <https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8>. 本地包数据库位于 SQLite 数据库文件 /var/db/pkg/local.sqlite。
 - FreeBSD Project. pkg-script -- shell scripts that are run by pkg(8)[EB/OL]. [2026-10-18]. <https://man.freebsd.org/cgi/man.cgi?query=pkg-script&sektion=5>. 安装与卸载脚本的执行阶段。
-- vmactions. freebsd-vm[EB/OL]. [2026-10-18]. <https://github.com/vmactions/freebsd-vm>. 在 GitHub Actions 中启动 FreeBSD 虚拟机。
+- vmactions. freebsd-vm [EB/OL]. [2026-10-18]. <https://github.com/vmactions/freebsd-vm>. 在 GitHub Actions 中启动 FreeBSD 虚拟机。
 
 ## 课后习题
 

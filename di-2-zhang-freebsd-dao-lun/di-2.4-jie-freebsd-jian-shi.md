@@ -22,7 +22,7 @@ FreeBSD 发展关键里程碑
 
 - 1961 年：分时操作系统（Timesharing OS）
 
-在 20 世纪 60 年代初，分时操作系统诞生。1961 年 11 月，麻省理工学院的 Fernando Corbató 在 IBM 709 上首次演示了兼容分时系统（CTSS），即最早的分时系统之一。同期，曼彻斯特大学设计的 Atlas 计算机上也实现了 Atlas 监控程序，该系统于 1962 年 12 月 7 日正式投入运行，首次将虚拟存储器投入实际使用——虚拟存储器的概念则由德国物理学家 Fritz-Rudolf Güntsch 于 1957 年在其博士论文中率先提出（参见：Denning P J. Virtual Memory[J]. ACM Computing Surveys, 1970, 2(3): 153-189）。在那个时代，分时共享系统意味着两个人共用同一台计算机，通常需要安排一张小时时间表来规划使用计算机的时间。
+在 20 世纪 60 年代初，分时操作系统诞生。1961 年 11 月，麻省理工学院的 Fernando Corbató 在 IBM 709 上首次演示了兼容分时系统（CTSS），即最早的分时系统之一。同期，曼彻斯特大学设计的 Atlas 计算机上也实现了 Atlas 监控程序，该系统于 1962 年 12 月 7 日正式投入运行，首次将虚拟存储器投入实际使用——虚拟存储器的概念则由德国物理学家 Fritz-Rudolf Güntsch 于 1957 年在其博士论文中率先提出（参见：Denning P J. Virtual Memory [J]. ACM Computing Surveys, 1970, 2(3): 153-189）。在那个时代，分时共享系统意味着两个人共用同一台计算机，通常需要安排一张小时时间表来规划使用计算机的时间。
 
 - 1964 年：MULTICS（**多路复用** 信息和计算服务）
 
@@ -106,7 +106,7 @@ kqueue(2) 是旨在替代 select/poll 的创新解决方案，于 2000 年 7 月
 
 - 2001 年 11 月：EuroBSDCon
 
-EuroBSDCon 2001 于 2001 年 11 月 9 日至 11 日在英国布莱顿举行（EuroBSDCon. Short History of EuroBSDCon[EB/OL]. [2026-04-18]. <https://2024.eurobsdcon.org/history.html>.）。随着全球社区的不断扩大，EuroBSDCon 的目标是聚集在 BSD 操作系统家族及相关项目上工作的用户和开发者。
+EuroBSDCon 2001 于 2001 年 11 月 9 日至 11 日在英国布莱顿举行（EuroBSDCon. Short History of EuroBSDCon [EB/OL]. [2026-04-18]. <https://2024.eurobsdcon.org/history.html>.）。随着全球社区的不断扩大，EuroBSDCon 的目标是聚集在 BSD 操作系统家族及相关项目上工作的用户和开发者。
 
 - 2004 年 1 月 12 日：5.2-RELEASE
 
@@ -226,50 +226,50 @@ Alpha-Omega 项目先后审计了 FreeBSD 的 bhyve 虚拟机监视器和 Capsic
 
 ## 参考文献
 
-- OpenZFS. OpenZFS[EB/OL]. [2026-06-07]. <https://en.wikipedia.org/wiki/OpenZFS>.
-- FreeBSD Foundation. Infrastructure Modernization[EB/OL]. (2025-12-19)[2026-06-07]. <https://freebsdfoundation.org/blog/infrastructure-modernization-commissioned-by-the-sovereign-tech-agency/>.
-- FreeBSD Foundation. Contributing to FreeBSD Ports with Git[EB/OL]. [2026-06-07]. <https://freebsdfoundation.org/wp-content/uploads/2022/03/mingrone.pdf>.
-- Watson R N M, et al. CHERI: A Research Platform Deconflating Hardware Virtualization and Protection[C]//RESoLVE'12 Workshop, London, UK, 2012-03.
-- Gunkies. Power 6/32[EB/OL]. [2026-06-07]. <https://gunkies.org/wiki/Tahoe>.
-- Laier M. Packet Filter (pf) An Extended Introduction[EB/OL]. (2004-10-21)[2026-06-07]. <https://people.freebsd.org/~mlaier/sucon.pdf>. PF 移植报告。
-- Evans J. A Scalable Concurrent malloc(3) Implementation for FreeBSD[C]//BSDCan, 2006. 新型内存分配器的实现。
-- Dawidek P J. Porting the Solaris ZFS file system to the FreeBSD operating system[C]//AsiaBSDCon, 2007. ZFS 移植报告。
-- National Day Calendar. NEW DAY PROCLAMATION | NATIONAL FREEBSD DAY - June 19[EB/OL]. (2017-06-15)[2026-06-07]. <https://www.nationaldaycalendar.com/proclamations/new-day-proclamation-national-freebsd-day-june-19>. 美国国家日历。
-- FreeBSD Project. FreeBSD.org intrusion announced November 17th 2012[EB/OL]. (2012-11-17)[2026-06-06]. <https://www.freebsd.org/news/2012-compromise/>. FreeBSD 2012 入侵事件。
-- FreshPorts. ports-mgmt/poudriere-devel[EB/OL]. [2026-06-06]. <https://www.freshports.org/ports-mgmt/poudriere-devel/>. Port **poudriere** 添加日期为 2012-08-16。
-- FreeBSD Foundation. Development Project Update: Toolchain Modernization[EB/OL]. (202007)[2026-06-06]. <https://freebsdfoundation.org/wp-content/uploads/2020/07/Development-Project-Update-Toolchain-Modernization.pdf>.
-- Ritchie D M. The Evolution of the Unix Time-sharing System[EB/OL]. (1984)[2026-06-07]. <https://www.read.seas.harvard.edu/~kohler/class/aosref/ritchie84evolution.pdf>. 记载“In early 1970 we proposed acquisition of a PDP-11”。
-- Multicians. GE-635s at Project MAC and BTL[EB/OL]. [2026-06-07]. <https://dps8m.gitlab.io/w3/multicians.org/ge635.html>.
-- FreeBSD Foundation. Timeline[EB/OL]. [2026-03-25]. <https://freebsdfoundation.org/freebsd/timeline/>. FreeBSD 发展历史时间线。
-- McKusick M K, Neville-Neil G V, Watson R N M. FreeBSD 操作系统设计与实现[M]. 陈向群，郭立峰，叶顺平，译。原书第 2 版。北京：机械工业出版社，2021: VI. 记载“1995 年 OpenBSD 组从 NetBSD 组中分离出来”。
-- FreeBSD Foundation. Staff[EB/OL]. [2026-04-16]. <https://freebsdfoundation.org/about-us/our-team/>. 记载 Deb Goodkin 于 2005 年 8 月加入基金会，为首位雇员。
-- SeaGL. 25+ Years of FreeBSD and Why You Should Get Involved![EB/OL]. (2019-11-15)[2026-04-16]. <https://osem.seagl.org/conferences/seagl2019/program/proposals/611>. 记载 Deb Goodkin“joining as the first employee back in August 2005”。
-- FreeBSD Wiki. Jails[EB/OL]. [2026-04-16]. <https://wiki.freebsd.org/Jails>. 记载“Jails were introduced by Poul-Henning Kamp in March 2000 with FreeBSD 4.0-RELEASE”。
-- Watson R N M, et al. CHERI: A Hybrid Capability-System Architecture for Scalable Software Compartmentalization[C]//ISCA. 2015. CHERI 原始论文，阐述硬件能力架构扩展的设计与实现。
-- ACM. Fernando J (“Corby”) Corbato[EB/OL]. [2026-04-17]. <https://amturing.acm.org/award_winners/corbato_1009471.cfm>. 记载 CTSS 于 1961 年 11 月在 IBM 709 上首次演示。
-- Tom Van Vleck. The Multicians web site[EB/OL]. (2026-04-08)[2026-04-17]. <https://multicians.org/history.html>. 记载 Multics 项目历史，通用电气公司于 1964 年 8 月签约、贝尔实验室于 1964 年 11 月加入。
-- FreeBSD Project. Core Bylaws[EB/OL]. [2026-04-17]. <https://www.freebsd.org/internal/bylaws/>. 记载首次核心团队选举于 2000 年 9 月举行。
-- FreeBSD Foundation. Resolutions Document[EB/OL]. [2026-04-17]. <https://freebsdfoundation.org/wp-content/uploads/2015/12/ResolutionsDocument-1.pdf>. 记载 FreeBSD 基金会成立文件签署日期为 2000 年 3 月 28 日。
-- FreeBSD Project. FreeBSD News Flash October 1999[EB/OL]. [2026-04-17]. <https://ftpmirror.your.org/pub/FreeBSD-CVS/www/data/news/1999/index.html>. 记载 FreeBSDCon'99 参会人数超过 350 人。
-- USENIX. Announcing the USENIX AsiaBSDCon and Request for Papers[EB/OL]. (2003-10)[2026-04-17]. <https://web.archive.org/web/20041217153402/https://www.bsdnewsletter.com/2003/10/News107.html>. 记载首届 AsiaBSDCon 于 2004 年 3 月 13 日至 15 日在台湾“中央研究院”举办。
-- IEEE Computer Society. Linus Torvalds[EB/OL]. [2026-04-17]. <https://www.computer.org/profiles/linus-torvalds/>. 记载 Linus Torvalds 于 1988 年入学赫尔辛基大学，后获得计算机科学硕士学位。
-- Evans J. A Scalable Concurrent malloc(3) Implementation for FreeBSD[C]//BSDCan, 2006. 记载 jemalloc 的设计与实现，2005 年集成到 FreeBSD libc。
-- Evans J. jemalloc Background[EB/OL]. [2026-04-17]. <https://github.com/jemalloc/jemalloc/wiki/Background>. 记载 jemalloc 最初构思于 2004 年初，2005 年 9 月集成到 FreeBSD。
-- OpenZFS. History[EB/OL]. [2026-04-17]. <https://www.openzfs.org/wiki/History>. 记载 ZFS 开发始于 2001 年，2008 年随 FreeBSD 7.0 移植发布。
-- FreeBSD Project. FreeBSD 7.0-RELEASE Announcement[EB/OL]. (2008-02-27)[2026-04-17]. <https://www.freebsd.org/releases/7.0R/announce/>. FreeBSD 7.0-RELEASE 发布日期为 2008 年 2 月 27 日。
-- FreeBSD Project. FreeBSD 7.1-RELEASE Announcement[EB/OL]. (2009-01-04)[2026-04-17]. <https://www.freebsd.org/releases/7.1R/announce/>. FreeBSD 7.1-RELEASE 发布日期为 2009 年 1 月 4 日，DTrace 随此版本引入。
-- Watson R N M, Neumann P G, Woodruff J, et al. CHERI: A Research Platform Deconflating Hardware Virtualization and Protection[C]//RESoLVE'12 Workshop, London, UK, 2012-03. CHERI 首篇论文。
-- SRI International. CTSRD Final Technical Report[EB/OL]. [2026-04-17]. <https://web.archive.org/web/20251122133531/https://www.csl.sri.com/~neumann/20191213-ctsrd-ftr-final.pdf>. 记载 CTSRD/CHERI 项目始于 2010 年 9 月 24 日。
-- MCKUSICK M K. Twenty Years of Berkeley Unix: From AT&T-Owned to Freely Redistributable[M]//SALUS P H, ed. Open Sources: Voices from the Open Source Revolution. Sebastopol: O'Reilly, 1999. 记载 DARPA 合同始于 1980 年 4 月，为期 18 个月。
-- FreeBSD Core Team. Change to FreeBSD release scheduling and support period[EB/OL]. (2024-07-10)[2026-04-18]. <https://lists.freebsd.org/archives/freebsd-announce/2024-July/000143.html>. 自 FreeBSD 15 起，稳定分支支持周期由 5 年缩短为 4 年。
-- USL v. BSDi Settlement Agreement[EB/OL]. (1994-02-04)[2026-04-17]. <https://web.archive.org/web/20240613194116/https://www.bell-labs.com/usr/dmr/www/bsdi/USLsettlement.pdf>. 记载 Net/2 中仍残留 AT&T 代码，和解后 4.4BSD-Lite 方彻底移除。
-- FreeBSD Foundation. Navigating FreeBSD's New Quarterly and Biennial Release Schedule[EB/OL]. (2024-07-16)[2026-04-17]. <https://freebsdfoundation.org/blog/navigating-freebsds-new-quarterly-and-biennial-release-schedule/>. 记载自 15.x 起维护周期从 5 年缩短至 4 年，大版本周期为每 2 年一次。
-- FreeBSD Project. FreeBSD 5.2-RELEASE Announcement[EB/OL]. (2004-01-12)[2026-04-17]. <https://www.freebsd.org/releases/5.2R/announce/>. FreeBSD 5.2-RELEASE 发布日期为 2004 年 1 月 12 日，amd64 成为 Tier 1 架构。
-- FreeBSD Project. FreeBSD 5.3-RELEASE Announcement[EB/OL]. (2004-11-06)[2026-04-17]. <https://www.freebsd.org/releases/5.3R/announce/>. FreeBSD 5.3-RELEASE 发布日期为 2004 年 11 月 6 日，PF 及 Libarchive 均随此版本发布。
-- Libarchive Project. LibarchiveUsers[EB/OL]. [2026-04-17]. <https://github.com/libarchive/libarchive/wiki/LibarchiveUsers>. 记载“libarchive was originally developed for FreeBSD; it was first released with FreeBSD 5.3 in November 2004”。
-- Max Laier. Packet Filter (pf) An Extended Introduction[EB/OL]. (2004-10-21)[2026-04-17]. <https://web.archive.org/web/20250503030531/https://people.freebsd.org/~mlaier/sucon.pdf>. PF 移植者 Max Laier 的演讲，PF 于 2003 年 3 月移植到 FreeBSD，2004 年 2 月 26 日集成到 FreeBSD 基本系统。
-- FreeBSD Foundation. Development Project Update: Toolchain Modernization[EB/OL]. (2020-03-19)[2026-07-15]. <https://freebsdfoundation.org/blog/project-update-toolchain-modernization/>. 记录了 FreeBSD 工具链去 GPL 化的一些历史。
-- FreeBSD Project. GPLinBase[EB/OL]. [2026-07-15]. <https://wiki.freebsd.org/GPLinBase>. FreeBSD 基本系统去 GPL 化的一些历史。
+- OpenZFS. OpenZFS [EB/OL]. [2026-06-07]. <https://en.wikipedia.org/wiki/OpenZFS>.
+- FreeBSD Foundation. Infrastructure Modernization [EB/OL]. (2025-12-19)[2026-06-07]. <https://freebsdfoundation.org/blog/infrastructure-modernization-commissioned-by-the-sovereign-tech-agency/>.
+- FreeBSD Foundation. Contributing to FreeBSD Ports with Git [EB/OL]. [2026-06-07]. <https://freebsdfoundation.org/wp-content/uploads/2022/03/mingrone.pdf>.
+- Watson R N M, et al. CHERI: A Research Platform Deconflating Hardware Virtualization and Protection [C]//RESoLVE'12 Workshop, London, UK, 2012-03.
+- Gunkies. Power 6/32 [EB/OL]. [2026-06-07]. <https://gunkies.org/wiki/Tahoe>.
+- Laier M. Packet Filter (pf) An Extended Introduction [EB/OL]. (2004-10-21)[2026-06-07]. <https://people.freebsd.org/~mlaier/sucon.pdf>. PF 移植报告。
+- Evans J. A Scalable Concurrent malloc(3) Implementation for FreeBSD [C]//BSDCan, 2006. 新型内存分配器的实现。
+- Dawidek P J. Porting the Solaris ZFS file system to the FreeBSD operating system [C]//AsiaBSDCon, 2007. ZFS 移植报告。
+- National Day Calendar. NEW DAY PROCLAMATION | NATIONAL FREEBSD DAY - June 19 [EB/OL]. (2017-06-15)[2026-06-07]. <https://www.nationaldaycalendar.com/proclamations/new-day-proclamation-national-freebsd-day-june-19>. 美国国家日历。
+- FreeBSD Project. FreeBSD.org intrusion announced November 17th 2012 [EB/OL]. (2012-11-17)[2026-06-06]. <https://www.freebsd.org/news/2012-compromise/>. FreeBSD 2012 入侵事件。
+- FreshPorts. ports-mgmt/poudriere-devel [EB/OL]. [2026-06-06]. <https://www.freshports.org/ports-mgmt/poudriere-devel/>. Port **poudriere** 添加日期为 2012-08-16。
+- FreeBSD Foundation. Development Project Update: Toolchain Modernization [EB/OL]. (202007)[2026-06-06]. <https://freebsdfoundation.org/wp-content/uploads/2020/07/Development-Project-Update-Toolchain-Modernization.pdf>.
+- Ritchie D M. The Evolution of the Unix Time-sharing System [EB/OL]. (1984)[2026-06-07]. <https://www.read.seas.harvard.edu/~kohler/class/aosref/ritchie84evolution.pdf>. 记载“In early 1970 we proposed acquisition of a PDP-11”。
+- Multicians. GE-635s at Project MAC and BTL [EB/OL]. [2026-06-07]. <https://dps8m.gitlab.io/w3/multicians.org/ge635.html>.
+- FreeBSD Foundation. Timeline [EB/OL]. [2026-03-25]. <https://freebsdfoundation.org/freebsd/timeline/>. FreeBSD 发展历史时间线。
+- McKusick M K, Neville-Neil G V, Watson R N M. FreeBSD 操作系统设计与实现 [M]. 陈向群，郭立峰，叶顺平，译。原书第 2 版。北京：机械工业出版社，2021: VI. 记载“1995 年 OpenBSD 组从 NetBSD 组中分离出来”。
+- FreeBSD Foundation. Staff [EB/OL]. [2026-04-16]. <https://freebsdfoundation.org/about-us/our-team/>. 记载 Deb Goodkin 于 2005 年 8 月加入基金会，为首位雇员。
+- SeaGL. 25+ Years of FreeBSD and Why You Should Get Involved! [EB/OL]. (2019-11-15)[2026-04-16]. <https://osem.seagl.org/conferences/seagl2019/program/proposals/611>. 记载 Deb Goodkin“joining as the first employee back in August 2005”。
+- FreeBSD Wiki. Jails [EB/OL]. [2026-04-16]. <https://wiki.freebsd.org/Jails>. 记载“Jails were introduced by Poul-Henning Kamp in March 2000 with FreeBSD 4.0-RELEASE”。
+- Watson R N M, et al. CHERI: A Hybrid Capability-System Architecture for Scalable Software Compartmentalization [C]//ISCA. 2015. CHERI 原始论文，阐述硬件能力架构扩展的设计与实现。
+- ACM. Fernando J (“Corby”) Corbato [EB/OL]. [2026-04-17]. <https://amturing.acm.org/award_winners/corbato_1009471.cfm>. 记载 CTSS 于 1961 年 11 月在 IBM 709 上首次演示。
+- Tom Van Vleck. The Multicians web site [EB/OL]. (2026-04-08)[2026-04-17]. <https://multicians.org/history.html>. 记载 Multics 项目历史，通用电气公司于 1964 年 8 月签约、贝尔实验室于 1964 年 11 月加入。
+- FreeBSD Project. Core Bylaws [EB/OL]. [2026-04-17]. <https://www.freebsd.org/internal/bylaws/>. 记载首次核心团队选举于 2000 年 9 月举行。
+- FreeBSD Foundation. Resolutions Document [EB/OL]. [2026-04-17]. <https://freebsdfoundation.org/wp-content/uploads/2015/12/ResolutionsDocument-1.pdf>. 记载 FreeBSD 基金会成立文件签署日期为 2000 年 3 月 28 日。
+- FreeBSD Project. FreeBSD News Flash October 1999 [EB/OL]. [2026-04-17]. <https://ftpmirror.your.org/pub/FreeBSD-CVS/www/data/news/1999/index.html>. 记载 FreeBSDCon'99 参会人数超过 350 人。
+- USENIX. Announcing the USENIX AsiaBSDCon and Request for Papers [EB/OL]. (2003-10)[2026-04-17]. <https://web.archive.org/web/20041217153402/https://www.bsdnewsletter.com/2003/10/News107.html>. 记载首届 AsiaBSDCon 于 2004 年 3 月 13 日至 15 日在台湾“中央研究院”举办。
+- IEEE Computer Society. Linus Torvalds [EB/OL]. [2026-04-17]. <https://www.computer.org/profiles/linus-torvalds/>. 记载 Linus Torvalds 于 1988 年入学赫尔辛基大学，后获得计算机科学硕士学位。
+- Evans J. A Scalable Concurrent malloc(3) Implementation for FreeBSD [C]//BSDCan, 2006. 记载 jemalloc 的设计与实现，2005 年集成到 FreeBSD libc。
+- Evans J. jemalloc Background [EB/OL]. [2026-04-17]. <https://github.com/jemalloc/jemalloc/wiki/Background>. 记载 jemalloc 最初构思于 2004 年初，2005 年 9 月集成到 FreeBSD。
+- OpenZFS. History [EB/OL]. [2026-04-17]. <https://www.openzfs.org/wiki/History>. 记载 ZFS 开发始于 2001 年，2008 年随 FreeBSD 7.0 移植发布。
+- FreeBSD Project. FreeBSD 7.0-RELEASE Announcement [EB/OL]. (2008-02-27)[2026-04-17]. <https://www.freebsd.org/releases/7.0R/announce/>. FreeBSD 7.0-RELEASE 发布日期为 2008 年 2 月 27 日。
+- FreeBSD Project. FreeBSD 7.1-RELEASE Announcement [EB/OL]. (2009-01-04)[2026-04-17]. <https://www.freebsd.org/releases/7.1R/announce/>. FreeBSD 7.1-RELEASE 发布日期为 2009 年 1 月 4 日，DTrace 随此版本引入。
+- Watson R N M, Neumann P G, Woodruff J, et al. CHERI: A Research Platform Deconflating Hardware Virtualization and Protection [C]//RESoLVE'12 Workshop, London, UK, 2012-03. CHERI 首篇论文。
+- SRI International. CTSRD Final Technical Report [EB/OL]. [2026-04-17]. <https://web.archive.org/web/20251122133531/https://www.csl.sri.com/~neumann/20191213-ctsrd-ftr-final.pdf>. 记载 CTSRD/CHERI 项目始于 2010 年 9 月 24 日。
+- MCKUSICK M K. Twenty Years of Berkeley Unix: From AT&T-Owned to Freely Redistributable [M]//SALUS P H, ed. Open Sources: Voices from the Open Source Revolution. Sebastopol: O'Reilly, 1999. 记载 DARPA 合同始于 1980 年 4 月，为期 18 个月。
+- FreeBSD Core Team. Change to FreeBSD release scheduling and support period [EB/OL]. (2024-07-10)[2026-04-18]. <https://lists.freebsd.org/archives/freebsd-announce/2024-July/000143.html>. 自 FreeBSD 15 起，稳定分支支持周期由 5 年缩短为 4 年。
+- USL v. BSDi Settlement Agreement [EB/OL]. (1994-02-04)[2026-04-17]. <https://web.archive.org/web/20240613194116/https://www.bell-labs.com/usr/dmr/www/bsdi/USLsettlement.pdf>. 记载 Net/2 中仍残留 AT&T 代码，和解后 4.4BSD-Lite 方彻底移除。
+- FreeBSD Foundation. Navigating FreeBSD's New Quarterly and Biennial Release Schedule [EB/OL]. (2024-07-16)[2026-04-17]. <https://freebsdfoundation.org/blog/navigating-freebsds-new-quarterly-and-biennial-release-schedule/>. 记载自 15.x 起维护周期从 5 年缩短至 4 年，大版本周期为每 2 年一次。
+- FreeBSD Project. FreeBSD 5.2-RELEASE Announcement [EB/OL]. (2004-01-12)[2026-04-17]. <https://www.freebsd.org/releases/5.2R/announce/>. FreeBSD 5.2-RELEASE 发布日期为 2004 年 1 月 12 日，amd64 成为 Tier 1 架构。
+- FreeBSD Project. FreeBSD 5.3-RELEASE Announcement [EB/OL]. (2004-11-06)[2026-04-17]. <https://www.freebsd.org/releases/5.3R/announce/>. FreeBSD 5.3-RELEASE 发布日期为 2004 年 11 月 6 日，PF 及 Libarchive 均随此版本发布。
+- Libarchive Project. LibarchiveUsers [EB/OL]. [2026-04-17]. <https://github.com/libarchive/libarchive/wiki/LibarchiveUsers>. 记载“libarchive was originally developed for FreeBSD; it was first released with FreeBSD 5.3 in November 2004”。
+- Max Laier. Packet Filter (pf) An Extended Introduction [EB/OL]. (2004-10-21)[2026-04-17]. <https://web.archive.org/web/20250503030531/https://people.freebsd.org/~mlaier/sucon.pdf>. PF 移植者 Max Laier 的演讲，PF 于 2003 年 3 月移植到 FreeBSD，2004 年 2 月 26 日集成到 FreeBSD 基本系统。
+- FreeBSD Foundation. Development Project Update: Toolchain Modernization [EB/OL]. (2020-03-19)[2026-07-15]. <https://freebsdfoundation.org/blog/project-update-toolchain-modernization/>. 记录了 FreeBSD 工具链去 GPL 化的一些历史。
+- FreeBSD Project. GPLinBase [EB/OL]. [2026-07-15]. <https://wiki.freebsd.org/GPLinBase>. FreeBSD 基本系统去 GPL 化的一些历史。
 
 ## 课后习题
 

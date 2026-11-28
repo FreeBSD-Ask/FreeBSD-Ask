@@ -132,7 +132,7 @@ FreeBSD: { enabled: no }
 
 #### 官方源
 
-更多信息参见源代码 **usr.sbin/pkg/FreeBSD.conf.quarterly-release**[EB/OL]. [2026-03-26]. <https://github.com/freebsd/freebsd-src/blob/releng/15.0/usr.sbin/pkg/FreeBSD.conf.quarterly-release>。下同。
+更多信息参见源代码 **usr.sbin/pkg/FreeBSD.conf.quarterly-release** [EB/OL]. [2026-03-26]. <https://github.com/freebsd/freebsd-src/blob/releng/15.0/usr.sbin/pkg/FreeBSD.conf.quarterly-release>。下同。
 
 这是 15.0-RELEASE 系统安装完成后默认的软件源。
 

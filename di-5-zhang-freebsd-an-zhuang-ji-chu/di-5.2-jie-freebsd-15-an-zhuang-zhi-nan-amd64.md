@@ -67,7 +67,7 @@ FreeBSD 15.0-RELEASE 使用 bsdinstall 工具安装，流程涵盖磁盘分区�
 >
 > 本节指导用户如何使用该工具安装 FreeBSD。该工具不仅存在于安装镜像中，安装完成后在新系统中仍然存在，并且还可用于执行普通的安装流程（此要点在高级安装方式中具有重要参考价值）。
 >
-> `bsdinstall` 工具本质上由一系列 sh 脚本构成，其源代码位于 FreeBSD Project. freebsd-src/usr.sbin/bsdinstall[EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/tree/main/usr.sbin/bsdinstall>。该仓库提供 FreeBSD 系统安装工具源代码，脚本位于“scripts”文件夹下。
+> `bsdinstall` 工具本质上由一系列 sh 脚本构成，其源代码位于 FreeBSD Project. freebsd-src/usr.sbin/bsdinstall [EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/tree/main/usr.sbin/bsdinstall>。该仓库提供 FreeBSD 系统安装工具源代码，脚本位于“scripts”文件夹下。
 
 安装程序显示欢迎菜单：
 
@@ -120,8 +120,8 @@ FreeBSD 15.0-RELEASE 使用 bsdinstall 工具安装，流程涵盖磁盘分区�
 ### 参考文献
 
 - FreeBSD Project. Bug 286847: If the hostname is not set for the host, the value “Amnesiac” should be written to rc.conf.[EB/OL]. [2026-03-25]. <https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=286847>. 该 Bug 报告提出空主机名时应写入默认值，该 Bug 报告由作者发现。
-- FreeBSD Project. freebsd-src/libexec/getty/main.c[EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/blob/80c12959679ab203459dc20eb9ece3a7328b7de5/libexec/getty/main.c#L178>. 该代码段包含登录提示符显示逻辑，`Amnesiac` 源代码。
-- FreeBSD Project. bsdinstall: Warn if hostname is empty[EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/pull/1700>. 该 PR 为空主机名添加警告。
+- FreeBSD Project. freebsd-src/libexec/getty/main.c [EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/blob/80c12959679ab203459dc20eb9ece3a7328b7de5/libexec/getty/main.c#L178>. 该代码段包含登录提示符显示逻辑，`Amnesiac` 源代码。
+- FreeBSD Project. bsdinstall: Warn if hostname is empty [EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/pull/1700>. 该 PR 为空主机名添加警告。
 
 ## 选择安装类型
 
@@ -228,7 +228,7 @@ PkgBase 方案起源于 TrueOS 项目（原名 PC-BSD，由 iXsystems 赞助，�
 
 选定安装方式和组件后，为系统分配磁盘空间。
 
-FreeBSD 15.0-RELEASE 支持选择 UFS 或 ZFS 作为根文件系统。在旧版本中，`bsdinstall` 工具仅支持 UFS；FreeBSD Project. Revision 256361: bsdinstall: add ZFS support[EB/OL]. [2026-03-25]. <https://svn.freebsd.org/viewvc/base?view=revision&revision=256361>。该修订记录 bsdinstall 增加 ZFS 支持，`bsdinstall` 开始支持 ZFS。通过手动安装方式，则早在 FreeBSD 8.0-CURRENT 开发阶段就已支持从 ZFS 启动（参见 delphij. ZFS 做 / 是个好主意吗？[EB/OL]. [2026-03-25]. <https://blog.delphij.net/posts/2008/11/zfs-1/>）。该博客讨论了早期 FreeBSD ZFS 根分区启动的技术可行性。
+FreeBSD 15.0-RELEASE 支持选择 UFS 或 ZFS 作为根文件系统。在旧版本中，`bsdinstall` 工具仅支持 UFS；FreeBSD Project. Revision 256361: bsdinstall: add ZFS support [EB/OL]. [2026-03-25]. <https://svn.freebsd.org/viewvc/base?view=revision&revision=256361>。该修订记录 bsdinstall 增加 ZFS 支持，`bsdinstall` 开始支持 ZFS。通过手动安装方式，则早在 FreeBSD 8.0-CURRENT 开发阶段就已支持从 ZFS 启动（参见 delphij. ZFS 做 / 是个好主意吗？[EB/OL]. [2026-03-25]. <https://blog.delphij.net/posts/2008/11/zfs-1/>）。该博客讨论了早期 FreeBSD ZFS 根分区启动的技术可行性。
 
 ![磁盘分区菜单](../.gitbook/assets/disk-partition-menu-15.png)
 
@@ -615,14 +615,14 @@ root 密码强度无强制要求，但不可为空。如果密码为空，将提
 
 ### 参考文献
 
-- FreeBSD Project. Regulatory Domain Support[EB/OL]. [2026-03-25]. <https://wiki.freebsd.org/WiFi/RegulatoryDomainSupport>. 该页面介绍 FreeBSD 无线管制域支持状态。
-- FreeBSD Project. freebsd-src/lib/lib80211/regdomain.xml[EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/blob/main/lib/lib80211/regdomain.xml>. 该文件定义 802.11 无线管制域配置，regdomain.xml 在源代码的位置。
-- FreeBSD Project. regdomain.xml -- 802.11 wireless regulatory definitions[EB/OL]. [2026-03-25]. <https://man.freebsd.org/cgi/man.cgi?query=regdomain&sektion=5>. 该手册页说明无线管制域配置文件格式，对应编码请参考系统中的 **/etc/regdomain.xml** 文件。
-- Alibaba Cloud. 阿里云公共 DNS[EB/OL]. [2026-03-25]. <https://www.alidns.com/>. 该服务提供公共 DNS 解析。
-- Tencent Cloud. DNSPod 公共 DNS[EB/OL]. [2026-06-10]. <https://www.dnspod.cn/Products/Public.DNS>. 腾讯提供的免费公共 DNS 递归解析服务。
-- Cloudflare. Cloudflare DNS[EB/OL]. [2026-06-10]. <https://1.1.1.1/>. Cloudflare 提供的注重隐私与速度的公共 DNS 服务。
-- Google. Google Public DNS[EB/OL]. [2026-06-10]. <https://dns.google/>. 谷歌提供的全球公共 DNS 解析服务。
-- Quad9 Foundation. Quad9 DNS[EB/OL]. [2026-06-10]. <https://quad9.net/>. 瑞士非营利组织运营的注重安全的公共 DNS 服务。
+- FreeBSD Project. Regulatory Domain Support [EB/OL]. [2026-03-25]. <https://wiki.freebsd.org/WiFi/RegulatoryDomainSupport>. 该页面介绍 FreeBSD 无线管制域支持状态。
+- FreeBSD Project. freebsd-src/lib/lib80211/regdomain.xml [EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/blob/main/lib/lib80211/regdomain.xml>. 该文件定义 802.11 无线管制域配置，regdomain.xml 在源代码的位置。
+- FreeBSD Project. regdomain.xml -- 802.11 wireless regulatory definitions [EB/OL]. [2026-03-25]. <https://man.freebsd.org/cgi/man.cgi?query=regdomain&sektion=5>. 该手册页说明无线管制域配置文件格式，对应编码请参考系统中的 **/etc/regdomain.xml** 文件。
+- Alibaba Cloud. 阿里云公共 DNS [EB/OL]. [2026-03-25]. <https://www.alidns.com/>. 该服务提供公共 DNS 解析。
+- Tencent Cloud. DNSPod 公共 DNS [EB/OL]. [2026-06-10]. <https://www.dnspod.cn/Products/Public.DNS>. 腾讯提供的免费公共 DNS 递归解析服务。
+- Cloudflare. Cloudflare DNS [EB/OL]. [2026-06-10]. <https://1.1.1.1/>. Cloudflare 提供的注重隐私与速度的公共 DNS 服务。
+- Google. Google Public DNS [EB/OL]. [2026-06-10]. <https://dns.google/>. 谷歌提供的全球公共 DNS 解析服务。
+- Quad9 Foundation. Quad9 DNS [EB/OL]. [2026-06-10]. <https://quad9.net/>. 瑞士非营利组织运营的注重安全的公共 DNS 服务。
 
 ## 时区设置
 
@@ -674,7 +674,7 @@ CST 为中国标准时间（China Standard Time）的缩写，确认无误后按
 >
 > **请勿全选！**
 >
-> **切勿** 选择 `local_unbound`，否则可能影响系统 DNS 解析（参见 FreeBSD Project. Bug 262290: After a normal FreeBSD installation and reboot, **/etc/resolv.conf** will be changed[EB/OL]. [2026-03-25]. <https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262290>。该 Bug 报告记录 local_unbound 服务导致 resolv.conf 变更问题）。除非明确了解其用途。
+> **切勿** 选择 `local_unbound`，否则可能影响系统 DNS 解析（参见 FreeBSD Project. Bug 262290: After a normal FreeBSD installation and reboot, **/etc/resolv.conf** will be changed [EB/OL]. [2026-03-25]. <https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262290>。该 Bug 报告记录 local_unbound 服务导致 resolv.conf 变更问题）。除非明确了解其用途。
 
 | 选项 | 解释 |
 | ---- | ---- |
@@ -741,8 +741,8 @@ CST 为中国标准时间（China Standard Time）的缩写，确认无误后按
 
 以下视频为 FreeBSD 14.2 的安装演示，FreeBSD 15.0 的安装流程与之高度相似，可供参考。视频链接的有效性以访问日期为准：
 
-- Bilibili. FreeBSD 14.2 基础安装配置教程[EB/OL]. [2026-03-25]. <https://www.bilibili.com/video/BV1STExzEEhh>（物理机）
-- Bilibili. 002-VMware17 安装 FreeBSD 14.2[EB/OL]. [2026-03-25]. <https://www.bilibili.com/video/BV1gji2YLEoC>（虚拟机）
+- Bilibili. FreeBSD 14.2 基础安装配置教程 [EB/OL]. [2026-03-25]. <https://www.bilibili.com/video/BV1STExzEEhh>（物理机）
+- Bilibili. 002-VMware17 安装 FreeBSD 14.2 [EB/OL]. [2026-03-25]. <https://www.bilibili.com/video/BV1gji2YLEoC>（虚拟机）
 
 ## 创建普通用户
 
@@ -801,7 +801,7 @@ adduser: INFO: Successfully added (ykla) to the user database. # 用户 ykla 已
 Add another user? (yes/no) [no]: # 是否继续添加其他用户
 ```
 
-- ① 如果用户全名为空（即不设置），作为早期 UNIX 系统 GECOS 字段的遗留行为，系统会分配一个默认值 `User &`。相关代码位于 FreeBSD Project. freebsd-src/usr.sbin/pw/pw_user.c[EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/blob/main/usr.sbin/pw/pw_user.c> 的 `static struct passwd fakeuser` 结构中。
+- ① 如果用户全名为空（即不设置），作为早期 UNIX 系统 GECOS 字段的遗留行为，系统会分配一个默认值 `User &`。相关代码位于 FreeBSD Project. freebsd-src/usr.sbin/pw/pw_user.c [EB/OL]. [2026-03-25]. <https://github.com/freebsd/freebsd-src/blob/main/usr.sbin/pw/pw_user.c> 的 `static struct passwd fakeuser` 结构中。
 
 - ② 如果选择使用随机密码，在最终确认信息前会显示一行：`adduser: INFO: Password for (ykla) is: D1MnujkWMv/m`，其中 `D1MnujkWMv/m` 即为生成的随机密码。
 

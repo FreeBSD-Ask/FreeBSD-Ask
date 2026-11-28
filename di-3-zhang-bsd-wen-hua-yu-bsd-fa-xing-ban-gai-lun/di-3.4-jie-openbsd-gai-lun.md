@@ -62,15 +62,15 @@ OpenBSD 默认使用的文件系统 FFS 在实现上与 FreeBSD 的 UFS 属于�
 
 ### 参考文献
 
-- nv - NVIDIA video driver[EB/OL]. [2026-03-26]. <https://man.openbsd.org/nv.4>.`nv` 驱动具体硬件支持列表。
-- OpenBSD. Xenocara: X.Org drivers[EB/OL]. [2026-11-28]. <https://cvsweb.openbsd.org/xenocara/driver/>. 官方 Xorg 驱动集合，其中 NVIDIA 驱动仅有 `xf86-video-nv`，不含 `nouveau`。
+- nv - NVIDIA video driver [EB/OL]. [2026-03-26]. <https://man.openbsd.org/nv.4>.`nv` 驱动具体硬件支持列表。
+- OpenBSD. Xenocara: X.Org drivers [EB/OL]. [2026-11-28]. <https://cvsweb.openbsd.org/xenocara/driver/>. 官方 Xorg 驱动集合，其中 NVIDIA 驱动仅有 `xf86-video-nv`，不含 `nouveau`。
 
-- FreeBSD Project. ffs -- Berkeley fast file system[EB/OL]. [2026-04-02]. <https://man.freebsd.org/cgi/man.cgi?query=ffs&sektion=7>. 详细介绍 FFS 文件系统的技术规范与实现原理，提供系统文件系统设计参考。
-- Leffler S J. Changes to the Kernel in 4.2BSD[R]. University of California, Berkeley, 1983-07-25. 记载 4.2BSD 的内核变更，FFS 随该版本首次引入。4.2BSD 的正式发布时间为 1983 年 8 月，参见 MCKUSICK M K. Twenty Years of Berkeley Unix[M]//SALUS P H, ed. Open Sources: Voices from the Open Source Revolution. Sebastopol: O'Reilly, 1999.
+- FreeBSD Project. ffs -- Berkeley fast file system [EB/OL]. [2026-04-02]. <https://man.freebsd.org/cgi/man.cgi?query=ffs&sektion=7>. 详细介绍 FFS 文件系统的技术规范与实现原理，提供系统文件系统设计参考。
+- Leffler S J. Changes to the Kernel in 4.2BSD [R]. University of California, Berkeley, 1983-07-25. 记载 4.2BSD 的内核变更，FFS 随该版本首次引入。4.2BSD 的正式发布时间为 1983 年 8 月，参见 MCKUSICK M K. Twenty Years of Berkeley Unix [M]//SALUS P H, ed. Open Sources: Voices from the Open Source Revolution. Sebastopol: O'Reilly, 1999.
 - The Register. Romanian Bitcoin baron stumps up $20k to keep OpenBSD's lights on[EB/OL]. (2014-01-20)[2026-04-17]. <https://www.theregister.com/2014/01/20/openbsd_bailed_out/>. 记载 2014 年电费危机由 Mircea Popescu 捐赠 2 万美元化解。
-- OpenBSD Project. iwx(4) Device Drivers Manual[EB/OL]. [2026-04-16]. <https://man.openbsd.org/iwx>. OpenBSD iwx 驱动手册页，指出该驱动不支持 802.11ax 功能。
-- OpenBSD Project. OpenBSD 7.8 Release[EB/OL]. (2025-10-22)[2026-04-16]. <https://www.openbsd.org/78.html>. OpenBSD 7.8 发行说明，DRM 同步至 Linux 6.12.50。
-- OpenBSD Project. OpenBSD FAQ - Introduction to OpenBSD[EB/OL]. [2026-04-17]. <https://www.openbsd.org/faq/faq1.html>. OpenBSD 官方常见问题，记载默认 shell 为 ksh（基于 pdksh）。
+- OpenBSD Project. iwx(4) Device Drivers Manual [EB/OL]. [2026-04-16]. <https://man.openbsd.org/iwx>. OpenBSD iwx 驱动手册页，指出该驱动不支持 802.11ax 功能。
+- OpenBSD Project. OpenBSD 7.8 Release [EB/OL]. (2025-10-22)[2026-04-16]. <https://www.openbsd.org/78.html>. OpenBSD 7.8 发行说明，DRM 同步至 Linux 6.12.50。
+- OpenBSD Project. OpenBSD FAQ - Introduction to OpenBSD [EB/OL]. [2026-04-17]. <https://www.openbsd.org/faq/faq1.html>. OpenBSD 官方常见问题，记载默认 shell 为 ksh（基于 pdksh）。
 
 ## 机遇与挑战
 
@@ -344,7 +344,7 @@ Gregory Perry 后来 [回复道](https://cryptome.org/2012/01/0032.htm)：
 
 ### HardenedBSD
 
-专注于安全的 BSD 操作系统不仅有 OpenBSD，还可以尝试 2014 年从 FreeBSD 复刻而来的[HardenedBSD](https://hardenedbsd.org/)。
+专注于安全的 BSD 操作系统不仅有 OpenBSD，还可以尝试 2014 年从 FreeBSD 复刻而来的 [HardenedBSD](https://hardenedbsd.org/)。
 
 其官网称“我们的主要目标是对 Grsecurity 补丁集（增强 Linux 内核安全的内核补丁集）中已公开文档的部分，进行净室开发。”
 

@@ -22,14 +22,14 @@ Linux 是类 UNIX 操作系统，融合了大量 System V 理念，而 BSD 是�
 
 ### 参考文献
 
-- FreeBSD Foundation. FreeBSD: The Torchbearer of the Original Operating System Distribution[EB/OL]. [2026-04-04]. <https://freebsdfoundation.org/blog/freebsd-the-torchbearer-of-the-original-operating-system-distribution/>. BSD 最早提出并实践了“发行版”概念框架。
-- Linux Foundation. A Brief Look at the Roots of Linux Containers[EB/OL]. [2026-04-18]. <https://www.linuxfoundation.org/blog/blog/a-brief-look-at-the-roots-of-linux-containers>. 该文指出：“In 2000, FreeBSD extended chroot to FreeBSD Jails”，容器技术原型可追溯至 FreeBSD Jail。
-- Amadio G, Xu B. Portage: Bringing Hackers' Wisdom to Science[EB/OL]. arXiv preprint arXiv:1610.02742, 2016. [2026-04-18]. <https://arxiv.org/abs/1610.02742>. 该论文指出：“Portage, written in Python and inspired by the ports system from FreeBSD”及“Portage is a GPLv2 package management system based on FreeBSD's ports collection”，Gentoo Portage 技术渊源可追溯至 BSD Ports。
+- FreeBSD Foundation. FreeBSD: The Torchbearer of the Original Operating System Distribution [EB/OL]. [2026-04-04]. <https://freebsdfoundation.org/blog/freebsd-the-torchbearer-of-the-original-operating-system-distribution/>. BSD 最早提出并实践了“发行版”概念框架。
+- Linux Foundation. A Brief Look at the Roots of Linux Containers [EB/OL]. [2026-04-18]. <https://www.linuxfoundation.org/blog/blog/a-brief-look-at-the-roots-of-linux-containers>. 该文指出：“In 2000, FreeBSD extended chroot to FreeBSD Jails”，容器技术原型可追溯至 FreeBSD Jail。
+- Amadio G, Xu B. Portage: Bringing Hackers' Wisdom to Science [EB/OL]. arXiv preprint arXiv:1610.02742, 2016. [2026-04-18]. <https://arxiv.org/abs/1610.02742>. 该论文指出：“Portage, written in Python and inspired by the ports system from FreeBSD”及“Portage is a GPLv2 package management system based on FreeBSD's ports collection”，Gentoo Portage 技术渊源可追溯至 BSD Ports。
 - Gentoo Wiki. World set (Portage)[EB/OL].  (2026-06-09)[2027-07-27]. <https://wiki.gentoo.org/wiki/Package_sets>. 指出“@world 集合包含了系统上安装的所有软件包：即由系统管理员定义的软件包以及由 Gentoo 开发团队定义的软件包。”
-- FreeBSD Project. Why you should use a BSD style license for your Open Source Project[EB/OL]. [2026-04-18]. <https://www.freebsd.org/doc/en/articles/bsdl-gpl/>. 该文记载了 BSD 许可证自 20 世纪 70 年代末起即以源代码自由分发的方式实践开源理念，早于 1985 年的 GNU Emacs 许可证和 1989 年的 GPL。
+- FreeBSD Project. Why you should use a BSD style license for your Open Source Project [EB/OL]. [2026-04-18]. <https://www.freebsd.org/doc/en/articles/bsdl-gpl/>. 该文记载了 BSD 许可证自 20 世纪 70 年代末起即以源代码自由分发的方式实践开源理念，早于 1985 年的 GNU Emacs 许可证和 1989 年的 GPL。
 - Red Hat. 什么是 Linux 容器？[EB/OL]. [2026-04-04]. <https://www.redhat.com/zh/topics/containers/whats-a-linux-container>. 介绍 Linux 容器的基本概念与技术原理。
-- Open Source Initiative. The Open Source Definition[EB/OL]. [2026-04-17]. <https://opensource.org/osd>. 虽然“开源”（Open Source）一词直到 1998 年才由 Christine Peterson 正式提出，但 BSD 许可证自 20 世纪 80 年代起便以源代码自由分发的方式实践了这一理念。
-- Croce B. 历史学的理论和历史[M]. 田时纲,译. 北京: 中国社会科学出版社, 2018. 提出一切真历史都是当代史的核心命题，探讨历史认识的当代性。
+- Open Source Initiative. The Open Source Definition [EB/OL]. [2026-04-17]. <https://opensource.org/osd>. 虽然“开源”（Open Source）一词直到 1998 年才由 Christine Peterson 正式提出，但 BSD 许可证自 20 世纪 80 年代起便以源代码自由分发的方式实践了这一理念。
+- Croce B. 历史学的理论和历史 [M]. 田时纲, 译. 北京: 中国社会科学出版社, 2018. 提出一切真历史都是当代史的核心命题，探讨历史认识的当代性。
 
 ## 理解 FreeBSD 的操作系统本质：并非发行版
 
@@ -88,15 +88,15 @@ FreeBSD 基本系统几乎不含任何与 BSD 协议不兼容的软件。
 
 ### 参考文献
 
-- MYSQLZOUQI. 浅析 Linux 初始化 init 系统，第 1 部分：sysvinit 第 2 部分：UpStart 第 3 部分：Systemd[EB/OL]. [2026-03-25]. <https://www.cnblogs.com/MYSQLZOUQI/p/5250336.html>. 是存档，原文已佚，系统介绍了各初始化系统。
-- FreeBSD Project. init -- process control initialization[EB/OL]. [2026-03-25]. <https://man.freebsd.org/cgi/man.cgi?query=init&sektion=8>. FreeBSD init 手册页。BSD init 无 SysV 风格运行级别与 **/etc/inittab**，以及以用户进程身份运行 init 时的运行级别-信号对应关系。
-- FreeBSD Project. ttys -- terminal initialization information[EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=ttys&sektion=5>. 终端初始化配置文件手册页。
-- Gentoo. Comparison of init systems[EB/OL]. [2026-03-25]. <https://wiki.gentoo.org/wiki/Comparison_of_init_systems>. 各大 init 对比图，为系统选型提供参考。
-- FreeBSD Project. GPL Software in FreeBSD Base[EB/OL]. [2026-03-25]. <https://wiki.freebsd.org/GPLinBase>. FreeBSD 基本系统中的 GPL 软件，系统梳理了基本系统的许可证兼容性。
-- FreeBSD Project. FreeBSD 14.0-RELEASE Release Notes[EB/OL]. [2026-04-18]. <https://www.freebsd.org/releases/14.0R/relnotes/>. “The default shell for the root user is now sh(1)”，FreeBSD 14 起默认 root shell 由 csh/tcsh 变更为 sh。
-- FreeBSD Project. Ports Quarterly Branch[EB/OL]. [2026-04-18]. <https://wiki.freebsd.org/Ports/QuarterlyBranch>. “quarterly is the familiar name for ports branched from main”，main 分支即 latest 源、季度分支按 YYYYQn 命名。
-- FreeBSD Core Team. Change to FreeBSD release scheduling and support period[EB/OL]. (2024-07-16)[2026-04-18]. <https://lists.freebsd.org/archives/freebsd-announce/2024-July/000143.html>. “the FreeBSD core team has approved reducing the stable branch support duration from 5 years to 4 years starting with FreeBSD 15”。
-- FreeBSD Wiki. Desktop[EB/OL]. [2026-04-18]. <https://wiki.freebsd.org/Desktop>. “NetworkManager itself cannot be ported due to a monolithic architecture and extensive Linux syscall use”，NetworkManager 无法移植的真实原因。
+- MYSQLZOUQI. 浅析 Linux 初始化 init 系统，第 1 部分：sysvinit 第 2 部分：UpStart 第 3 部分：Systemd [EB/OL]. [2026-03-25]. <https://www.cnblogs.com/MYSQLZOUQI/p/5250336.html>. 是存档，原文已佚，系统介绍了各初始化系统。
+- FreeBSD Project. init -- process control initialization [EB/OL]. [2026-03-25]. <https://man.freebsd.org/cgi/man.cgi?query=init&sektion=8>. FreeBSD init 手册页。BSD init 无 SysV 风格运行级别与 **/etc/inittab**，以及以用户进程身份运行 init 时的运行级别-信号对应关系。
+- FreeBSD Project. ttys -- terminal initialization information [EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=ttys&sektion=5>. 终端初始化配置文件手册页。
+- Gentoo. Comparison of init systems [EB/OL]. [2026-03-25]. <https://wiki.gentoo.org/wiki/Comparison_of_init_systems>. 各大 init 对比图，为系统选型提供参考。
+- FreeBSD Project. GPL Software in FreeBSD Base [EB/OL]. [2026-03-25]. <https://wiki.freebsd.org/GPLinBase>. FreeBSD 基本系统中的 GPL 软件，系统梳理了基本系统的许可证兼容性。
+- FreeBSD Project. FreeBSD 14.0-RELEASE Release Notes [EB/OL]. [2026-04-18]. <https://www.freebsd.org/releases/14.0R/relnotes/>. “The default shell for the root user is now sh(1)”，FreeBSD 14 起默认 root shell 由 csh/tcsh 变更为 sh。
+- FreeBSD Project. Ports Quarterly Branch [EB/OL]. [2026-04-18]. <https://wiki.freebsd.org/Ports/QuarterlyBranch>. “quarterly is the familiar name for ports branched from main”，main 分支即 latest 源、季度分支按 YYYYQn 命名。
+- FreeBSD Core Team. Change to FreeBSD release scheduling and support period [EB/OL]. (2024-07-16)[2026-04-18]. <https://lists.freebsd.org/archives/freebsd-announce/2024-July/000143.html>. “the FreeBSD core team has approved reducing the stable branch support duration from 5 years to 4 years starting with FreeBSD 15”。
+- FreeBSD Wiki. Desktop [EB/OL]. [2026-04-18]. <https://wiki.freebsd.org/Desktop>. “NetworkManager itself cannot be ported due to a monolithic architecture and extensive Linux syscall use”，NetworkManager 无法移植的真实原因。
 
 ## 基本对比
 
@@ -129,7 +129,7 @@ Linux 广泛使用 GNU 工具，因此理论上，凡不依赖特定 Linux 函�
 
 ### 参考文献
 
-- FreeBSD Foundation. Navigating FreeBSD's New Quarterly and Biennial Release Schedule[EB/OL]. [2026-04-16]. <https://freebsdfoundation.org/blog/navigating-freebsds-new-quarterly-and-biennial-release-schedule/>. 该博文说明 FreeBSD 发布周期变更。
+- FreeBSD Foundation. Navigating FreeBSD's New Quarterly and Biennial Release Schedule [EB/OL]. [2026-04-16]. <https://freebsdfoundation.org/blog/navigating-freebsds-new-quarterly-and-biennial-release-schedule/>. 该博文说明 FreeBSD 发布周期变更。
 
 ## FHS 与 FreeBSD 目录结构
 
@@ -163,7 +163,7 @@ POSIX（IEEE 1003.1）/SUS（UNIX 03）对目录结构无类似要求。POSIX.1-
 
 ### 参考文献
 
-- Linux Foundation. Filesystem Hierarchy Standard 3.0[EB/OL]. (2015-06-03)[2026-04-23]. <https://refspecs.linuxfoundation.org/fhs.shtml>. Filesystem Hierarchy Standard, 文件层次标准包含一套关于类 UNIX 操作系统文件和目录放置的要求和指南。这些指南旨在支持应用程序、系统管理工具、开发工具和脚本之间的互操作性，增强上述系统文档的一致性。
+- Linux Foundation. Filesystem Hierarchy Standard 3.0 [EB/OL]. (2015-06-03)[2026-04-23]. <https://refspecs.linuxfoundation.org/fhs.shtml>. Filesystem Hierarchy Standard, 文件层次标准包含一套关于类 UNIX 操作系统文件和目录放置的要求和指南。这些指南旨在支持应用程序、系统管理工具、开发工具和脚本之间的互操作性，增强上述系统文档的一致性。
 
 ## 附录：GNU/Linux 发行版比较
 
@@ -207,7 +207,7 @@ GNU 本身并无独立内核，而以 Linux 为其内核——GNU Hurd 是例外
 
 红帽企业 Linux（Red Hat Enterprise Linux，RHEL）为长期支持与稳定性投入了大量资源。这是其区别于许多其他发行版的重要特征。RHEL 保证应用二进制接口（Application Binary Interface，ABI）和内核应用二进制接口（Kernel Application Binary Interface，kABI）的长期稳定性，提供最长可达十年的支持周期，这与许多其他发行版的支持策略存在明显差异。相关参考如下：
 
-- Red Hat. Red Hat Enterprise Linux 10: Application Compatibility Guide[EB/OL]. [2026-03-25]. <https://access.redhat.com/articles/rhel10-abi-compatibility>.
+- Red Hat. Red Hat Enterprise Linux 10: Application Compatibility Guide [EB/OL]. [2026-03-25]. <https://access.redhat.com/articles/rhel10-abi-compatibility>.
 - Red Hat. What is Kernel Application Binary Interface (kABI)?[EB/OL]. [2026-03-25]. <https://access.redhat.com/solutions/444773>.
 
 许多发行版并不直接维护或对上述软件和工具进行全面测试，也不一定持续编写补丁或文档。直接将修改回溯并贡献至上游的发行版相对较少，Ubuntu 是其中典型的例子。同时，即使发行版维护者有意向上游贡献代码，也因其对上游项目并无直接决策权，可能面临补丁难以获上游接受的挑战。
@@ -286,7 +286,7 @@ Debian 的名称及 Logo 在中文语境中偶有基于谐音的非正式调侃�
 
 > ```sh
 > ykla@debian:~$ sudo su # 切换到 root 用户
-> [sudo]ykla 的密码：
+> [sudo] ykla 的密码：
 > ykla 不是 sudoers 文件。
 > ykla@debian:~$ id # 显示当前用户的 UID、GID 及所属组信息
 > uid=1000(ykla) gid=1000(ykla) 组=1000(ykla),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),100(users),106(netdev),111(bluetooth),113(lpadmin),116(scanner)
@@ -331,7 +331,7 @@ openSUSE 有时会在稳定版的软件包中引入实验性功能，且可能�
 >
 > 这是否可以用以论述，社区发行版仅仅是企业发行版的试验田。
 
-openSUSE 原生的包管理器是 `zypper`。有用户与 Fedora 的 `dnf` 对比，认为 `zypper` 在交互响应速度或某些场景下的性能表现有待优化 ~~例如你数数这有几个字母？~~，`zypper` 相比 `dnf` 存在明显的卡顿和延迟。且这两个包管理器在某些情况下存在竞争关系，参见：Bug 1213158 - Packages install failed with ndb backend[EB/OL]. [2026-03-26]. <https://bugzilla.opensuse.org/show_bug.cgi?id=1213158>。
+openSUSE 原生的包管理器是 `zypper`。有用户与 Fedora 的 `dnf` 对比，认为 `zypper` 在交互响应速度或某些场景下的性能表现有待优化 ~~例如你数数这有几个字母？~~，`zypper` 相比 `dnf` 存在明显的卡顿和延迟。且这两个包管理器在某些情况下存在竞争关系，参见：Bug 1213158 - Packages install failed with ndb backend [EB/OL]. [2026-03-26]. <https://bugzilla.opensuse.org/show_bug.cgi?id=1213158>。
 
 ### Gentoo Linux
 
@@ -453,31 +453,31 @@ Node.js 的依赖存储在 **node_modules** 目录，而 Nix/NixOS 的所有包�
 
 ### 参考文献
 
-- ykla. Set root password will not install sudo[EB/OL]. (2020-02-05)[2026-04-04]. <https://lists.debian.org/debian-cd/2020/02/msg00000.html>. 记录 Debian 安装过程中 root 密码设置与 sudo 包安装的关联。
-- Debian. About Debian[EB/OL]. [2026-04-04]. <https://www.debian.org/intro/about>. Debian 发音。
-- Debian. Debian Installation Manual, Appendix A.3[EB/OL]. [2026-04-18]. <https://www.debian.org/releases/bookworm/i386/apas03.en.html>.“If you do not specify a password for the 'root' user, this account will be disabled but the sudo package will be installed later”，确认 Debian 安装时设置 root 密码与 sudo 安装的关系。
-- 萌娘百科. Fedora娘[EB/OL]. (2025-05-03)[2026-04-04]. <https://zh.moegirl.org.cn/zh-hans/Fedora%E5%A8%98>. Fedora 外号“地沟油”。
-- 萌娘百科. Arch Linux 娘[EB/OL]. (2023-08-24)[2026-04-04]. <https://zh.moegirl.org.cn/zh-hans/Arch_Linux%E5%A8%98>. Arch Linux“邪教”说法的来历。
-- Arch Linux 中文论坛. 回归洗发水[EB/OL]. [2026-04-04]. <https://bbs.archlinuxcn.org/viewtopic.php?id=694>. Arch Linux “洗发水”的用法例子。
-- Gentoo Foundation. About Gentoo[EB/OL]. [2026-04-04]. <https://www.gentoo.org/get-started/about/>. Gentoo Linux 元发行版的说法来自此处。
-- Bugzilla – Bug 1213157 repo <https://download.opensuse.org/update/leap/15.5/oss>. metadata expired[EB/OL]. [2026-03-26]. <https://bugzilla.opensuse.org/show_bug.cgi?id=1213157>.
-- Arch Linux Wiki. Arch User Repository[EB/OL]. [2026-04-04]. <https://wiki.archlinux.org/title/Arch_User_Repository>. Wiki 指出“Warning: AUR packages are user-produced content. These PKGBUILDs are completely unofficial and have not been thoroughly vetted. Any use of the provided files is at your own risk.”，译文：“警告：AUR 中的软件包是由其他用户编写的，这些 PKGBUILD 是非官方的，未经彻底审查。使用这些文件的风险由您自行承担。”
+- ykla. Set root password will not install sudo [EB/OL]. (2020-02-05)[2026-04-04]. <https://lists.debian.org/debian-cd/2020/02/msg00000.html>. 记录 Debian 安装过程中 root 密码设置与 sudo 包安装的关联。
+- Debian. About Debian [EB/OL]. [2026-04-04]. <https://www.debian.org/intro/about>. Debian 发音。
+- Debian. Debian Installation Manual, Appendix A.3 [EB/OL]. [2026-04-18]. <https://www.debian.org/releases/bookworm/i386/apas03.en.html>.“If you do not specify a password for the 'root' user, this account will be disabled but the sudo package will be installed later”，确认 Debian 安装时设置 root 密码与 sudo 安装的关系。
+- 萌娘百科. Fedora 娘 [EB/OL]. (2025-05-03)[2026-04-04]. <https://zh.moegirl.org.cn/zh-hans/Fedora%E5%A8%98>. Fedora 外号“地沟油”。
+- 萌娘百科. Arch Linux 娘 [EB/OL]. (2023-08-24)[2026-04-04]. <https://zh.moegirl.org.cn/zh-hans/Arch_Linux%E5%A8%98>. Arch Linux“邪教”说法的来历。
+- Arch Linux 中文论坛. 回归洗发水 [EB/OL]. [2026-04-04]. <https://bbs.archlinuxcn.org/viewtopic.php?id=694>. Arch Linux “洗发水”的用法例子。
+- Gentoo Foundation. About Gentoo [EB/OL]. [2026-04-04]. <https://www.gentoo.org/get-started/about/>. Gentoo Linux 元发行版的说法来自此处。
+- Bugzilla – Bug 1213157 repo <https://download.opensuse.org/update/leap/15.5/oss>. metadata expired [EB/OL]. [2026-03-26]. <https://bugzilla.opensuse.org/show_bug.cgi?id=1213157>.
+- Arch Linux Wiki. Arch User Repository [EB/OL]. [2026-04-04]. <https://wiki.archlinux.org/title/Arch_User_Repository>. Wiki 指出“Warning: AUR packages are user-produced content. These PKGBUILDs are completely unofficial and have not been thoroughly vetted. Any use of the provided files is at your own risk.”，译文：“警告：AUR 中的软件包是由其他用户编写的，这些 PKGBUILD 是非官方的，未经彻底审查。使用这些文件的风险由您自行承担。”
 - Linux Uprising. Malware Found On The Arch User Repository (AUR)[EB/OL]. (2018-07-09)[2026-04-04]. <https://www.linuxuprising.com/2018/07/malware-found-on-arch-user-repository.html?m=1>. AUR 中确实曾存在恶意软件包。
-- BleepingComputer. Malware Found in Arch Linux AUR Package Repository[EB/OL]. (2018-07-10)[2026-04-18]. <https://www.bleepingcomputer.com/news/security/malware-found-in-arch-linux-aur-package-repository/>. 报道了 2018 年 AUR 中 acroread 等至少三个软件包被植入恶意代码。
-- LWN.net. Malware found in the Arch Linux AUR repository[EB/OL]. (2018-07-10)[2026-04-18]. <https://lwn.net/Articles/759461/>. LWN 对同一事件的独立报道，交叉验证了 AUR 恶意软件包事实。
+- BleepingComputer. Malware Found in Arch Linux AUR Package Repository [EB/OL]. (2018-07-10)[2026-04-18]. <https://www.bleepingcomputer.com/news/security/malware-found-in-arch-linux-aur-package-repository/>. 报道了 2018 年 AUR 中 acroread 等至少三个软件包被植入恶意代码。
+- LWN.net. Malware found in the Arch Linux AUR repository [EB/OL]. (2018-07-10)[2026-04-18]. <https://lwn.net/Articles/759461/>. LWN 对同一事件的独立报道，交叉验证了 AUR 恶意软件包事实。
 - openSUSE. Version naming question: 13 -> 42 -> 15 - Why?[EB/OL]. [2026-04-17]. <https://forums.opensuse.org/t/version-naming-question-13-42-15-why/131061>. openSUSE 社区对版本号从 42 降至 15 所引发升级问题的讨论。
-- The Open Group. Register of UNIX® Certified Products[EB/OL]. [2026-04-17]. <https://www.opengroup.org/openbrand/register/brand3622.htm>. EulerOS（非 openEuler 社区版）通过 UNIX 03 认证。“Product Name: Huawei EulerOS 2.0, Registered on: 8-Sep-2016”。
-- Gentoo. Benefits of Gentoo[EB/OL]. [2026-03-25]. <https://wiki.gentoo.org/wiki/Benefits_of_Gentoo>. 阐述 Gentoo 源代码编译模式在灵活性与性能优化方面的优势。
-- Gentoo. The philosophy of Gentoo[EB/OL]. [2026-03-25]. <https://www.gentoo.org/get-started/philosophy/>. 介绍 Gentoo 以用户选择自由和编译定制为核心的设计理念。
-- Arch Linux. Arch compared to other distributions[EB/OL]. [2026-03-25]. <https://wiki.archlinux.org/title/Arch_compared_to_other_distributions>. 对比 Arch Linux 与其他发行版在包管理和滚动更新策略上的差异。
-- Stroustrup B. C++ 语言的设计和演化[M]. 裘宗燕,译. 北京: 人民邮电出版社, 2020. ISBN: 978-7-115-49711-6. 由 C++ 语言创始人详述该语言的设计决策与演进历程。
-- 统信安全应急响应中心. deepin-devicemanager命令注入漏洞安全公告(UTSA-2024-003941)[EB/OL]. [2026-04-04]. <https://src.uniontech.com/#/security_advisory_detail?utsa_id=UTSA-2024-003941>. 披露 deepin 设备管理器命令注入漏洞的技术细节与影响范围。
-- Fedora Project. Fedora Council Charter[EB/OL]. [2026-04-04]. <https://docs.fedoraproject.org/en-US/council/>. Fedora 项目完全由红帽控制。
-- Fedora Project. Fedora and Red Hat Enterprise Linux[EB/OL]. [2026-04-18]. <https://docs.fedoraproject.org/en-US/quick-docs/fedora-and-red-hat-enterprise-linux/>.“Fedora is a kind of 'upstream' of Red Hat Enterprise Linux”，Fedora 是 RHEL 的上游。
-- CentOS Project. CentOS Stream documentation[EB/OL]. [2026-04-18]. <https://docs-centos-org-b1e6ff.gitlab.io/stream-docs/>. 该文档阐述了 CentOS Stream 作为 RHEL 中游开发分支的定位。
-- mdd3135. deepin的开发人员都不测试的吗[EB/OL]. 深度科技论坛. (2021-04-03)[2026-04-04]. <https://bbs.deepin.org/post/218041>. 社区用户对 deepin 系统软件质量的质疑与讨论。
-- Gentoo Foundation. Gentoo offers a full range of binary packages[EB/OL]. (2023-12-29)[2026-04-04]. <https://www.gentoo.org/news/2023/12/29/Gentoo-binary.html>. Gentoo 二进制包。
-- NixOS Wiki. NixOS[EB/OL]. [2026-04-18]. <https://wiki.nixos.org/wiki/NixOS>. NixOS 的声明式配置模型及 nixos-rebuild switch 机制。
+- The Open Group. Register of UNIX® Certified Products [EB/OL]. [2026-04-17]. <https://www.opengroup.org/openbrand/register/brand3622.htm>. EulerOS（非 openEuler 社区版）通过 UNIX 03 认证。“Product Name: Huawei EulerOS 2.0, Registered on: 8-Sep-2016”。
+- Gentoo. Benefits of Gentoo [EB/OL]. [2026-03-25]. <https://wiki.gentoo.org/wiki/Benefits_of_Gentoo>. 阐述 Gentoo 源代码编译模式在灵活性与性能优化方面的优势。
+- Gentoo. The philosophy of Gentoo [EB/OL]. [2026-03-25]. <https://www.gentoo.org/get-started/philosophy/>. 介绍 Gentoo 以用户选择自由和编译定制为核心的设计理念。
+- Arch Linux. Arch compared to other distributions [EB/OL]. [2026-03-25]. <https://wiki.archlinux.org/title/Arch_compared_to_other_distributions>. 对比 Arch Linux 与其他发行版在包管理和滚动更新策略上的差异。
+- Stroustrup B. C++ 语言的设计和演化 [M]. 裘宗燕, 译. 北京: 人民邮电出版社, 2020. ISBN: 978-7-115-49711-6. 由 C++ 语言创始人详述该语言的设计决策与演进历程。
+- 统信安全应急响应中心. deepin-devicemanager 命令注入漏洞安全公告(UTSA-2024-003941)[EB/OL]. [2026-04-04]. <https://src.uniontech.com/#/security_advisory_detail?utsa_id=UTSA-2024-003941>. 披露 deepin 设备管理器命令注入漏洞的技术细节与影响范围。
+- Fedora Project. Fedora Council Charter [EB/OL]. [2026-04-04]. <https://docs.fedoraproject.org/en-US/council/>. Fedora 项目完全由红帽控制。
+- Fedora Project. Fedora and Red Hat Enterprise Linux [EB/OL]. [2026-04-18]. <https://docs.fedoraproject.org/en-US/quick-docs/fedora-and-red-hat-enterprise-linux/>.“Fedora is a kind of 'upstream' of Red Hat Enterprise Linux”，Fedora 是 RHEL 的上游。
+- CentOS Project. CentOS Stream documentation [EB/OL]. [2026-04-18]. <https://docs-centos-org-b1e6ff.gitlab.io/stream-docs/>. 该文档阐述了 CentOS Stream 作为 RHEL 中游开发分支的定位。
+- mdd3135. deepin 的开发人员都不测试的吗 [EB/OL]. 深度科技论坛. (2021-04-03)[2026-04-04]. <https://bbs.deepin.org/post/218041>. 社区用户对 deepin 系统软件质量的质疑与讨论。
+- Gentoo Foundation. Gentoo offers a full range of binary packages [EB/OL]. (2023-12-29)[2026-04-04]. <https://www.gentoo.org/news/2023/12/29/Gentoo-binary.html>. Gentoo 二进制包。
+- NixOS Wiki. NixOS [EB/OL]. [2026-04-18]. <https://wiki.nixos.org/wiki/NixOS>. NixOS 的声明式配置模型及 nixos-rebuild switch 机制。
 
 ## 课后习题
 

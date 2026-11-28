@@ -237,14 +237,14 @@ psk="WIFI 密码"
 
 ### 参考文献
 
-- FreeBSD Project. iwm(4) -- Intel IEEE 802.11ac wireless network driver[EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=iwm&sektion=4>. Intel 无线网卡驱动技术文档。
-- FreeBSD Project. iwlwifi(4) -- Intel IEEE 802.11a/b/g/n/ac/ax/be wireless network driver[EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=iwlwifi&sektion=4>. Intel 无线网卡驱动技术文档。
+- FreeBSD Project. iwm(4) -- Intel IEEE 802.11ac wireless network driver [EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=iwm&sektion=4>. Intel 无线网卡驱动技术文档。
+- FreeBSD Project. iwlwifi(4) -- Intel IEEE 802.11a/b/g/n/ac/ax/be wireless network driver [EB/OL]. [2026-04-17]. <https://man.freebsd.org/cgi/man.cgi?query=iwlwifi&sektion=4>. Intel 无线网卡驱动技术文档。
 
 ## 博通（Broadcom）网卡驱动
 
 博通（Broadcom）是另一家常见的无线网卡厂商。FreeBSD 内置的 Broadcom 网卡驱动主要有两种：`bwi` 和 `bwn`。`bwi` 支持较旧型号，`bwn` 支持较新型号，两者的支持范围部分重叠，但 `bwn` 对硬件的兼容性更好。这两个驱动仅支持 802.11b/g，现代 802.11ac/ax 博通网卡在 FreeBSD 上尚无原生驱动支持。
 
-关于驱动选择的详细信息，可参考 Fuller L. Broadcom WiFi Improvements for FreeBSD[EB/OL]. (2018-01-22)[2026-04-05]. <https://web.archive.org/web/20240203102135/https://www.landonf.org/code/freebsd/Broadcom_WiFi_Improvements.20180122.html>.
+关于驱动选择的详细信息，可参考 Fuller L. Broadcom WiFi Improvements for FreeBSD [EB/OL]. (2018-01-22)[2026-04-05]. <https://web.archive.org/web/20240203102135/https://www.landonf.org/code/freebsd/Broadcom_WiFi_Improvements.20180122.html>.
 
 ### 示例：BCM4301、BCM4303、BCM4306 rev 2
 
@@ -345,7 +345,7 @@ FreeBSD 中，固件（Firmware）是硬件设备正常工作所需的底层软�
 
 特殊型号的博通无线网卡可能需重新编译内核才能获得完整支持。
 
-FULLER L. FreeBSD Broadcom Wi-Fi Improvements[EB/OL]. [2026-03-26]. <https://web.archive.org/web/20240203102135/https://www.landonf.org/code/freebsd/Broadcom_WiFi_Improvements.20180122.html> 中列出的部分型号带有 `$` 注释：`The optional bwn(4) PHY driver is derived from b43 GPL code, and must be explicitly enabled.`，表示该 PHY 子模块依赖于基于 GNU 通用公共许可证（GNU General Public License，GPL）协议的代码（位于 `sys/gnu/dev/bwn/phy_n/`）。bwn(4) 驱动主体采用 BSD 2-Clause 许可证，但 FreeBSD 默认构建的内核与基本系统不编译该 GPL PHY 子模块，需在内核配置中显式开启 `BWN_GPL_PHY` 选项并重新编译内核。
+FULLER L. FreeBSD Broadcom Wi-Fi Improvements [EB/OL]. [2026-03-26]. <https://web.archive.org/web/20240203102135/https://www.landonf.org/code/freebsd/Broadcom_WiFi_Improvements.20180122.html> 中列出的部分型号带有 `$` 注释：`The optional bwn(4) PHY driver is derived from b43 GPL code, and must be explicitly enabled.`，表示该 PHY 子模块依赖于基于 GNU 通用公共许可证（GNU General Public License，GPL）协议的代码（位于 `sys/gnu/dev/bwn/phy_n/`）。bwn(4) 驱动主体采用 BSD 2-Clause 许可证，但 FreeBSD 默认构建的内核与基本系统不编译该 GPL PHY 子模块，需在内核配置中显式开启 `BWN_GPL_PHY` 选项并重新编译内核。
 
 ```sh
 # cd /usr/src/  # 此处是 FreeBSD 内核源代码安装目录
@@ -372,10 +372,10 @@ bwn_v4_lp_ucode_load="YES"      # 加载 BWN V4 低功耗模式无线固件
 
 ### 参考文献
 
-- FreeBSD Foundation. Broadcom Wi-Fi Modernization[EB/OL]. [2026-03-26]. <https://freebsdfoundation.org/project/broadcom-wi-fi-modernization/>. FreeBSD 基金会资助的博通 Wi-Fi 驱动现代化项目概述。
-- FreeBSD Project. Revision 326841[EB/OL]. [2026-03-26]. <https://svnweb.freebsd.org/base?view=revision&revision=326841>. 将博通无线驱动纳入 FreeBSD 基本系统的代码提交记录。
-- FreeBSD Forums. Installing Broadcom BCM43236 WiFi on 11.3 missing firmware error[EB/OL]. [2026-03-26]. <https://forums.freebsd.org/threads/installing-broadcom-bcm43236-wifi-on-11-3-missing-firmware-error.76470/>. 博通无线网卡固件缺失导致无法使用的论坛讨论。
-- helloSystem. ISO[EB/OL]. [2026-03-26]. <https://github.com/helloSystem/ISO/issues/78>. helloSystem 项目中关于 Wi-Fi 支持问题的反馈。
+- FreeBSD Foundation. Broadcom Wi-Fi Modernization [EB/OL]. [2026-03-26]. <https://freebsdfoundation.org/project/broadcom-wi-fi-modernization/>. FreeBSD 基金会资助的博通 Wi-Fi 驱动现代化项目概述。
+- FreeBSD Project. Revision 326841 [EB/OL]. [2026-03-26]. <https://svnweb.freebsd.org/base?view=revision&revision=326841>. 将博通无线驱动纳入 FreeBSD 基本系统的代码提交记录。
+- FreeBSD Forums. Installing Broadcom BCM43236 WiFi on 11.3 missing firmware error [EB/OL]. [2026-03-26]. <https://forums.freebsd.org/threads/installing-broadcom-bcm43236-wifi-on-11-3-missing-firmware-error.76470/>. 博通无线网卡固件缺失导致无法使用的论坛讨论。
+- helloSystem. ISO [EB/OL]. [2026-03-26]. <https://github.com/helloSystem/ISO/issues/78>. helloSystem 项目中关于 Wi-Fi 支持问题的反馈。
 
 ## 故障排除概述
 

@@ -244,7 +244,7 @@ portmaster 是一款常用的 Ports 更新工具，可以帮助管理和更新�
 
 更多信息可以参考以下官方文档。
 
-- FreeBSD Project. portmaster -- manage your ports without external databases or languages[EB/OL]. [2026-03-25]. <https://man.freebsd.org/cgi/man.cgi?query=portmaster&sektion=8>. 无需外部数据库的 Ports 管理工具完整说明。
+- FreeBSD Project. portmaster -- manage your ports without external databases or languages [EB/OL]. [2026-03-25]. <https://man.freebsd.org/cgi/man.cgi?query=portmaster&sektion=8>. 无需外部数据库的 Ports 管理工具完整说明。
 
 ## 全局设置 Ports 构建选项
 
@@ -344,4 +344,4 @@ make: stopped in /usr/ports/java/openjdk21
 
 #### 参考文献
 
-- FreeBSD Forums. Invalid perl5 version 5.32[EB/OL]. [2026-03-25]. <https://forums.freebsd.org/threads/invalid-perl5-version-5-32.77628/>. 出现了与上文同样的问题。
+- FreeBSD Forums. Invalid perl5 version 5.32 [EB/OL]. [2026-03-25]. <https://forums.freebsd.org/threads/invalid-perl5-version-5-32.77628/>. 出现了与上文同样的问题。

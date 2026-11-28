@@ -97,10 +97,10 @@ FreeBSD 的软件以 Port 形式提供，开发者无需考虑如何打包为二
 
 ### 参考文献
 
-- FreeBSD Project. FreeBSD Jenkins[EB/OL]. [2026-03-26]. <https://ci.freebsd.org/>. 提供 FreeBSD 持续集成构建与测试状态的实时监控。
-- FreeBSD Project. FreeBSD pkg 二进制软件包构建状态网页[EB/OL]. [2026-03-26]. <https://pkg-status.freebsd.org/>. 提供了 Ports 包构建状态与失败分析的可视化界面。
-- FreeBSD Project. Contribution Guidelines for GitHub[EB/OL]. [2026-04-17]. <https://github.com/freebsd/freebsd-src/blob/main/CONTRIBUTING.md>. FreeBSD 源代码贡献指南，说明了 GitHub PR 与 Phabricator 两种提交方式的适用场景。
-- The FreeBSD Foundation. Submitting GitHub Pull Requests to FreeBSD[EB/OL]. [2026-04-17]. <https://freebsdfoundation.org/submitting-github-pull-requests-to-freebsd/>. 介绍如何通过 GitHub 向 FreeBSD 提交 Pull Request 的完整流程。
+- FreeBSD Project. FreeBSD Jenkins [EB/OL]. [2026-03-26]. <https://ci.freebsd.org/>. 提供 FreeBSD 持续集成构建与测试状态的实时监控。
+- FreeBSD Project. FreeBSD pkg 二进制软件包构建状态网页 [EB/OL]. [2026-03-26]. <https://pkg-status.freebsd.org/>. 提供了 Ports 包构建状态与失败分析的可视化界面。
+- FreeBSD Project. Contribution Guidelines for GitHub [EB/OL]. [2026-04-17]. <https://github.com/freebsd/freebsd-src/blob/main/CONTRIBUTING.md>. FreeBSD 源代码贡献指南，说明了 GitHub PR 与 Phabricator 两种提交方式的适用场景。
+- The FreeBSD Foundation. Submitting GitHub Pull Requests to FreeBSD [EB/OL]. [2026-04-17]. <https://freebsdfoundation.org/submitting-github-pull-requests-to-freebsd/>. 介绍如何通过 GitHub 向 FreeBSD 提交 Pull Request 的完整流程。
 
 ## 利用脚本自动生成 BSD libc 库文本
 
@@ -119,7 +119,7 @@ FreeBSD 的软件以 Port 形式提供，开发者无需考虑如何打包为二
 # cd /usr/ports/print/ghostscript10/ && make install clean
 ```
 
-运行脚本即可在同路径文件夹下找到 PDF 文档。脚本和现成的文档参见：FreeBSD-Ask. BSDlibc[EB/OL]. [2026-03-26]. <https://github.com/FreeBSD-Ask/BSDlibc>.
+运行脚本即可在同路径文件夹下找到 PDF 文档。脚本和现成的文档参见：FreeBSD-Ask. BSDlibc [EB/OL]. [2026-03-26]. <https://github.com/FreeBSD-Ask/BSDlibc>.
 
 ### 参考文献
 

@@ -8,9 +8,9 @@ NetBSD 的学术渊源可追溯至加州大学伯克利分校（UC Berkeley）�
 
 ## 技术特性与生态系统
 
-NetBSD 的[口号](https://www.netbsd.org/about/portability.html) 是“Of course it runs NetBSD”（意为“当然可以运行 NetBSD”），这一口号体现了它在跨平台兼容性方面的技术追求。
+NetBSD 的 [口号](https://www.netbsd.org/about/portability.html) 是“Of course it runs NetBSD”（意为“当然可以运行 NetBSD”），这一口号体现了它在跨平台兼容性方面的技术追求。
 
-NetBSD 支持[多种架构](https://wiki.netbsd.org/ports/)。其中，一级架构（Tier I）为官方战略重点支持的平台，二级架构（Tier II）为社区自主演进维护的平台。目前 NetBSD 支持 8 个一级架构和 49 个二级架构，其架构支持广度在同类操作系统中名列前茅。
+NetBSD 支持 [多种架构](https://wiki.netbsd.org/ports/)。其中，一级架构（Tier I）为官方战略重点支持的平台，二级架构（Tier II）为社区自主演进维护的平台。目前 NetBSD 支持 8 个一级架构和 49 个二级架构，其架构支持广度在同类操作系统中名列前茅。
 
 NetBSD 主要面向技术爱好者和开发者，对普通用户而言具有一定的学习曲线，开发者是该系统的核心用户。
 
@@ -24,7 +24,7 @@ NetBSD 对 NVIDIA 显卡大致支持到 Pascal 架构（GeForce GTX 10 系列）
 
 ## 项目支持渠道
 
-为 NetBSD 项目提供支持，最简单的方式是通过 [GitHub Sponsors](https://github.com/sponsors/netbsd) 捐赠。~~还可获得一个 GitHub 徽章~~ [~~Public Sponsor~~](https://github.com/orgs/community/discussions/19916)~~。~~
+为 NetBSD 项目提供支持，最简单的方式是通过 [GitHub Sponsors](https://github.com/sponsors/netbsd) 捐赠。~~还可获得一个 GitHub 徽章~~ [~~Public Sponsor~~](https://github.com/orgs/community/discussions/19916) ~~。~~
 
 > **技巧**
 >
@@ -47,15 +47,15 @@ ZFS（Zettabyte File System，泽字节文件系统）作为一个功能完备�
 
 ## 参考文献
 
-* The NetBSD Foundation. Information about NetBSD 0.8[EB/OL]. [2026-04-14]. <https://www.netbsd.org/releases/formal-0.8/>. NetBSD 项目官方发行页面。该页面记载 NetBSD 0.8 发布于 1993 年 4 月 19 日。
-* The NetBSD Foundation. The History of the NetBSD Project[EB/OL]. [2026-04-18]. <https://www.netbsd.org/about/history.html>. NetBSD 官方项目历史，记载 NetBSD 起源于 4.3BSD via Net/2 和 386BSD。
-* The NetBSD Foundation. NetBSD Portability[EB/OL]. [2026-04-14]. <https://www.netbsd.org/about/portability.html>. NetBSD 官方可移植性说明，阐述跨平台支持策略。
-* The NetBSD Foundation. Platforms Supported by NetBSD[EB/OL]. [2026-04-18]. <https://wiki.netbsd.org/ports/>. NetBSD 官方架构支持页面，当前有 8 个一级架构（Tier I）和 49 个二级架构（Tier II）。
-* The NetBSD Foundation. pkgsrc -- The NetBSD Packages Collection[EB/OL]. [2026-04-14]. <https://www.pkgsrc.org/>. pkgsrc 包管理器框架官方站点，提供跨平台软件管理方案。
-* The NetBSD Foundation. zfs(8) -- NetBSD Manual Pages[EB/OL]. [2026-04-14]. <https://man.netbsd.org/zfs.8>. NetBSD 上 ZFS 文件系统命令参考手册页。
-* The NetBSD Foundation. NetBSD ZFS Wiki[EB/OL]. [2026-04-14]. <https://wiki.netbsd.org/zfs/>. NetBSD ZFS 维基，记录 ZFS 移植进展与使用指南。
-* Nouveau Wiki. Feature Matrix[EB/OL]. [2026-04-16]. <https://nouveau.freedesktop.org/FeatureMatrix.html>. Nouveau 驱动功能支持列表，列出了各 GPU 架构的功能比较。
-* Nouveau Project. CodeNames[EB/OL]. [2026-04-17]. <https://nouveau.freedesktop.org/CodeNames.html>. nouveau GPU 架构与代号映射表。
+* The NetBSD Foundation. Information about NetBSD 0.8 [EB/OL]. [2026-04-14]. <https://www.netbsd.org/releases/formal-0.8/>. NetBSD 项目官方发行页面。该页面记载 NetBSD 0.8 发布于 1993 年 4 月 19 日。
+* The NetBSD Foundation. The History of the NetBSD Project [EB/OL]. [2026-04-18]. <https://www.netbsd.org/about/history.html>. NetBSD 官方项目历史，记载 NetBSD 起源于 4.3BSD via Net/2 和 386BSD。
+* The NetBSD Foundation. NetBSD Portability [EB/OL]. [2026-04-14]. <https://www.netbsd.org/about/portability.html>. NetBSD 官方可移植性说明，阐述跨平台支持策略。
+* The NetBSD Foundation. Platforms Supported by NetBSD [EB/OL]. [2026-04-18]. <https://wiki.netbsd.org/ports/>. NetBSD 官方架构支持页面，当前有 8 个一级架构（Tier I）和 49 个二级架构（Tier II）。
+* The NetBSD Foundation. pkgsrc -- The NetBSD Packages Collection [EB/OL]. [2026-04-14]. <https://www.pkgsrc.org/>. pkgsrc 包管理器框架官方站点，提供跨平台软件管理方案。
+* The NetBSD Foundation. zfs(8) -- NetBSD Manual Pages [EB/OL]. [2026-04-14]. <https://man.netbsd.org/zfs.8>. NetBSD 上 ZFS 文件系统命令参考手册页。
+* The NetBSD Foundation. NetBSD ZFS Wiki [EB/OL]. [2026-04-14]. <https://wiki.netbsd.org/zfs/>. NetBSD ZFS 维基，记录 ZFS 移植进展与使用指南。
+* Nouveau Wiki. Feature Matrix [EB/OL]. [2026-04-16]. <https://nouveau.freedesktop.org/FeatureMatrix.html>. Nouveau 驱动功能支持列表，列出了各 GPU 架构的功能比较。
+* Nouveau Project. CodeNames [EB/OL]. [2026-04-17]. <https://nouveau.freedesktop.org/CodeNames.html>. nouveau GPU 架构与代号映射表。
 
 ## 课后习题
 

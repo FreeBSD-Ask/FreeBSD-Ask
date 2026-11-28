@@ -192,8 +192,8 @@ THIS SOFTWARE IS PROVIDED BY COPYRIGHT HOLDER "AS IS" AND ANY EXPRESS OR IMPLIED
 
 ## 参考文献
 
-- Open Source Initiative. OSI Approved Licenses[EB/OL]. [2026-04-17]. <https://opensource.org/licenses>. OSI 是开源软件许可证的官方认证机构，提供最权威的许可证审批与分类信息。更多 BSD 许可证信息参见 <https://opensource.org/licenses?ls=BSD>。
+- Open Source Initiative. OSI Approved Licenses [EB/OL]. [2026-04-17]. <https://opensource.org/licenses>. OSI 是开源软件许可证的官方认证机构，提供最权威的许可证审批与分类信息。更多 BSD 许可证信息参见 <https://opensource.org/licenses?ls=BSD>。
 
-- SPDX. SPDX License List[EB/OL]. [2026-03-25]. <https://spdx.org/licenses/>. SPDX 提供标准化的许可证标识列表。
+- SPDX. SPDX License List [EB/OL]. [2026-03-25]. <https://spdx.org/licenses/>. SPDX 提供标准化的许可证标识列表。
 
-- FSF. BSD 许可证的问题[EB/OL]. [2026-03-25]. <https://www.gnu.org/licenses/bsd.zh-cn.html>. 更多关于 BSD 许可证与 copyleft 范式比较的讨论参见此处。
+- FSF. BSD 许可证的问题 [EB/OL]. [2026-03-25]. <https://www.gnu.org/licenses/bsd.zh-cn.html>. 更多关于 BSD 许可证与 copyleft 范式比较的讨论参见此处。

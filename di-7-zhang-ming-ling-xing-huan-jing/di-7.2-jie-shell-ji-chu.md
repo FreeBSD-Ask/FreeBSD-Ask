@@ -172,10 +172,10 @@ set fignore = (.o ~)   # 设置文件名忽略模式，用于补全时排除指�
 
 ## 参考文献
 
-- The Open Group. Shell Command Language[EB/OL]. [2026-04-23]. <https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html>.
-- Herbert. Dash[EB/OL]. [2026-05-08]. <http://gondor.apana.org.au/~herbert/dash/>. Dash 官网
+- The Open Group. Shell Command Language [EB/OL]. [2026-04-23]. <https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html>.
+- Herbert. Dash [EB/OL]. [2026-05-08]. <http://gondor.apana.org.au/~herbert/dash/>. Dash 官网
 - Almquist K. ash (Almquist shell)[EB/OL]. (1989-05-30)[2026-04-18]. <https://github.com/dsipher/ash>. FreeBSD 的 **/bin/sh** 基于 ash，而非 Stephen R. Bourne 的原始 Bourne shell。
-- Fox B, Ramey C. Bash Reference Manual[M]. Boston: Free Software Foundation, 2022. “Bourne Again shell”是对“Born Again”的双关。
+- Fox B, Ramey C. Bash Reference Manual [M]. Boston: Free Software Foundation, 2022. “Bourne Again shell”是对“Born Again”的双关。
 
 ## 课后习题
 

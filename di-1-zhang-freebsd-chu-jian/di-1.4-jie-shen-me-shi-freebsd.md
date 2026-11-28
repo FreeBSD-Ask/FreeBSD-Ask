@@ -90,7 +90,7 @@ Daemon 出自希腊语“δαίμων”（代蒙），原指一种非善非恶�
 >>
 >>忒修斯和雅典青年安全返航所乘的是有三十支桨的大帆船，雅典人把这只船一直保存到德米特里·法勒琉斯的时代。他们一次又一次地拆掉了朽烂的旧船板，换上坚实的新船板。从此以后，这只船就成为哲学家们就事物的发展问题展开争论时经常援引的实例，一派认为它还是原来那只船，另一派争辩说它已不再是原来的船了。
 >>
-> - Plutarch. 希腊罗马名人传[M]. 黄宏煦，陆永庭，吴彭鹏，译. 北京：商务印书馆，1990：23.
+> - Plutarch. 希腊罗马名人传 [M]. 黄宏煦，陆永庭，吴彭鹏，译. 北京：商务印书馆，1990：23.
 >
 > **思考题**
 >
@@ -128,13 +128,13 @@ BSD 操作系统并非复刻品，而是 AT&T Research Unix 操作系统的开�
 
 ## 参考文献
 
-- Marshall Kirk McKusick. History of the BSD Daemon[EB/OL]. [2026-06-01]. <https://www.mckusick.com/beastie/index.html>. 此页面说明了 BSD Daemon 的历史。
-- M.D.Fuller, BSD For Linux Users[EB/OL]. [2026-06-01]. <https://www.over-yonder.net/~fullermd/rants/bsd4linux/01>. 文章转述了“Linux is what you get when a bunch of PC hackers sit down and try to write a Unix system for the PC. BSD is what you get when a bunch of Unix hackers sit down to try to port a Unix system to the PC.”这一名言。
-- FreeBSD Project. The UNIX system family tree: Research and BSD[EB/OL]. [2026-10-05]. <https://github.com/freebsd/freebsd-src/blob/main/share/misc/bsd-family-tree>. FreeBSD 项目官方的研究 UNIX 和 BSD 树。
-- FreeBSD Foundation. Join us to celebrate FreeBSD Day![EB/OL]. [2026-03-26]. <https://freebsdfoundation.org/freebsd-day/>.
-- Identity Over Time[EB/OL]. [2026-03-26]. <https://plato.stanford.edu/entries/identity-time>. SEP 条目：跨时间的同一性。
-- Sorites Paradox[EB/OL]. [2026-03-26]. <https://plato.stanford.edu/entries/sorites-paradox/>. SEP 条目：沙堆问题、秃头问题。
+- Marshall Kirk McKusick. History of the BSD Daemon [EB/OL]. [2026-06-01]. <https://www.mckusick.com/beastie/index.html>. 此页面说明了 BSD Daemon 的历史。
+- M.D.Fuller, BSD For Linux Users [EB/OL]. [2026-06-01]. <https://www.over-yonder.net/~fullermd/rants/bsd4linux/01>. 文章转述了“Linux is what you get when a bunch of PC hackers sit down and try to write a Unix system for the PC. BSD is what you get when a bunch of Unix hackers sit down to try to port a Unix system to the PC.”这一名言。
+- FreeBSD Project. The UNIX system family tree: Research and BSD [EB/OL]. [2026-10-05]. <https://github.com/freebsd/freebsd-src/blob/main/share/misc/bsd-family-tree>. FreeBSD 项目官方的研究 UNIX 和 BSD 树。
+- FreeBSD Foundation. Join us to celebrate FreeBSD Day! [EB/OL]. [2026-03-26]. <https://freebsdfoundation.org/freebsd-day/>.
+- Identity Over Time [EB/OL]. [2026-03-26]. <https://plato.stanford.edu/entries/identity-time>. SEP 条目：跨时间的同一性。
+- Sorites Paradox [EB/OL]. [2026-03-26]. <https://plato.stanford.edu/entries/sorites-paradox/>. SEP 条目：沙堆问题、秃头问题。
 
 ## 课后习题
 
-1. 观看纪录片《操作系统革命》（Moore J T S, 导演. 操作系统革命[V]. 美国: Seventh Art Releasing, 2002.），结合影片内容与本章所述 UNIX/BSD 历史，分析开源运动对传统软件商业模式的冲击。
+1. 观看纪录片《操作系统革命》（Moore J T S, 导演. 操作系统革命 [V]. 美国: Seventh Art Releasing, 2002.），结合影片内容与本章所述 UNIX/BSD 历史，分析开源运动对传统软件商业模式的冲击。

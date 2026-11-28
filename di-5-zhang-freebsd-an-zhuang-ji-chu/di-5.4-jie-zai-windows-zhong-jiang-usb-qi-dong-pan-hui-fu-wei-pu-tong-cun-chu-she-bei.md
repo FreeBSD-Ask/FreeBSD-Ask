@@ -22,7 +22,7 @@ USB 存储介质用作系统安装介质后，其分区表结构可能发生变�
 
 ### 下载 DiskGenius
 
-首先需要下载 DiskGenius 软件。下载时，大多数用户应选择 DiskGenius. DiskGenius 下载页面[EB/OL]. [2026-03-25]. <https://www.diskgenius.cn/download.php>，该页面提供 DiskGenius 软件各版本下载链接。
+首先需要下载 DiskGenius 软件。下载时，大多数用户应选择 DiskGenius. DiskGenius 下载页面 [EB/OL]. [2026-03-25]. <https://www.diskgenius.cn/download.php>，该页面提供 DiskGenius 软件各版本下载链接。
 
 下载后，将得到一个 ZIP 压缩包。
 
@@ -126,13 +126,13 @@ C:\Users\用户名\
 
 傲梅分区助手官网：<https://www.disktool.cn/>，该网站为傲梅分区助手官方网站。
 
-点击 AOMEI Technology. 傲梅分区助手下载页面[EB/OL]. [2026-03-25]. <https://www.disktool.cn/download.html>，该页面提供傲梅分区助手各版本下载链接，推荐下载“绿色版”（免安装，可直接运行）。在解压目录中找到“PartAssist.exe”（可执行文件名称可能略有不同），右键单击并选择“打开”。
+点击 AOMEI Technology. 傲梅分区助手下载页面 [EB/OL]. [2026-03-25]. <https://www.disktool.cn/download.html>，该页面提供傲梅分区助手各版本下载链接，推荐下载“绿色版”（免安装，可直接运行）。在解压目录中找到“PartAssist.exe”（可执行文件名称可能略有不同），右键单击并选择“打开”。
 
 ![傲梅分区助手](../.gitbook/assets/aomei-partition-1.png)
 
 > **技巧**
 >
-> 专业版会提示需要授权码，输入“1122”即可。参见 AOMEI Technology. 傲梅分区助手常见问题解答[EB/OL]. [2026-03-25]. <https://www.disktool.cn/faq/partition-assistant.html>，该页面提供傲梅分区助手使用常见问题解答，“分区助手使用码：1122”。
+> 专业版会提示需要授权码，输入“1122”即可。参见 AOMEI Technology. 傲梅分区助手常见问题解答 [EB/OL]. [2026-03-25]. <https://www.disktool.cn/faq/partition-assistant.html>，该页面提供傲梅分区助手使用常见问题解答，“分区助手使用码：1122”。
 >
 > ![傲梅分区助手专业版使用码](../.gitbook/assets/aomei-partition-2.png)
 
