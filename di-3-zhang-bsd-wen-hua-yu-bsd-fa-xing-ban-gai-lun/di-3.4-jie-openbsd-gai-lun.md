@@ -344,7 +344,7 @@ Gregory Perry 后来 [回复道](https://cryptome.org/2012/01/0032.htm)：
 
 ### HardenedBSD
 
-专注于安全的 BSD 操作系统不仅有 OpenBSD，还可以尝试 2014 年从 FreeBSD 复刻而来的[HardenedBSD](https://hardenedbsd.org/)。
+专注于安全的 BSD 操作系统不仅有 OpenBSD，还可以尝试 2014 年从 FreeBSD 复刻而来的 [HardenedBSD](https://hardenedbsd.org/)。
 
 其官网称“我们的主要目标是对 Grsecurity 补丁集（增强 Linux 内核安全的内核补丁集）中已公开文档的部分，进行净室开发。”
 

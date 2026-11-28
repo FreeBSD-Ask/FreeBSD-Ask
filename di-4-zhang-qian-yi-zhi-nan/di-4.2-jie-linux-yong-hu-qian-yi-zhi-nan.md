@@ -286,7 +286,7 @@ Debian 的名称及 Logo 在中文语境中偶有基于谐音的非正式调侃�
 
 > ```sh
 > ykla@debian:~$ sudo su # 切换到 root 用户
-> [sudo]ykla 的密码：
+> [sudo] ykla 的密码：
 > ykla 不是 sudoers 文件。
 > ykla@debian:~$ id # 显示当前用户的 UID、GID 及所属组信息
 > uid=1000(ykla) gid=1000(ykla) 组=1000(ykla),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),100(users),106(netdev),111(bluetooth),113(lpadmin),116(scanner)
