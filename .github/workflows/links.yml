@@ -55,7 +55,7 @@ jobs:
               owner: context.repo.owner,
               repo: context.repo.repo,
               state: 'open',
-              labels: 'report, automated issue'
+              labels: 'report,automated issue'
             });
             const existing = issues.find(issue => !issue.pull_request && issue.title === reportTitle);
             core.setOutput('number', existing ? String(existing.number) : '');
@@ -67,5 +67,5 @@ jobs:
         with:
           title: ${{ steps.find_issue.outputs.title }}
           content-filepath: ./lychee/out.md
-          labels: report, automated issue
+          labels: report,automated issue
           issue-number: ${{ steps.find_issue.outputs.number }}
