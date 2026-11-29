@@ -40,10 +40,12 @@ max_concurrency = 30
 user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
 
 # Website timeout from connect to response finished.
-timeout = 30
+# 2026-11-28：由 30 上调至 60——报告 #2393 的 12 条超时里有 10 条为 gnu.org，
+# 本机复核均为 200，属 CI 出口慢链路；放宽单请求预算，不改变死链判据。
+timeout = 60
 
 # Minimum wait time in seconds between retries of failed requests.
-retry_wait_time = 3
+retry_wait_time = 5
 
 # Comma-separated list of accepted status codes for valid links.
 # Supported values are:
@@ -113,6 +115,13 @@ exclude = [
     '^https?://mirrors\.jlu\.edu\.cn/archlinuxarm/os/ArchLinuxARM-rpi-aarch64-latest\.tar\.gz$',
     '^https?://movie\.douban\.com/subject/(1291843|25932086)/?$',
     '^https?://www\.dib\.ie/biography/berkeley-george-a0611$',
+    # 2026-11-28 Link Checker 报告 #2393：以下站点对 GitHub Actions 出口 IP 返回
+    # 503／410／连接重置；本机以浏览器 UA 逐条复核 53/53 为 200（见 issue 评论）。
+    # 按站点排除，避免每次定时检查重复报同一批假阳性；页面级失效仍可由人工抽查发现。
+    '^https?://forums\.freebsd\.org/',
+    '^https?://www\.virtualbox\.org/',
+    '^https?://support\.ntp\.org/',
+    '^https?://www\.ittel\.cn/',
     # 防盗链与反爬站点，仅排除正文实际引用的 URL
     '^https?://www\.bilibili\.com/(video/(BV12zAYeKEej|BV13ji2YLE3m|BV13ji2YLELM|BV13ji2YLEkV|BV1BM41187pD|BV1Kvq2BiEqT|BV1Qji2YLEgS|BV1STExzEEhh|BV1bT4y1F7qK|BV1gji2YLE2o|BV1gji2YLEoC|BV1iM4y1j7E9|BV1wg4y1w7QV|BV1y8411d7pp)/?|read/(mobile\?id=21681916|cv21681916/?)|bangumi/media/(md3068|md77552))$',
     '^https?://gitee\.com/openharmony/kernel_liteos_a/tree/master$',
