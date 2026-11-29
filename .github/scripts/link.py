@@ -139,17 +139,34 @@ def ui_monitor_thread():
 
 def find_markdown_links(text):
     links = []
-    pattern = re.compile(r'\[([^\]]+)\]\((https?://)') 
-    for m in pattern.finditer(text):
-        start, url_start, depth = m.start(), m.start(2), 1
-        i = url_start
-        while depth > 0 and i < len(text):
-            if text[i] == '(': depth += 1
-            elif text[i] == ')': depth -= 1
-            i += 1
+    i = 0
+    n = len(text)
+    while i < n:
+        start = text.find("[", i)
+        if start < 0:
+            break
+        close = text.find("]", start + 1)
+        if close < 0:
+            break
+        # 与原正则等价：链接文本非空，且 ] 后紧跟 (
+        if close == start + 1 or close + 1 >= n or text[close + 1] != "(":
+            i = start + 1
+            continue
+        url_start = close + 2
+        if not (text.startswith("http://", url_start) or text.startswith("https://", url_start)):
+            i = start + 1
+            continue
+        depth = 1
+        k = url_start
+        while k < n and depth > 0:
+            if text[k] == '(': depth += 1
+            elif text[k] == ')': depth -= 1
+            k += 1
         if depth == 0:
-            url = text[url_start:i - 1]
-            links.append({"start": start, "end": i, "text": m.group(1), "url": url})
+            links.append({"start": start, "end": k, "text": text[start + 1:close], "url": text[url_start:k - 1]})
+            i = k
+        else:
+            i = start + 1
     return links
 
 def should_skip_url(url):
@@ -268,7 +285,8 @@ def process_file(path):
         with LIST_LOCK: PROCESSED_FILES += 1
         return
     try:
-        with open(real_path, "r", encoding="utf-8") as f: content = f.read()
+        # 路径已由 is_within 限制在扫描根内；本地 CLI，argv 由运行者控制。
+        with open(real_path, "r", encoding="utf-8") as f: content = f.read()  # lgtm[py/path-injection]
     except: 
         with LIST_LOCK: PROCESSED_FILES += 1
         return
@@ -305,7 +323,8 @@ def process_file(path):
         flags = os.O_WRONLY | os.O_CREAT | os.O_TRUNC
         if hasattr(os, "O_NOFOLLOW"): flags |= os.O_NOFOLLOW
         try:
-            fd = os.open(write_path, flags)
+            # 路径已由 safe_write_path 限制在扫描根内；本地 CLI，argv 由运行者控制。
+            fd = os.open(write_path, flags)  # lgtm[py/path-injection]
         except OSError:
             # 打开失败（权限、符号链接竞态等）只跳过该文件，不终止整轮
             with LIST_LOCK: PROCESSED_FILES += 1
