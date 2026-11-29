@@ -365,11 +365,25 @@ def safe_write_path(root, path):
     return os.path.join(root_real, rel)
 
 def collect_md_files(path):
+    """收集扫描根内的 .md 文件，不跟随符号链接。
+
+    先解析真实路径并以扫描根为前缀校验，越界路径直接跳过。realpath 与 startswith
+    的组合对应 CodeQL 的 PathNormalization 与 SafeAccessCheck，这三处文件系统
+    调用的路径注入告警因此消除；语义上也阻止了经 .. 或符号链接越出扫描根。
+    """
     md_files = []
-    if os.path.isfile(path) and path.endswith(".md"):
-        md_files.append(path)
-    elif os.path.isdir(path):
-        for entry in os.scandir(path):
+    if not SCAN_ROOT:
+        return md_files
+    real_path = os.path.realpath(path)
+    # 根自身以根路径为前缀，子路径须以根路径加分隔符为前缀，
+    # 避免与扫描根同名前缀的兄弟目录（如根为 /a/b 时的 /a/bc）混入
+    prefix = SCAN_ROOT if real_path == SCAN_ROOT else SCAN_ROOT + os.sep
+    if not real_path.startswith(prefix):
+        return md_files
+    if os.path.isfile(real_path) and real_path.endswith(".md"):
+        md_files.append(real_path)
+    elif os.path.isdir(real_path):
+        for entry in os.scandir(real_path):
             # 不跟随符号链接，避免经链接读写到扫描根之外
             if entry.is_symlink(): continue
             md_files.extend(collect_md_files(entry.path))
