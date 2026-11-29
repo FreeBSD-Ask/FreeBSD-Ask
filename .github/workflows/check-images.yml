@@ -20,7 +20,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
-          python-version: '3.10'
+          python-version: '3.12'
 
       - name: Run image check script
         id: image-check
@@ -35,6 +35,22 @@ jobs:
             echo "report_exists=0" >> $GITHUB_OUTPUT
           fi
 
+      - name: 查找现有图片检查报告 issue
+        id: find_issue
+        if: steps.image-check.outputs.report_exists == '1'
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        with:
+          script: |
+            // 复用已存在的开放报告，避免每次运行都新建重复 issue
+            const issues = await github.paginate(github.rest.issues.listForRepo, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: 'report,automation'
+            });
+            const existing = issues.find(issue => !issue.pull_request && issue.title === '图片检查报告');
+            core.setOutput('number', existing ? String(existing.number) : '');
+
       - name: Create Issue
         if: steps.image-check.outputs.report_exists == '1'
         uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6
@@ -42,4 +58,5 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           title: "图片检查报告"
           content-filepath: ./image-report.md
-          labels: report, automation
+          issue-number: ${{ steps.find_issue.outputs.number }}
+          labels: report,automation

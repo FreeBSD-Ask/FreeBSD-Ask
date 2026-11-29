@@ -57,7 +57,8 @@ retry_wait_time = 5
 accept = ["200", "429", "403", "418", "402"]
 
 # Proceed for server connections considered insecure (invalid TLS).
-insecure = true
+# 默认校验证书；个别站点证书异常时按主机精确豁免，不放宽全局 TLS 校验。
+insecure = false
 
 # Only test links with the given schemes (e.g. https).
 # Omit to check links with any other scheme.

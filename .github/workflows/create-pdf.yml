@@ -36,6 +36,9 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: FreeBSD-Ask/gitbook-pdf-export
+          # 固定到提交 SHA：该仓库的代码会以 contents: write 权限运行；
+          # Dependabot 不管理 repository: 检出的 ref，升级时手动更新 SHA 并跑上游测试
+          ref: ff9ebd1706efdfaef2f22cd1a516084f22621661
           path: pdf-generator
 
       # ================= 发布状态判断 =================
