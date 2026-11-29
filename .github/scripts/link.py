@@ -286,7 +286,7 @@ def process_file(path):
         return
     try:
         # 路径已由 is_within 限制在扫描根内；本地 CLI，argv 由运行者控制。
-        with open(real_path, "r", encoding="utf-8") as f: content = f.read()  # lgtm[py/path-injection]
+        with open(real_path, "r", encoding="utf-8") as f: content = f.read()  # codeql[py/path-injection]
     except: 
         with LIST_LOCK: PROCESSED_FILES += 1
         return
@@ -324,7 +324,7 @@ def process_file(path):
         if hasattr(os, "O_NOFOLLOW"): flags |= os.O_NOFOLLOW
         try:
             # 路径已由 safe_write_path 限制在扫描根内；本地 CLI，argv 由运行者控制。
-            fd = os.open(write_path, flags)  # lgtm[py/path-injection]
+            fd = os.open(write_path, flags)  # codeql[py/path-injection]
         except OSError:
             # 打开失败（权限、符号链接竞态等）只跳过该文件，不终止整轮
             with LIST_LOCK: PROCESSED_FILES += 1
