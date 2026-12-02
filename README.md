@@ -148,19 +148,19 @@ DOCUMENTATION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 | 指标 | 统计数据 |
 | ---- | -------- |
-| 用户总数 | 92,895 位 |
-| 会话数 | 147,435 次 |
-| 浏览次数 | 738,562 次 |
-| 平均会话时长 | 6 分 8 秒 |
+| 用户总数 | 106,270 位 |
+| 会话数 | 162,582 次 |
+| 浏览次数 | 759,088 次 |
+| 平均会话时长 | 5 分 38 秒 |
 
 <!-- GA_STATS:END -->
 
 <!-- GA_BADGES:START -->
 
-![总用户数](https://img.shields.io/badge/总用户数-92,895-green)
-![会话数](https://img.shields.io/badge/会话数-147,435-orange)
-![浏览次数](https://img.shields.io/badge/浏览次数-738,562-blue)
-![平均会话时长](https://img.shields.io/badge/平均会话时长-6min8s-purple)
+![总用户数](https://img.shields.io/badge/总用户数-106,270-green)
+![会话数](https://img.shields.io/badge/会话数-162,582-orange)
+![浏览次数](https://img.shields.io/badge/浏览次数-759,088-blue)
+![平均会话时长](https://img.shields.io/badge/平均会话时长-5min38s-purple)
 
 <!-- GA_BADGES:END -->
 
