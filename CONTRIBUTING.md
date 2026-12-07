@@ -170,7 +170,9 @@ $ git clone https://github.com/FreeBSD-Ask/FreeBSD-Ask
 │  mu-lu.md # 由 GitHub Action mulu.yml 自动同步
 │  README.md # 主页
 │  SECURITY.md # 用于合规，安全报告策略
-│  SUMMARY.md # 目录文件，同时用于生成 vitepress 左侧边栏
+│  SUMMARY.md # 目录文件，同时用于生成左侧边栏
+│  favicon.ico # 站点图标
+│  logo.svg # 站点图标（矢量）
 │
 ├─.gitbook # 图片目录
 │  └─assets # 图片
@@ -209,14 +211,6 @@ $ git clone https://github.com/FreeBSD-Ask/FreeBSD-Ask
 │          Update-commit-progress.yml # 进度检查工具，每 3533 次提交为一个版本，用于插入到 README.md
 │          update-ga4.yml # 谷歌统计数据，用于插入到 README.md
 │
-├─.vitepress # vitepress 相关，详见 FreeBSD-Ask/FreeBSD-Ask.github.io
-│  │  config.mts
-│  │
-│  └─theme # vitepress 相关，详见 FreeBSD-Ask/FreeBSD-Ask.github.io
-│          custom.css
-│          index.js
-│          Layout.vue
-│
 ├─di-1-zhang-freebsd-chu-jian # 第 1 章的章节目录
 │      di-1.1-jie-shen-me-shi-unix.md # 第 1 章的文件
 │      di-1.2-jie-gnu-cao-zuo-xi-tong-he-zi-you-ruan-jian-yun-dong.md
@@ -228,12 +222,6 @@ $ git clone https://github.com/FreeBSD-Ask/FreeBSD-Ask
 │      di-10.2-jie-intel-xian-ka-qu-dong.md
 │      di-10.3-jie-amd-xian-ka-qu-dong.md
 │      di-10.4-jie-nvidia-xian-ka-qu-dong.md
-│
-└─其他目录和文件从略
-│
-├─public # vitepress 相关，参见 FreeBSD-Ask/FreeBSD-Ask.github.io
-│      favicon.ico
-│      logo.svg
 │
 └─其他目录和文件从略
 ```
