@@ -103,6 +103,6 @@ Ubuntu 吧前吧主 Simple 曾建议修改项目的章节文件名与许可协�
 
 本项目获得了 [GitBook 开源计划](https://www.gitbook.com/solutions/open-source) 的赞助，网站 `book.bsdcn.org` 即由其驱动。
 
-本项目的镜像网站 `docs.bsdcn.org` 基于 [VitePress](https://vitepress.dev/) 构建。
+本项目的镜像网站 `docs.bsdcn.org` 基于 [Zola](https://www.getzola.org/) 与 [zola-vitepress-theme](https://github.com/FreeBSD-Ask/zola-vitepress-theme) 主题构建。
 
 本项目的镜像网站 `doc.bsdcn.org` 已针对境内访问进行了优化。

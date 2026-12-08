@@ -29,21 +29,16 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # 分析仓库中 CodeQL 支持的全部语言：GitHub Actions 工作流、
-        # JavaScript/TypeScript（.vitepress 下的 ESM 配置与主题）、Python（.github/scripts 下的脚本）；
-        # CSS、Vue 单文件组件、Markdown、JSON、TOML 等不在 CodeQL 支持范围内
+        # 分析仓库中 CodeQL 支持的语言：GitHub Actions 工作流与 Python（.github/scripts 下的脚本）；
+        # Markdown、JSON、TOML 等不在 CodeQL 支持范围内
         language:
           - actions
-          - javascript-typescript
           - python
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      # LGTM_INDEX_INCLUDE 会被多个语言的提取器读取，故仅为 JavaScript/TypeScript 单独定义步骤，
-      # 避免空值对其他语言（如 Python）造成 include 列表为空的副作用
       - name: Initialize CodeQL
-        if: matrix.language != 'javascript-typescript'
         uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           languages: ${{ matrix.language }}
@@ -55,31 +50,7 @@ jobs:
             queries:
               - uses: security-extended
 
-      - name: Initialize CodeQL (JavaScript/TypeScript)
-        if: matrix.language == 'javascript-typescript'
-        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
-        env:
-          # JS 提取器默认跳过隐藏目录（仅 .github 例外），将 .vitepress 设为提取根以纳入 JS/TS 源码；
-          # 提取根本身不受隐藏目录规则限制
-          LGTM_INDEX_INCLUDE: .vitepress
-        with:
-          languages: ${{ matrix.language }}
-          build-mode: none
-          config: |
-            threat-models: local
-            queries:
-              - uses: security-extended
-
       - name: Perform CodeQL Analysis
-        if: matrix.language != 'javascript-typescript'
         uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
-        with:
-          category: "/language:${{ matrix.language }}"
-
-      - name: Perform CodeQL Analysis (JavaScript/TypeScript)
-        if: matrix.language == 'javascript-typescript'
-        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
-        env:
-          LGTM_INDEX_INCLUDE: .vitepress
         with:
           category: "/language:${{ matrix.language }}"
