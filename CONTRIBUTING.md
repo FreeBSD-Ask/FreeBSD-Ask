@@ -150,7 +150,7 @@ $ git clone https://github.com/FreeBSD-Ask/FreeBSD-Ask
 
 本项目主要托管在 GitBook（即 `https://book.bsdcn.org`）；
 
-`https://docs.bsdcn.org` 由社区自行构建，docs 网站本身的贡献指南参见：FreeBSD 从入门到跑路 VitePress 镜像项目[EB/OL]. [2026-03-26]. <https://github.com/FreeBSD-Ask/FreeBSD-Ask.github.io/blob/main/README.md>。
+`https://docs.bsdcn.org` 由社区自行构建，docs 网站本身的贡献指南参见：FreeBSD 从入门到跑路 Zola 聚合站项目[EB/OL]. [2026-03-26]. <https://github.com/FreeBSD-Ask/FreeBSD-Ask.github.io/blob/main/README.md>。站点图标（logo.svg、favicon.ico）由该仓库的 static/ 目录提供，不在本书仓库中维护。
 
 > **技巧**
 >
@@ -171,8 +171,7 @@ $ git clone https://github.com/FreeBSD-Ask/FreeBSD-Ask
 │  README.md # 主页
 │  SECURITY.md # 用于合规，安全报告策略
 │  SUMMARY.md # 目录文件，同时用于生成左侧边栏
-│  favicon.ico # 站点图标
-│  logo.svg # 站点图标（矢量）
+│  book-logo.png # 电子书封面
 │
 ├─.gitbook # 图片目录
 │  └─assets # 图片

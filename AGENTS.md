@@ -4,14 +4,14 @@
 
 ## 仓库定位
 
-《FreeBSD 从入门到跑路》的正文仓库，Markdown 编写，GitBook 渲染（book.bsdcn.org）。站点构建由 FreeBSD-Ask/FreeBSD-Ask.github.io 与 FreeBSD-Ask/zola-vitepress-theme 单独维护，本仓库只提供内容。收录一切与 FreeBSD 及各体系架构相关的教程，既可扩充既有章节，也可新建章节；文学故事章节接受个人经历与心得。
+《FreeBSD 从入门到跑路》的正文仓库，Markdown 编写，GitBook 渲染（book.bsdcn.org）。站点构建与站点图标由 FreeBSD-Ask/FreeBSD-Ask.github.io（使用 FreeBSD-Ask/zola-vitepress-theme 主题）单独维护，本仓库只提供内容。收录一切与 FreeBSD 及各体系架构相关的教程，既可扩充既有章节，也可新建章节；文学故事章节接受个人经历与心得。
 
 CI 承担格式检查、目录同步、链接与图片校验、字数统计与 PDF/EPUB 生成。正文只使用基础 Markdown 语法，避免复杂扩展，以保证 GitBook 兼容。
 
 ## 目录与命名
 
 - 章节目录为 `di-<章号>-zhang-<章标题拼音>`，章节文件为 `di-<章号>.<节号>-jie-<节标题拼音>.md`，两者的章号必须一致
-- 另有 qian-yan（前言）、fu-lu1、fu-lu2（附录）、hou-ji（后记）、.gitbook/assets（正文图片）；站点图标为根目录的 logo.svg 与 favicon.ico
+- 另有 qian-yan（前言）、fu-lu1、fu-lu2（附录）、hou-ji（后记）、.gitbook/assets（正文图片）；站点图标存放于 FreeBSD-Ask/FreeBSD-Ask.github.io 的 static/ 目录，不在本仓库维护
 - 新增章节须同时在 SUMMARY.md 登记，登记路径与实际存放位置必须一致
 - 临时脚本与中间产物置于 script/ 或 scripts/（已被 .gitignore 忽略，且不在 lint 范围内）；根目录除书稿与既有配置外不新增文件与目录
 

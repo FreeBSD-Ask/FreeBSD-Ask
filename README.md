@@ -68,8 +68,6 @@ FreeBSD 中文社区相关问题，请加入 QQ 群后联系群主。
 
 请确保您遵循 [FreeBSD 中文社区行为规范（CoC）](https://docs.bsdcn.org/CODE_OF_CONDUCT)。
 
-留言功能需使用 GitHub 账户登录，评论将公开至 GitHub 存储库 [Handbook-giscus-discussions](https://github.com/FreeBSD-Ask/Handbook-giscus-discussions) 的 Discussions 板块，可前往该位置管理历史留言。
-
 ## 目标与方向
 
 在既有基础上逐步实现中文社区的《FreeBSD 操作系统设计与实现》。
