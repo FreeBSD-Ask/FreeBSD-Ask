@@ -307,7 +307,11 @@ Intel 网卡也是常见的网络适配器类型，FreeBSD 对其支持良好。
 
 #### 千兆和百兆及其他以太网卡
 
-除了 2.5 G 网卡外，Intel 还有其他多种型号的以太网卡。i210 和 i211 网卡由 igb 驱动，通常无需额外配置便可使用，但未经实际测试。
+> **警告**
+>
+> 以下内容为理论，未经实际测试，仅供参考，如可使用请提交 [issue](https://github.com/FreeBSD-Ask/FreeBSD-Ask/issues) 以移除本标签。
+
+除了 2.5 G 网卡外，Intel 还有其他多种型号的以太网卡。i210 和 i211 网卡由 igb 驱动，通常无需额外配置便可使用。
 
 支持列表及更多参见：
 
@@ -331,9 +335,9 @@ USB 网卡便携性强、使用方便，适合临时使用或设备没有内置�
 | Type-C 以太网卡 | 绿联 Type-C 转千兆网卡 CM199 | AX88179A 1000M | 在 15.0-RELEASE 以前断流。在树莓派 5 上的测试表明，目前 15.0-RELEASE 下的 AX88179A 和 RTL8156B 网卡均可持续稳定运行，不会断流，最长连续运行时间超过 72 小时 |
 | USB 无线网卡 | COMFAST CF-WU810N（已停产） | RTL8188EUS 2.4 G 150 M | 由 rtwn 驱动 |
 | USB 无线网卡 | COMFAST CF-912AC | RTL8812AU 2.4 G & 5 G 1200 M | 由 rtwn 驱动 |
-| USB 无线网卡 | COMFAST CF-915AC | RTL8811AU 2.4 G & 5 G 600 M | 由 rtwn 驱动，理论上支持，未经实际测试，无论是否支持，都请提交 issue |
-| USB 无线网卡 | 绿联 N300 M | RTL8192EU 2.4 G 300 M | 由 rtwn 驱动，理论上支持，未经实际测试，无论是否支持，都请提交 issue |
-| USB 无线网卡 | 绿联 AC 1300 M-双频 | RTL8812AU 2.4 G & 5 G 1300 M | 由 rtwn 驱动，理论上支持，未经实际测试，无论是否支持，都请提交 issue |
+| USB 无线网卡 | COMFAST CF-915AC | RTL8811AU 2.4 G & 5 G 600 M | 由 rtwn 驱动，理论上支持，未经实际测试，仅供参考，如可使用请提交 issue |
+| USB 无线网卡 | 绿联 N300 M | RTL8192EU 2.4 G 300 M | 由 rtwn 驱动，理论上支持，未经实际测试，仅供参考，如可使用请提交 issue |
+| USB 无线网卡 | 绿联 AC 1300 M-双频 | RTL8812AU 2.4 G & 5 G 1300 M | 由 rtwn 驱动，理论上支持，未经实际测试，仅供参考，如可使用请提交 issue |
 | USB 以太网卡 | 绿联 USB 2.5 G 网卡 CM275 | RTL8156 2.5 G | 在 15.0-RELEASE 以前断流 |
 | Type-C 以太网卡 | 绿联 Type-C 转 2.5 G 网卡 | RTL8156 2.5 G | 在 15.0-RELEASE 以前断流 |
 
