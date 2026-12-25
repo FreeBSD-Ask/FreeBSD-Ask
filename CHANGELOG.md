@@ -101,8 +101,7 @@
   - “13.2 Rocky Linux 兼容层”：完全重写“通过 Shell 脚本安装 Rocky Linux 10 兼容层”，现在直接引用 WSL 兼容层
 - 2026.6.1
   - 新增章节“第 7 章 FreeBSD 系统更新”，拆分自其他章节
-  - 提交 [Port lang/python version display incorrect, should use Mk/bsd.default-versions.mk
- #659](https://github.com/FreshPorts/freshports/issues/659)
+  - 提交 [Port lang/python version display incorrect, should use Mk/bsd.default-versions.mk #659](https://github.com/FreshPorts/freshports/issues/659)
 - 2026.5.31
   - 通过手册增补更新“19.8 ZFS 调优”
   - 通过手册增补更新“10.7 文档查看器”
@@ -918,8 +917,8 @@
   - 新增“第 17.12 节 Tomcat”
   - 新增“第 17.13 节 Caddy”
 - 2025.2.24
-   “第 6.2 节 ZFS”新增“ZFS 压缩”
-   “第 23.5 节 Grub 及其他引导”新增“UEFI 与 efibootmgr”
+  - “第 6.2 节 ZFS”新增“ZFS 压缩”
+  - “第 23.5 节 Grub 及其他引导”新增“UEFI 与 efibootmgr”
   - “第 3.2 节 FreeBSD 切换软件源方式”新增“kernel modules（kmods）内核模块源：面向 FreeBSD 14.2 及更高版本（不含 15.0-CURRENT）”
   - 从“第 2.10 节 手动安装双系统（先安装 FreeBSD）”拆分出“第 2.13 节 配置 rEFInd（双系统用）”
 - 2025.2.23
