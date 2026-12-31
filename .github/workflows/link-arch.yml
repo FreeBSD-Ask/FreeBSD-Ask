@@ -7,15 +7,21 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: link-arch
+  cancel-in-progress: false
+
 jobs:
   update_progress:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
 
     steps:
       - name: 检出仓库
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: 部署 Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
@@ -29,14 +35,14 @@ jobs:
 
       - name: 更新 Markdown 链接
         run: |
-          python .github/scripts/link.py .  && rm -rf archive*
+          python .github/scripts/link.py . && rm -rf archive*
 
       - name: 检查变动
         id: diff
         run: |
           # 先添加所有变更到暂存区
           git add .
-          
+
           # 检查是否有除了 archive_log* 之外的变更
           # 使用 :(exclude)archive_log* 排除 archive_log 开头的文件
           if git diff --cached --name-only -- . ":(exclude)archive_log*" | grep -q "."; then
@@ -44,7 +50,7 @@ jobs:
           else
             echo "changed=false" >> $GITHUB_OUTPUT
           fi
-          
+
           # 重置暂存区，让 create-pull-request action 处理提交
           git reset
 

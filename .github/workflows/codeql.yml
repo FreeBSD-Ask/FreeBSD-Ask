@@ -11,8 +11,13 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read          # 读取工作流运行信息
   contents: read         # 检出仓库
   security-events: write # 上传 CodeQL 分析结果
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   analyze:
@@ -26,6 +31,7 @@ jobs:
         && github.event.pull_request.user.login != 'dependabot[bot]'
       )
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -37,6 +43,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7

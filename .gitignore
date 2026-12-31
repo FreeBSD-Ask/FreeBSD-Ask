@@ -243,3 +243,10 @@ $RECYCLE.BIN/
 /script
 /.workbuddy-ai
 /.github/scripts/__pycache__
+
+### CI 生成物
+ga-stats.json
+image-report.md
+lychee/
+status.json
+mu-lu-2.md

@@ -162,11 +162,13 @@ $ git clone https://github.com/FreeBSD-Ask/FreeBSD-Ask
 > FreeBSD-Ask-main
 │  .gitattributes  # 用于让 GitHub 正确识别 markdown，用于在 GitHub 正确高亮，正确显示编程语言（Languages）的统计信息
 │  .gitignore # 一些规则，用于阻止 git 上传特定类型的文件或目录，如 node_modules
-│  CHANGELOG-ARCHIVE.md # 普通文件，记录既往所有重要变动
+│  AGENTS.md # AI 代理与自动化协作规范
 │  CHANGELOG.md # 普通文件，记录当前季度的重要变动。当你有新的子章节提交或彻底重写时，请将其记录到此处
 │  CODE_OF_CONDUCT.md # 用于合规，行为准则
 │  CONTRIBUTING.md # 贡献指南（本文本身）
-│  LICENSE # 许可证
+│  COPYRIGHT # FreeBSD 文档项目版权与许可证说明
+│  LICENSE # 内容许可证（CC BY 4.0）
+│  LICENSE.code # 代码许可证（BSD 2-Clause）
 │  mu-lu.md # 由 GitHub Action mulu.yml 自动同步
 │  README.md # 主页
 │  SECURITY.md # 用于合规，安全报告策略
@@ -187,27 +189,31 @@ $ git clone https://github.com/FreeBSD-Ask/FreeBSD-Ask
 │  │  dependabot.yml # 检查 GitHub Action 调用的 Action 有无更新，并提交 PR
 │  │  lychee.toml # 由 links.yml 调用
 │  │
-│  ├─ISSUE_TEMPLATE  # GitHub issue、PR 模板
-│  │      bug_report.md  # GitHub issue 模板
-│  │      feature_request.md  # GitHub PR 模板
+│  ├─ISSUE_TEMPLATE  # GitHub issue 模板
+│  │      bug_report.md  # GitHub issue 模板（问题报告）
+│  │      feature_request.md  # GitHub issue 模板（功能建议）
+│  │      config.yml  # issue 模板配置
 │  │
 │  ├─scripts # GitHub Action 相关，由 yml 脚本调用
 │  │      check_images.py # 由 check-images.yml 调用
+│  │      link.py # 由 link-arch.yml 调用
 │  │      update_ga4_readme.py # 由 update-ga4.yml 调用
-│  │      update_progress.sh # 由 Update-commit-progress.yml 调用
 │  │
 │  └─workflows # GitHub Action，用于自动化处理一些简单任务
 │          Auto-Assign.yml # 自动为 issue PR 分配人员处理
+│          audit.yml # 只读格式审计（markdownlint、行尾与 SUMMARY 检查）
 │          AutoCorrect.yml # markdown 格式修正，会自动提交 PR
 │          check-images.yml # 检查图片的调用情况，有无正确引用图片，不正确会生成 issue
+│          codeql.yml # CodeQL 安全分析
+│          count-chinese.yml # 统计字数并更新 README.md
 │          create-pdf.yml # 用于在 GitHub release 生成电子书 PDF、EPUB
 │          file-name-check.yml # 检查 SUMMARY.md 目录中的文件引用是否正确，不正确会生成 issue
+│          link-arch.yml # 归档外部链接并提交 PR
 │          links.yml # 链接检查，检查文中调用的 URL 是否能正常访问
 │          markdown-lint2.yml # markdown 格式检查
 │          md-padding.yml # markdown 空格检查与修复
 │          mulu.yml # 从 SUMMARY.md 生成的镜像文件
 │          sync-headers.yml # 从 SUMMARY.md 更新所有 markdown 文件的一级标题。如果你要修改 # 标题，必须在此处修改，否则会被它覆盖
-│          Update-commit-progress.yml # 进度检查工具，每 3533 次提交为一个版本，用于插入到 README.md
 │          update-ga4.yml # 谷歌统计数据，用于插入到 README.md
 │
 ├─di-1-zhang-freebsd-chu-jian # 第 1 章的章节目录

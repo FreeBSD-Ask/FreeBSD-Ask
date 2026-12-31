@@ -1,0 +1,11 @@
+FreeBSD-Ask（《FreeBSD 从入门到跑路》）
+
+Copyright (c) 2021-2026 FreeBSD 中文社区（CFC）.
+
+本书内容（文字、图表与图片）除特别注明外，依据 Creative Commons Attribution 4.0 International（CC BY 4.0）许可协议发布，全文见 LICENSE 与 LICENSES/CC-BY-4.0.txt。
+
+本书中的代码示例、脚本与 CI 配置除特别注明外，依据 BSD 2-Clause License 发布，全文见 LICENSE.code 与 LICENSES/BSD-2-Clause.txt。
+
+部分内容参考、翻译或改写自 FreeBSD 文档项目（The FreeBSD Documentation Project），其版权归 The FreeBSD Project 所有，依据 FreeBSD Documentation License 发布，全文见 COPYRIGHT 与 LICENSES/LicenseRef-FreeBSD-Documentation-License.txt。
+
+本作品引用的第三方商标、服务标志、商品外观及版权材料，其相关权利均由各自权利人持有。

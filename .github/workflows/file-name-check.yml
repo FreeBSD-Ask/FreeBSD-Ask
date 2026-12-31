@@ -9,13 +9,19 @@ on:
     paths:
       - '**/*.md'
 
+concurrency:
+  group: summary-check
+  cancel-in-progress: false
 
 jobs:
   check-summary:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
       - name: Validate SUMMARY.md entries and create issue if mismatch
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
@@ -24,33 +30,60 @@ jobs:
             const fs = require('fs');
             const summaryPath = 'SUMMARY.md';
             if (!fs.existsSync(summaryPath)) {
-              core.setFailed("SUMMARY.md not found in the repository.");
+              core.setFailed('SUMMARY.md not found in the repository.');
+              return;
             }
             const content = fs.readFileSync(summaryPath, 'utf8');
-            // 正则提取 SUMMARY.md 中括号里的 .md 文件路径
-            const regex = /\(([^)]+\.md)\)/g;
-            let match;
+            // 只解析行首的目录条目，避免把正文中的示例链接当作条目
+            const entries = [];
+            for (const line of content.split(/\r?\n/)) {
+              const match = line.match(/^\*\s+\[[^\]]+\]\(([^)]+)\)\s*$/);
+              if (!match) {
+                continue;
+              }
+              const filePath = match[1].split('#')[0].trim();
+              if (filePath.endsWith('.md')) {
+                entries.push(filePath);
+              }
+            }
+            const seen = new Set();
             const missingEntries = [];
-            while ((match = regex.exec(content)) !== null) {
-              const filePath = match[1];
+            const duplicateEntries = [];
+            for (const filePath of entries) {
+              if (seen.has(filePath)) {
+                duplicateEntries.push(filePath);
+              }
+              seen.add(filePath);
               if (!fs.existsSync(filePath)) {
                 missingEntries.push(filePath);
               }
             }
-            if (missingEntries.length > 0) {
-              const body = `以下在 SUMMARY.md 中的条目找不到对应的文件：\n\n` +
-                           missingEntries.map(e => `- ${e}`).join('\n');
+            if (missingEntries.length > 0 || duplicateEntries.length > 0) {
+              let body = '';
+              if (missingEntries.length > 0) {
+                body += `以下在 SUMMARY.md 中的条目找不到对应的文件：\n\n` +
+                        missingEntries.map(e => `- ${e}`).join('\n') + '\n\n';
+              }
+              if (duplicateEntries.length > 0) {
+                body += `以下在 SUMMARY.md 中的条目重复出现：\n\n` +
+                        duplicateEntries.map(e => `- ${e}`).join('\n') + '\n';
+              }
               const issueTitle = 'SUMMARY.md mismatch: Missing files';
-              // 检查是否已存在同标题且带有 summary-check 标签的开放 issue
-              const { data: issues } = await github.rest.issues.listForRepo({
+              const issues = await github.paginate(github.rest.issues.listForRepo, {
                 owner: context.repo.owner,
                 repo: context.repo.repo,
                 state: 'open',
                 labels: 'summary-check'
               });
-              const exists = issues.some(issue => issue.title === issueTitle);
-              if (exists) {
-                console.log("已存在关于 SUMMARY.md mismatch 的开放 issue。");
+              const existing = issues.find(issue => !issue.pull_request && issue.title === issueTitle);
+              if (existing) {
+                await github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: existing.number,
+                  body: body
+                });
+                console.log(`已更新关于 SUMMARY.md mismatch 的 issue #${existing.number}。`);
               } else {
                 await github.rest.issues.create({
                   owner: context.repo.owner,
@@ -59,8 +92,8 @@ jobs:
                   body: body,
                   labels: ['summary-check']
                 });
-                console.log("已创建关于 SUMMARY.md mismatch 的 issue。");
+                console.log('已创建关于 SUMMARY.md mismatch 的 issue。');
               }
             } else {
-              console.log("所有 SUMMARY.md 条目均有效。");
+              console.log(`所有 SUMMARY.md 条目均有效（共 ${entries.length} 条）。`);
             }

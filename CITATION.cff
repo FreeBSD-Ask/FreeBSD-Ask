@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "若使用本书，请按以下信息引用。"
+type: book
+title: "FreeBSD 从入门到跑路"
+authors:
+  - name: "FreeBSD 中文社区（CFC）"
+    alias: "FreeBSD-Ask"
+version: "4.0-dev"
+date-released: "2026-12-31"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/FreeBSD-Ask/FreeBSD-Ask"
+url: "https://book.bsdcn.org"
+abstract: "《FreeBSD 从入门到跑路》是 FreeBSD 中文社区编写的开源 FreeBSD 教程，覆盖安装、桌面、系统管理、网络、安全、虚拟化、开发与内核等主题。"
+keywords:
+  - FreeBSD
+  - BSD
+  - 操作系统
+  - 教程

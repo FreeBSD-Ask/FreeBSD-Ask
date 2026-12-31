@@ -9,9 +9,14 @@ on:
       - 'SUMMARY.md'
   workflow_dispatch:
 
+concurrency:
+  group: repo-autocommit
+  cancel-in-progress: false
+
 jobs:
   update-mu-lu:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout repository

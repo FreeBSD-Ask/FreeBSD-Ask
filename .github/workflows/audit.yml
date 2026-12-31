@@ -1,0 +1,63 @@
+name: 🔍 只读格式审计
+
+permissions:
+  contents: read   # 仅检出仓库，不写入
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: audit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Run markdownlint-cli2 (read-only)
+        uses: DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7 # v25.1.0
+        with:
+          config: '.github/.markdownlint.json'
+          fix: false
+          globs: |
+            **/*.md
+            !.github/**
+            !.gitbook/**
+
+      - name: 检查编码、行尾、末尾换行与 SUMMARY 路径
+        run: |
+          set -euo pipefail
+          failed=0
+          while IFS= read -r f; do
+            case "$f" in
+              *.png|*.jpg|*.jpeg|*.gif|*.ico) continue ;;
+            esac
+            [ -f "$f" ] || continue
+            if [ "$(head -c3 "$f" | od -An -tx1 | tr -d ' \n')" = "efbbbf" ]; then
+              echo "UTF-8 BOM: $f" >&2
+              failed=1
+            fi
+            if grep -q $'\r' "$f"; then
+              echo "CRLF line ending: $f" >&2
+              failed=1
+            fi
+            if [ -s "$f" ] && [ "$(tail -c1 "$f" | wc -l)" -eq 0 ]; then
+              echo "Missing final newline: $f" >&2
+              failed=1
+            fi
+          done < <(git ls-files)
+          while IFS= read -r path; do
+            if [ ! -f "$path" ]; then
+              echo "Missing SUMMARY entry: $path" >&2
+              failed=1
+            fi
+          done < <(grep -E '^\* \[' SUMMARY.md | sed -n 's/.*](\([^)]*\)).*/\1/p' | sed 's/#.*//')
+          exit "$failed"

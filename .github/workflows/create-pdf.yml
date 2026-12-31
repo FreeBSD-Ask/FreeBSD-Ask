@@ -22,6 +22,7 @@ jobs:
       group: create-pdf-publish
       cancel-in-progress: false
     runs-on: ubuntu-latest
+    timeout-minutes: 90
 
     steps:
       # ================= 仓库检出部分 =================
@@ -40,6 +41,7 @@ jobs:
           # Dependabot 不管理 repository: 检出的 ref，升级时手动更新 SHA 并跑上游测试
           ref: ff9ebd1706efdfaef2f22cd1a516084f22621661
           path: pdf-generator
+          persist-credentials: false
 
       # ================= 发布状态判断 =================
       - name: 🚀 设置发布日期标签
@@ -152,8 +154,7 @@ jobs:
         if: steps.publish_state.outputs.skip != 'true'
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
-          python-version: '3.15'
-          check-latest: true
+          python-version: '3.14'
 
       - name: 安装 Python 依赖
         if: steps.publish_state.outputs.skip != 'true'
@@ -162,10 +163,10 @@ jobs:
             libpango-1.0-0 \
             libpangoft2-1.0-0 \
             libpangocairo-1.0-0
-          # 直接采用 pdf-generator 的 requirements.txt：python-docx 必需，
-          # 且上游刻意收紧版本上限（mdconv 会 patch WeasyPrint 内部）；
+          # 使用带哈希的锁定依赖（与 pdf-generator 的 requirements.txt 约束一致）：
+          # python-docx 必需，上游刻意收紧版本上限（mdconv 会 patch WeasyPrint 内部）；
           # 仅允许二进制 wheel，避免安装阶段执行上游 setup 脚本
-          pip install --only-binary :all: -r pdf-generator/requirements.txt
+          pip install --only-binary :all: --require-hashes -r .github/requirements-pdf.txt
       # ================= PDF 生成部分 =================
       - name: 生成 PDF 文档
         if: steps.publish_state.outputs.skip != 'true'

@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: repo-autocommit
+  cancel-in-progress: false
+
 jobs:
   update-doc-stats:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -20,13 +25,14 @@ jobs:
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
-          python-version: '3.13'
+          python-version: '3.14'
 
       - name: 统计字数并更新 README
         run: |
           python << 'EOF'
           import re
           import subprocess
+          import sys
           from pathlib import Path
           from datetime import datetime, timezone, timedelta
 
@@ -112,8 +118,8 @@ jobs:
                   total += count_publish_chars(
                       md.read_text(encoding="utf-8")
                   )
-              except Exception:
-                  pass
+              except (OSError, UnicodeDecodeError) as exc:
+                  print(f"skip {md}: {exc}", file=sys.stderr)
 
           ci_totals = get_ci_totals()
           last_total = ci_totals[0][1] if ci_totals else None
@@ -164,4 +170,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md
           git commit -m "CI: 更新文档字数统计 | total=${TOTAL}"
+          git pull --rebase origin main
           git push

@@ -5,12 +5,17 @@ from pathlib import Path
 repo_root = os.getcwd()
 assets_dir = os.path.join(repo_root, '.gitbook', 'assets')
 
+# 不包含书稿的目录：版本控制、翻译工作记录、临时脚本与构建目录。
+EXCLUDED_DIRS = {'.git', '.work', '.workbuddy', '.github', 'node_modules', 'script', 'scripts', 'tools', 'public'}
+
 # 收集所有 Markdown 文件
 md_files = []
-for root, _, files in os.walk(repo_root):
+for root, dirs, files in os.walk(repo_root):
+    dirs[:] = [d for d in dirs if d not in EXCLUDED_DIRS]
     for file in files:
         if file.lower().endswith('.md'):
             md_files.append(Path(root) / file)
+
 
 def extract_image_targets(text):
     """提取 Markdown 图片目标；处理转义与平衡方括号，并要求闭合的右括号。"""
@@ -62,6 +67,7 @@ def extract_image_targets(text):
         i = close + 1
     return targets
 
+
 # 收集所有使用的图片路径
 used_images = set()
 
@@ -93,7 +99,7 @@ for root, _, files in os.walk(assets_dir):
         path = Path(root) / file
         rel_path = path.relative_to(repo_root).as_posix()
         existing_images.add(rel_path)
-        
+
 # 排除指定图片（如 CI 自动生成的 progress.svg）
 used_images = {img for img in used_images if not img.endswith('progress.svg')}
 existing_images = {img for img in existing_images if not img.endswith('progress.svg')}
