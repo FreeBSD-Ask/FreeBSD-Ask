@@ -22,13 +22,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
       - name: Link Checker
         id: lychee
-        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           # 失败时不中断工作流，由下一步依据退出码决定是否建 issue
           fail: false
@@ -41,7 +41,7 @@ jobs:
       - name: 查找现有报告 issue
         id: find_issue
         if: steps.lychee.outputs.exit_code != 0
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             // 非 main 的报告使用完整 ref（refs/heads/… 或 refs/tags/…）作后缀，避免分支与同名标签共用同一份报告；
@@ -66,7 +66,7 @@ jobs:
       # issue-number 为空时新建，非空时更新对应 issue
       - name: Create Issue From File
         if: steps.lychee.outputs.exit_code != 0
-        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6
+        uses: peter-evans/create-issue-from-file@5e825b443e5030d175b69ded68a4ad8c08df6a8d # v6.1.1
         with:
           title: ${{ steps.find_issue.outputs.title }}
           content-filepath: ./lychee/out.md

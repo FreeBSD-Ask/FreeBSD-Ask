@@ -27,14 +27,14 @@ jobs:
     steps:
       # ================= 仓库检出部分 =================
       - name: 检出 FreeBSD-Ask 主仓库
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: FreeBSD-Ask
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
       - name: 检出 gitbook-pdf-export 工具
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: FreeBSD-Ask/gitbook-pdf-export
           # 固定到提交 SHA：该仓库的代码会以 contents: write 权限运行；
@@ -51,7 +51,7 @@ jobs:
 
       - name: 🔍 判断当日发布状态
         id: publish_state
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             const tag = process.env.RELEASE_TAG;
@@ -152,9 +152,9 @@ jobs:
       # ================= 环境配置部分 =================
       - name: 设置 Python 环境
         if: steps.publish_state.outputs.skip != 'true'
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.14'
+          python-version: '3.15'
 
       - name: 安装 Python 依赖
         if: steps.publish_state.outputs.skip != 'true'

@@ -1,8 +1,8 @@
-# Locked, hash-pinned dependencies for create-pdf.yml (Python 3.14, x86_64-manylinux_2_28).
+# Locked, hash-pinned dependencies for create-pdf.yml (Python 3.15, x86_64-manylinux_2_28).
 # Generated from the constraints in FreeBSD-Ask/gitbook-pdf-export@ff9ebd17 requirements.txt:
 #   weasyprint~=70.0 mistune~=3.4 pygments~=2.21 EbookLib~=0.21 beautifulsoup4~=4.15 python-docx~=1.2
 # Regenerate with:
-#   uv pip compile --generate-hashes --python-platform x86_64-manylinux_2_28 --python-version 3.14 <constraints> -o .github/requirements-pdf.txt
+#   uv pip compile --generate-hashes --python-platform x86_64-manylinux_2_28 --python-version 3.15 <constraints> -o .github/requirements-pdf.txt
 beautifulsoup4==4.15.0 \
     --hash=sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7 \
     --hash=sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9

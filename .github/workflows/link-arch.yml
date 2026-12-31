@@ -18,20 +18,20 @@ jobs:
 
     steps:
       - name: 检出仓库
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
 
       - name: 部署 Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.14'
+          python-version: '3.15'
 
       - name: 安装依赖
         run: |
           python -m pip install --only-binary :all: --upgrade pip==26.3
-          pip install --only-binary :all: requests==2.34.2 tqdm==4.70.1
+          pip install --only-binary :all: requests==2.34.2 tqdm==4.70.2
 
       - name: 更新 Markdown 链接
         run: |
@@ -56,7 +56,7 @@ jobs:
 
       - name: 创建 Pull Request
         if: steps.diff.outputs.changed == 'true'
-        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
         with:
           commit-message: "📦 更新归档链接"
           title: "📦 更新归档链接"

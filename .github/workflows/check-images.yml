@@ -21,19 +21,19 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.14'
+          python-version: '3.15'
 
       - name: Run image check script
         id: image-check
         run: |
-          pip install --only-binary :all: regex==2026.11.25
+          pip install --only-binary :all: regex==2026.12.32
           python .github/scripts/check_images.py
 
           # 判断报告是否存在且不为空
@@ -46,7 +46,7 @@ jobs:
       - name: 查找现有图片检查报告 issue
         id: find_issue
         if: steps.image-check.outputs.report_exists == '1'
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             // 复用已存在的开放报告，避免每次运行都新建重复 issue
@@ -61,7 +61,7 @@ jobs:
 
       - name: Create Issue
         if: steps.image-check.outputs.report_exists == '1'
-        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6
+        uses: peter-evans/create-issue-from-file@5e825b443e5030d175b69ded68a4ad8c08df6a8d # v6.1.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           title: "图片检查报告"
