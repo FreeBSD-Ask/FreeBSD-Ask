@@ -358,7 +358,7 @@
 
 * [41.1 code-server 和 clangd 开发环境](di-41-zhang-kai-fa-gong-ju/di-41.1-jie-code-server-he-clangd-kai-fa-huan-jing.md)
 * [41.2 Vim 开发环境](di-41-zhang-kai-fa-gong-ju/di-41.2-jie-vim-kai-fa-huan-jing.md)
-* [41.3 使用 IDA Pro 调试 FreeBSD](di-41-zhang-kai-fa-gong-ju/di-41.3-jie-shi-yong-ida-pro-tiao-shi-freebsd.md)
+* [41.3 使用 IDA Pro 调试 FreeBSD](di-41-zhang-kai-fa-gong-ju/di-41.3-jie-shi-yong-ida-pro-diao-shi-freebsd.md)
 * [41.4 DTrace](di-41-zhang-kai-fa-gong-ju/di-41.4-jie-dtrace.md)
 
 ## 第 42 章 嵌入式平台及开发环境
