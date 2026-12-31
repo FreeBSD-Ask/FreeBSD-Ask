@@ -5,38 +5,62 @@ permissions:
   pull-requests: write   # 创建 Pull Request
   issues: write          # 为 Pull Request 添加标签
 
-on: 
+on:
   repository_dispatch:
   workflow_dispatch:
+
+concurrency:
+  group: autocorrect
+  cancel-in-progress: false
 
 jobs:
   build:
     name: AutoCorrect
     runs-on: ubuntu-latest
-    
-    steps:
-        - name: Checkout from repository
-          uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        
-        - name: Setup Node.js
-          uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
-          with:
-            node-version: '24'
-          
-        - name: Install nodejs dependencies
-          run: yarn add --ignore-scripts autocorrect-node@2.14.0
-        
-        - name: Run autocorrect lint
-          run: yarn autocorrect --config .github/.autocorrectrc --lint --no-diff-bg-color **/*.md  || true 
-          
-        - name: Run autocorrect fix
-          run: yarn autocorrect --config .github/.autocorrectrc --fix **/*.md
+    timeout-minutes: 20
 
-        - name: Markdown add spaces
-          uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8
-          with:
-             commit-message: "Markdown add spaces"
-             labels: "Markdown"
-             delete-branch: true
-             title: Markdown add spaces
-             body: 格式化——Markdown 自动加空格
+    steps:
+      - name: Checkout from repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26'
+
+      - name: Install nodejs dependencies
+        run: yarn add --ignore-scripts autocorrect-node@2.14.0
+
+      - name: Collect Markdown files
+        run: |
+          find . -type f -name '*.md' \
+            -not -path './.git/*' \
+            -not -path './.github/*' \
+            -not -path './.gitbook/*' \
+            -not -path './node_modules/*' \
+            -not -path './script/*' \
+            -not -path './scripts/*' \
+            | sort > /tmp/markdown-files.txt
+          echo "Markdown files: $(wc -l < /tmp/markdown-files.txt)"
+
+      - name: Run autocorrect fix
+        run: |
+          mapfile -t files < /tmp/markdown-files.txt
+          yarn autocorrect --config .github/.autocorrectrc --fix "${files[@]}"
+
+      - name: Run autocorrect lint
+        run: |
+          mapfile -t files < /tmp/markdown-files.txt
+          yarn autocorrect --config .github/.autocorrectrc --lint --no-diff-bg-color "${files[@]}"
+
+      - name: Markdown add spaces
+        if: always()
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
+        with:
+          commit-message: "Markdown add spaces"
+          labels: "Markdown"
+          delete-branch: true
+          title: Markdown add spaces
+          body: 格式化——Markdown 自动加空格

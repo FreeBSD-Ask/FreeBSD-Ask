@@ -65,11 +65,11 @@ CI 的格式检查均不构成合并门禁，提交前须在本地自查。
 
 | 工具 | 本地版本 | 作用 |
 | ---- | -------- | ---- |
-| markdownlint-cli2 | v0.24.1（内置 markdownlint v0.42.1） | 语法、空行、表格结构，`--fix` 可修复多数问题 |
-| md-padding | 1.10.0 | 在 CJK 与拉丁字符之间补空格 |
+| markdownlint-cli2 | v0.24.2（内置 markdownlint v0.42.2） | 语法、空行、表格结构，`--fix` 可修复多数问题 |
+| md-padding | 1.10.1 | 在 CJK 与拉丁字符之间补空格 |
 | autocorrect | 未纳入本地依赖 | 空格与全角标点；CI 以 yarn 临时安装，仓库无 package.json |
 
-版本以 `markdownlint-cli2 --version` 的输出为准。该输出中的 markdownlint 版本是 cli2 的内置依赖，与另行安装的 markdownlint 包不必然相同；本机全局 cli2 为 v0.24.1、内置 markdownlint 为 v0.42.1，而全局 markdownlint 包为 v0.42.0，比对版本时须看清取的是哪一个。仓库无 package.json，这几个版本各自独立升级，不随仓库锁定。
+版本以 `markdownlint-cli2 --version` 的输出为准。该输出中的 markdownlint 版本是 cli2 的内置依赖，与另行安装的 markdownlint 包不必然相同；本机全局 cli2 为 v0.24.2、内置 markdownlint 为 v0.42.2，比对版本时须看清取的是哪一个。仓库无 package.json，这几个版本各自独立升级，不随仓库锁定。
 
 ```sh
 # 检查
@@ -112,18 +112,20 @@ markdown-lint2.yml 在 CI 中使用无排除的 `**/*.md`；本地排除 .github
 
 | 工作流 | 触发 | 行为 |
 | ------ | ---- | ---- |
-| markdown-lint2.yml | 仅 workflow_dispatch | markdownlint 检查并以 fix 回写，失败时建 PR |
-| AutoCorrect.yml | repository_dispatch、workflow_dispatch | autocorrect 修正空格与全角标点，建 PR |
-| md-padding.yml | repository_dispatch、workflow_dispatch | md-padding 补 CJK 空格，建 PR |
-| links.yml | 每月 15 日 18:00（UTC）、repository_dispatch、手动 | lychee 检查全库链接，失败时建 issue |
+| audit.yml | push、PR、手动 | 只读格式审计：markdownlint 只读、编码/行尾/末尾换行与 SUMMARY 路径检查，不自动修复 |
+| markdown-lint2.yml | 仅 workflow_dispatch | markdownlint 检查并以 fix 回写，有改动时建 PR（排除 .github/、.gitbook/） |
+| AutoCorrect.yml | repository_dispatch、workflow_dispatch | autocorrect 覆盖全部 Markdown（排除 .github/ 等），先 fix 后 lint，有改动时建 PR |
+| md-padding.yml | repository_dispatch、workflow_dispatch | md-padding 补 CJK 空格，有改动时建 PR |
+| links.yml | 每月 15 日 18:00（UTC）、repository_dispatch、手动 | lychee 检查全库链接，失败时复用或新建 issue |
 | link-arch.yml | 仅 workflow_dispatch | 运行 .github/scripts/link.py，把正文外链提交至 Wayback、archive.today、Megalodon，取回存档地址回写，有变动时建 PR |
-| file-name-check.yml | push（`**/*.md`） | 校验 SUMMARY.md 条目所指文件存在，缺失时建 issue（label summary-check） |
-| check-images.yml | push（`.gitbook/assets/**`）、手动 | check_images.py 比对图片引用与实存，缺失或未使用时建 issue |
-| mulu.yml | push（SUMMARY.md） | 生成 mu-lu.md 并自动提交 |
-| sync-headers.yml | push、mulu.yml 完成后 | 按 SUMMARY.md 覆盖各文件一级标题并自动提交 |
-| count-chinese.yml | 每月 1 日 20:10（UTC） | 统计字数写入 README 标记块并提交 |
-| update-ga4.yml | 每月 1 日 15:10（UTC） | GA4 数据写入 README 标记块并提交 |
-| create-pdf.yml | 每周日 15:30（UTC） | 打 YYYY.MM.DD 标签，构建 PDF/EPUB 并发布 Release |
+| file-name-check.yml | push（`**/*.md`） | 解析 SUMMARY.md 行首条目，校验文件存在与重复，缺失或重复时建/更新 issue（label summary-check） |
+| check-images.yml | push（`.gitbook/assets/**` 或 `**/*.md`）、手动 | check_images.py 比对图片引用与实存，缺失或未使用时建 issue |
+| mulu.yml | push（SUMMARY.md） | 生成 mu-lu.md 并自动提交（与自动提交工作流串行） |
+| sync-headers.yml | push、mulu.yml 完成后 | 按 SUMMARY.md 覆盖各文件一级标题并自动提交（带越界校验，与自动提交工作流串行） |
+| count-chinese.yml | 每月 1 日 20:10（UTC） | 统计字数写入 README 标记块并提交（与自动提交工作流串行） |
+| update-ga4.yml | 每月 1 日 15:10（UTC） | GA4 数据写入 README 标记块并提交（与自动提交工作流串行） |
+| create-pdf.yml | 每周日 15:30（UTC） | 仅 main 分支；使用哈希锁定依赖；打 YYYY.MM.DD 标签，构建 PDF/EPUB 并发布 Release |
+| codeql.yml | push、PR、每周日、手动 | CodeQL 分析 Actions 与 Python |
 | Auto-Assign.yml | issue、PR 事件 | 自动指派 ykla |
 | dependabot.yml | 每日 | 检查 Action 版本并提 PR |
 

@@ -2,6 +2,11 @@
 
 ## 2026 年第四季度
 
+- 2026.12.31
+  - 按《审计标准书 001》完成格式审计与整改：新增 `CITATION.cff`、`REUSE.toml`、`LICENSES/`、`NOTICE`、`.github/CODEOWNERS`、`.editorconfig`；补充 `.gitattributes`/`.gitignore` 规则；本地化 issue 模板并新增 `config.yml`；更新 `CONTRIBUTING.md`、`AGENTS.md` 的项目结构与 CI 说明；补齐 7 个文件末尾换行。原因：符合学术规范、开源最佳实践与 REUSE/SPDX 要求
+  - CI 加固：统一 Python 3.14；Action 固定 SHA、最小权限、并发组与超时；`AutoCorrect.yml` 覆盖全部 Markdown 并先修复后检查；`markdown-lint2.yml` 修复后按变更建 PR；`create-pdf.yml` 改用哈希锁定依赖（`.github/requirements-pdf.txt`）；自动提交工作流串行化并加入 rebase；`file-name-check.yml` 仅解析 SUMMARY 条目并检测重复；`check-images.yml` 触发范围扩展至 Markdown；`links.yml` 复用 issue；新增只读格式审计工作流 `audit.yml`。原因：修复审计发现的 CI 安全与可靠性缺陷
+  - 8 个资产文件改为小写 kebab-case；删除未使用的 `progress.svg`；同步 `SUMMARY.md`、`mu-lu.md` 与图片引用。原因：资产命名规范；旧图片路径已失效，相关链接需相应更新
+  - 英文译本同步：补译 `di-18.2` 的 14 张表格与 `di-16.1` 的屏保菜单表；恢复警告标签与下载链接；修复重复词；`LICENSE.code` 版权人改回 `FreeBSD 中文社区（CFC）`；补齐 `.mailmap`；CI 镜像加固并新增 `codeql.yml`；`translation-sync.yml` 改为每日定时；在 `TRANSLATION.md` 记录 `di-3.2` 非官方译文块、统计块不适用等本地化例外；刷新翻译清单。原因：中文底本与英文译本 1:1 同步
 - 2026.11.28
   - 修复 2026 年 11 月链接检查报告（参见 [#2384](https://github.com/FreeBSD-Ask/FreeBSD-Ask/issues/2384)）中的失效链接：腾讯云章节的 MANIFEST 示例与 QEMU 安装章节的虚拟机镜像、RISC-V 镜像示例更新至当前发行版；mfsBSD 校验和链接改指镜像目录；HMCL 平台支持文档改用上游当前文件名；iTWire 引文改用互联网档案馆快照
   - 43.4 节将 RADclock 项目主页改引 `ffclock(4)` 手册页，OpenWrt 讨论帖注明原址失效；36.9 节删除已不可访问的 GitLab 参考文献；38.3 节删去已下架的 Prism Launcher 离线登录绕过链接；43.6 节更新获取内核源码的示例；18.3 节修正端口指定方式的示例。原因：上述引用均已失效，官方镜像站不再提供开发分支的源码归档文件，且原示例的写法与客户端实际行为不符

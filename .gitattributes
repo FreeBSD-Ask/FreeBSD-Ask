@@ -13,3 +13,6 @@
 *.yml text eol=lf
 *.css text eol=lf
 *.json text eol=lf
+*.rs   text eol=lf
+*.toml text eol=lf
+*.cff  text eol=lf

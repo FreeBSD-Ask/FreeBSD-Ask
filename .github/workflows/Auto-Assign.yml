@@ -12,6 +12,7 @@ on:
 jobs:
   assign-issue:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: read   # 读取 .github/auto_assign.yml
       issues: write    # 写入 issues
@@ -25,13 +26,14 @@ jobs:
 
   assign-pr:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: read        # 读取 .github/auto_assign.yml
       pull-requests: write  # 写入 pull requests
     if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
     steps:
       - name: Auto Assign PR
-        uses: kentaro-m/auto-assign-action@0a2c53d3721e4c5cfcce6afd4014aecc337979f6 # v2.0.2
+        uses: kentaro-m/auto-assign-action@eef500d62116b923aa923a578719182044a71bd2 # v2.0.4
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           configuration-path: '.github/auto_assign.yml'

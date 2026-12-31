@@ -11,12 +11,17 @@ on:
       - completed
   workflow_dispatch:
 
+concurrency:
+  group: repo-autocommit
+  cancel-in-progress: false
+
 jobs:
   verify-and-sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
@@ -49,7 +54,7 @@ jobs:
             # 比较标题并更新文件
             if [ "$first_line" != "$clean_title" ]; then
               echo "Updating $path: '$first_line' -> '$clean_title'"
-              
+
               # 使用临时文件进行安全替换
               temp_file=$(mktemp)
               echo "# $clean_title" > "$temp_file"
@@ -69,5 +74,6 @@ jobs:
         run: |
           git config --global user.name "ykla"
           git config --global user.email "yklaxds@gmail.com"
-          git commit -m "chore: sync headers with SUMMARY.md"
+          git commit -m "chore: sync headers with SUMMARY.md [skip ci]"
+          git pull --rebase origin main
           git push

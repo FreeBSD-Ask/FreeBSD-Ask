@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 在线阅读《FreeBSD 从入门到跑路》
+    url: https://book.bsdcn.org
+    about: 访问本书在线阅读站点
+  - name: 贡献指南与开放任务
+    url: https://github.com/FreeBSD-Ask/FreeBSD-Ask/blob/main/CONTRIBUTING.md
+    about: 提交内容前请先阅读贡献指南

@@ -24,7 +24,7 @@ FreeBSD 不是 Linux，也不是 UNIX 的克隆。FreeBSD 是一种自由软件�
 
 FreeBSD 一词由两部分构成，即“Free”和“BSD”。
 
-```sh
+```text
 FreeBSD 名称构成
 
 FreeBSD = Free + BSD

@@ -1,20 +1,23 @@
 ---
-name: Feature request
-about: Suggest an idea for this project
+name: 功能建议
+about: 为本项目提出建议
 title: ''
-labels: ''
-assignees: ''
-
+labels: enhancement
+assignees: ykla
 ---
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+**您的建议是否与某个问题相关？请描述。**
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+请清晰、简洁地描述该问题。例如：我在使用……时总是感到不便。
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+**您希望实现的功能**
 
-**Additional context**
-Add any other context or screenshots about the feature request here.
+请清晰、简洁地描述您希望发生的行为。
+
+**您考虑过的替代方案**
+
+请清晰、简洁地描述您考虑过的替代解决方案或功能。
+
+**补充说明**
+
+请在此添加关于该功能建议的其他说明或截图。

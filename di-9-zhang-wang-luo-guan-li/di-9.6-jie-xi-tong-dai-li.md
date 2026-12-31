@@ -126,7 +126,7 @@ GenericName[zh_CN]=
 
 启动 Chromium 并使用指定的代理服务器：
 
-```sh
+```ini
 Exec=chrome %U --proxy-server="192.168.2.163:20172"
 ```
 

@@ -1,0 +1,22 @@
+version = 1
+SPDX-PackageName = "FreeBSD-Ask (Chinese source)"
+SPDX-PackageSupplier = "FreeBSD 中文社区（CFC）"
+SPDX-PackageDownloadLocation = "https://github.com/FreeBSD-Ask/FreeBSD-Ask"
+
+[[annotations]]
+path = ["**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2021-2026 FreeBSD 中文社区（CFC）"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = [".github/scripts/**", ".github/workflows/**", ".github/**/*.yml", ".github/**/*.yaml", ".github/CODEOWNERS", ".editorconfig", ".gitattributes", ".gitignore", ".mailmap", "*.py", "*.rs", "*.toml"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025-2026 FreeBSD 中文社区（CFC）"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+[[annotations]]
+path = ["COPYRIGHT"]
+precedence = "override"
+SPDX-FileCopyrightText = "1994-2026 The FreeBSD Project"
+SPDX-License-Identifier = "LicenseRef-FreeBSD-Documentation-License"

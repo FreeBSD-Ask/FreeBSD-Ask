@@ -1,41 +1,45 @@
 ---
-name: Bug report
-about: Create a report to help us improve
+name: 问题报告
+about: 创建报告以帮助我们改进
 title: ''
-labels: ''
-assignees: ''
-
+labels: bug
+assignees: ykla
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+**问题描述**
 
-**To Reproduce**
-Steps to reproduce the behavior:
+请清晰、简洁地描述该问题。
 
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+**复现步骤**
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+复现该问题的步骤：
 
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
+1. 打开 '...'
+2. 点击 '....'
+3. 向下滚动至 '....'
+4. 看到错误
 
-**Desktop (please complete the following information):**
+**预期行为**
 
-- OS: [e.g. iOS]
-- Browser [e.g. chrome, safari]
-- Version [e.g. 22]
+请清晰、简洁地描述您预期发生的行为。
 
-**Smartphone (please complete the following information):**
+**截图**
 
-- Device: [e.g. iPhone6]
-- OS: [e.g. iOS8.1]
-- Browser [e.g. stock browser, safari]
-- Version [e.g. 22]
+如适用，请添加截图以帮助说明问题。
 
-**Additional context**
-Add any other context about the problem here.
+**桌面环境（请补充以下信息）：**
+
+- 操作系统：[例如 iOS]
+- 浏览器：[例如 Chrome、Safari]
+- 版本：[例如 22]
+
+**手机环境（请补充以下信息）：**
+
+- 设备：[例如 iPhone 6]
+- 操作系统：[例如 iOS 8.1]
+- 浏览器：[例如系统浏览器、Safari]
+- 版本：[例如 22]
+
+**补充说明**
+
+请在此添加关于该问题的其他说明。
