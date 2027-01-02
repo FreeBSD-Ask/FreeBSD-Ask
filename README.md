@@ -173,13 +173,13 @@ DOCUMENTATION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ---
 
 <!-- CHINESE_CHAR_COUNT_START -->
-文档总字数：97.38 万字；
+文档总字数：97.47 万字；
 
-统计时间：2026-12-03 00:04:36（北京时间）
+统计时间：2027-01-02 09:11:43（北京时间）
 
-与上周相比：+6169 字（+0.64%）
+与上周相比：+883 字（+0.09%）
 
-与上月相比：+6169 字（+0.64%）
+与上月相比：+883 字（+0.09%）
 
 <!-- CHINESE_CHAR_COUNT_END -->
 
